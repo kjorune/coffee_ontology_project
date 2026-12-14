@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-12-14",
+  "rows": {
+    "domain": 9,
+    "concept": 8,
+    "concept_domain": 8,
+    "concept_alias": 5,
+    "predicate": 7,
+    "claim": 8,
+    "claim_revision": 8,
+    "source_edition": 2,
+    "article": 2,
+    "paragraph": 9,
+    "paragraph_evidence": 5,
+    "current_edges": 4
+  },
+  "predicates": [
+    {
+      "id": "announces-adoption",
+      "name": "채택을 발표했다"
+    },
+    {
+      "id": "announces-replacement",
+      "name": "대체를 발표했다"
+    },
+    {
+      "id": "assesses",
+      "name": "평가한다"
+    },
+    {
+      "id": "exports",
+      "name": "수출한다"
+    },
+    {
+      "id": "includes",
+      "name": "포함한다"
+    },
+    {
+      "id": "located-in",
+      "name": "위치한다"
+    },
+    {
+      "id": "produces",
+      "name": "제조한다"
+    }
+  ],
+  "due": [
+    {
+      "date": "2026-12-29",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+erDiagram
+    domain ||--o{ concept_domain : "분야"
+    concept ||--o{ concept_domain : "개념"
+    concept ||--o{ concept_alias : "다른 이름"
+    claim ||--|{ claim_revision : "판본"
+    concept ||--o{ claim_revision : "주어"
+    concept ||--o{ claim_revision : "대상"
+    predicate ||--o{ claim_revision : "관계 유형"
+    source_edition ||--o{ claim_revision : "근거"
+    concept ||--o{ article : "설명 글"
+    article ||--|{ paragraph : "문단"
+    paragraph ||--o{ paragraph_evidence : "문단"
+    claim_revision ||--o{ paragraph_evidence : "근거 관계"
+    domain {
+        text id PK
+        text name_ko
+    }
+    concept {
+        text id PK
+        text name_ko
+        text kind
+    }
+    concept_domain {
+        text concept_id FK
+        text domain_id FK
+    }
+    concept_alias {
+        text concept_id FK
+        text alias
+    }
+    predicate {
+        text id PK
+        text name_ko
+    }
+    claim {
+        text id PK
+    }
+    claim_revision {
+        text claim_id FK
+        int revision
+        text subject_id FK
+        text predicate_id FK
+        text object_id FK
+        daterange supported_during
+        tstzrange recorded_during
+        text review_state
+        date checked_on
+        date review_due_on
+        text source_edition_id FK
+    }
+    source_edition {
+        text id PK
+        text title
+        text url
+        date published_on
+        date checked_on
+        text locator
+    }
+    article {
+        text id PK
+        text concept_id FK
+        text audience
+        text title
+    }
+    paragraph {
+        text article_id FK
+        int position
+        text block_type
+        text body
+    }
+    paragraph_evidence {
+        text article_id FK
+        int position FK
+        text claim_id FK
+        int revision FK
+    }
