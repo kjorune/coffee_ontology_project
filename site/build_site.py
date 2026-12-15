@@ -11,6 +11,7 @@ import json
 import re
 import shutil
 import subprocess
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -33,12 +34,13 @@ DOMAIN = {"biology": "식물·품종·재배환경", "farming": "농업·생산�
           "manufacturing": "로스팅·식품 제조·포장", "brewing": "추출·음료·장비", "assessment": "품질·감각·평가",
           "retail": "브랜드·유통·외식", "culture": "소비·역사·문화", "sustainability": "환경·노동·제도"}
 NAV = [("index.html", "홈"), ("tree.html", "개념 트리"), ("progress.html", "발전 기록"), ("db.html", "DB 구조"),
-       ("candidates.html", "DB 반영 후보"), ("glossary.html", "용어장")]
+       ("candidates.html", "DB 반영 후보"), ("glossary.html", "용어장"), ("references.html", "참고 프로젝트")]
 SPECIAL = {"DB 반영 후보": "candidates.html", "커피 용어장": "glossary.html", "커피 온톨로지 위키": "index.html"}
-LOCAL_PATH = re.compile(r"[A-Za-z]:[\\/][^\s|)>\]`]*")
+LOCAL_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s|)>\]`]*")  # 앞 글자 조건: https:// 의 s:/ 는 경로가 아니다
 
 concepts: dict[str, dict] = {}
 sources: dict[str, dict] = {}
+refs: dict[str, dict] = {}
 
 
 # ---------- 읽기 ----------
@@ -74,6 +76,11 @@ def load_notes(vault: Path) -> None:
         fm, body = split_front(p.read_text(encoding="utf-8"))
         sources[p.stem] = {"stem": p.stem, "fm": fm, "body": body,
                            "slug": slugify(str(fm.get("source_id") or p.stem), used)}
+    used = set()
+    for p in sorted((vault / WIKI_REL / "참고 프로젝트").glob("*.md")):
+        fm, body = split_front(p.read_text(encoding="utf-8"))
+        ascii_name = unicodedata.normalize("NFKD", p.stem).encode("ascii", "ignore").decode()  # Café → Cafe
+        refs[p.stem] = {"stem": p.stem, "fm": fm, "body": body, "slug": slugify(ascii_name, used)}
 
 
 def resolve(stem: str) -> str | None:
@@ -81,6 +88,8 @@ def resolve(stem: str) -> str | None:
         return f"concepts/{concepts[stem]['slug']}.html"
     if stem in sources:
         return f"sources/{sources[stem]['slug']}.html"
+    if stem in refs:
+        return f"references/{refs[stem]['slug']}.html"
     return SPECIAL.get(stem)
 
 
@@ -509,6 +518,36 @@ document.getElementById('reset').onclick=()=>{{document.getElementById('q').valu
     write("candidates.html", page("DB 반영 후보", cbody, "", "candidates.html"))
     _, gbody = split_front((vault / HUB_REL / "커피 용어장.md").read_text(encoding="utf-8"))
     write("glossary.html", page("용어장", "<h1>커피 용어장</h1>" + md(gbody, ""), "", "glossary.html"))
+
+    # 참고 프로젝트: 반영 상태는 site/data/reference_status.json에서 프로젝트별로 고친다
+    rstat = load_json("reference_status.json", {"checked_on": TODAY, "default": "설계만 참고, 옮긴 것 없음", "projects": {}})
+    hub_terms = {}
+    sec = re.search(r"^## 5\. 참고 프로젝트\n(.*?)(?=^## |\Z)", hub, re.S | re.M)
+    for row in (sec.group(1).splitlines() if sec else []):
+        cs = cells(row) if row.strip().startswith("|") else []
+        if len(cs) >= 3 and cs[0] not in ("프로젝트", "") and not set(cs[0]) <= set("-: "):
+            hub_terms[cs[0]] = cs[2]
+    ref_rows = []
+    for r in refs.values():
+        fm = r["fm"]
+        state = rstat["projects"].get(r["stem"], rstat["default"])
+        terms = hub_terms.get(r["stem"]) or str(fm.get("license") or "")
+        site_url, repo = str(fm.get("url") or ""), str(fm.get("repo") or "")
+        links = "".join(f'<a class="src" href="{html.escape(u)}" target="_blank" rel="noopener">{t}</a> '
+                        for u, t in ((site_url, "사이트 열기"), (repo, "저장소 열기")) if u.startswith("http"))
+        body = (f'<h1>{html.escape(r["stem"])}</h1><p class="chips">{chip("참고 프로젝트")}{chip(state)}'
+                f'{chip("확인일 " + str(fm.get("checked_on")))}</p><p>{links}</p>'
+                f'<p class="note">공식 출처가 아니어서 개념과 관계의 근거로 쓰지 않습니다. '
+                f'{rstat["checked_on"]} 기준 반영 상태: {html.escape(state)}.</p>{md(r["body"], "../")}')
+        write(f'references/{r["slug"]}.html', page(r["stem"], body, "../", "references.html"))
+        ref_rows.append(f'<tr><td><a href="references/{r["slug"]}.html">{html.escape(r["stem"])}</a></td>'
+                        f'<td>{html.escape(str(fm.get("focus") or ""))}</td><td>{html.escape(state)}</td>'
+                        f'<td>{inline(terms, "")}</td><td>{fm.get("checked_on") or ""}</td></tr>')
+    rbody = f"""<h1>참고 프로젝트</h1>
+<p>다른 사람이 만든 커피 온톨로지·데이터 프로젝트 가운데 설계를 참고하는 곳입니다. 2026-12-09에 조사 결과를 보고 골랐습니다. 공식 출처가 아니므로 개념과 관계의 근거로는 쓰지 않습니다.</p>
+<p>{rstat["checked_on"]} 기준으로 이 위키와 DB에 옮긴 스키마, 데이터, 문장은 없습니다. 참고한 아이디어를 반영하면 반영 상태 칸에 적습니다. 프로젝트 이름을 누르면 참고할 점과 이용 조건을 정리한 노트가 열립니다.</p>
+<div class="tablewrap"><table class="refs"><thead><tr><th>프로젝트</th><th>참고하는 분야</th><th>반영 상태</th><th>이용 조건</th><th>확인일</th></tr></thead><tbody>{"".join(ref_rows)}</tbody></table></div>"""
+    write("references.html", page("참고 프로젝트", rbody, "", "references.html"))
 
     leaks = [str(p.relative_to(OUT)) for p in OUT.rglob("*.html") if re.search(r"[A-Za-z]:\\\\|Users[\\/]ENCO|AppData", p.read_text(encoding="utf-8"))]
     print(f"개념 {len(concepts)}, 출처 {len(sources)}, 차수 {len(rounds)}, 후보 {cand}, 경로 노출 {len(leaks)}건 {leaks[:5]}")
