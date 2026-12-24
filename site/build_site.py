@@ -1,8 +1,9 @@
 """커피 온톨로지 위키를 GitHub Pages용 정적 HTML로 만든다.
 
-사용: py -3.14 site/build_site.py [--vault 볼트 경로] [--log 진행기록 경로] [--no-db]
+사용: py -3.14 site/build_site.py [--vault 볼트 경로] [--log 진행기록 경로] [--no-db] [--concept-only | --site-only]
 - 볼트와 진행기록 경로를 인자로 주지 않으면 site/local_paths.json 을 읽는다(공개 저장소에 올리지 않는 파일).
 - 결과는 docs/ 에 새로 만든다. 발전 기록은 site/data/ 의 JSON에 쌓인다.
+- --concept-only 와 --site-only 는 기록 JSON과 DB 사본을 고치지 않고 사이트를 갱신한다.
 """
 import argparse
 import datetime as dt
@@ -11,10 +12,18 @@ import json
 import re
 import shutil
 import subprocess
+import tempfile
 import unicodedata
+from collections import defaultdict
 from pathlib import Path
+from urllib.parse import unquote
 
 import yaml
+from concept_pages import article, authorship_history, branch_label, public_url, seed_status, status_badge
+from globe_page import BODY as GLOBE_BODY, HEAD as GLOBE_HEAD, broken_wiki_links, copy_globe, is_library, is_picture, library_unchanged
+from guide_pages import DomainPages, read_questions, render_home
+from offline_app import OFFLINE_BODY, PNG_HEAD, head_tags, is_icon, write_app_files
+from wiki_data import build_wiki_data
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -33,8 +42,10 @@ KIND = {"topic": "주제", "variety": "품종", "species": "종", "taxon": "분�
 DOMAIN = {"biology": "식물·품종·재배환경", "farming": "농업·생산자·산지 가공", "trade": "무역·물류·금융",
           "manufacturing": "로스팅·식품 제조·포장", "brewing": "추출·음료·장비", "assessment": "품질·감각·평가",
           "retail": "브랜드·유통·외식", "culture": "소비·역사·문화", "sustainability": "환경·노동·제도"}
-NAV = [("index.html", "홈"), ("tree.html", "개념 트리"), ("progress.html", "발전 기록"), ("db.html", "DB 구조"),
-       ("candidates.html", "DB 반영 후보"), ("glossary.html", "용어장"), ("references.html", "참고 프로젝트")]
+NAV = [("index.html", "홈"), ("search.html", "검색"), ("domains.html", "분야"), ("graph.html", "관계도"), ("globe.html", "지구본"),
+       ("tree.html", "개념 트리"), ("glossary.html", "용어장"), ("questions.html", "질문"),
+       ("progress.html", "발전 기록"), ("db.html", "DB 구조"), ("candidates.html", "DB 반영 후보"),
+       ("references.html", "참고 프로젝트")]
 SPECIAL = {"DB 반영 후보": "candidates.html", "커피 용어장": "glossary.html", "커피 온톨로지 위키": "index.html"}
 LOCAL_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s|)>\]`]*")  # 앞 글자 조건: https:// 의 s:/ 는 경로가 아니다
 
@@ -66,6 +77,9 @@ def link_names(value) -> list[str]:
 
 
 def load_notes(vault: Path) -> None:
+    concepts.clear()
+    sources.clear()
+    refs.clear()
     used: set = set()
     for p in sorted((vault / WIKI_REL / "개념").glob("*.md")):
         fm, body = split_front(p.read_text(encoding="utf-8"))
@@ -109,8 +123,13 @@ def inline(text: str, prefix: str) -> str:
 
     def wiki(m):
         stem = m.group(1).split("/")[-1].split("#")[0]
-        label = html.escape(m.group(2) or stem)
+        display_name = m.group(2) or stem
+        if display_name == stem and stem in concepts:
+            display_name = branch_label(concepts[stem], DOMAIN)
+        label = html.escape(display_name)
         href = resolve(stem)
+        if href and public_url(href):
+            return stash(f'<a href="{html.escape(href)}" target="_blank" rel="noopener noreferrer">{label}</a>')
         return stash(f'<a href="{prefix}{href}">{label}</a>' if href else f'<span class="nolink">{label}</span>')
 
     text = re.sub(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", wiki, text)
@@ -132,12 +151,22 @@ def cells(row: str) -> list[str]:
     return [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", row)]
 
 
-def table(rows: list[str], prefix: str) -> str:
+def table(rows: list[str], prefix: str, *, glossary=False) -> str:
     head = cells(rows[0])
-    body = [r for r in rows[1:] if not re.fullmatch(r"\|?[\s:|-]+\|?", r)]
+    body = [cells(r) for r in rows[1:] if not re.fullmatch(r"\|?[\s:|-]+\|?", r)]
     th = "".join(f"<th>{inline(c, prefix)}</th>" for c in head)
-    trs = "".join("<tr>" + "".join(f"<td>{inline(c, prefix)}</td>" for c in cells(r)) + "</tr>" for r in body)
-    return f'<div class="tablewrap"><table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>'
+    trs = "".join("<tr>" + "".join(f"<td>{inline(c, prefix)}</td>" for c in row) + "</tr>" for row in body)
+    classes = "tablewrap gloss-table" if glossary and head[0] == "용어" else "tablewrap"
+    markup = f'<div class="{classes}"><table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>'
+    if classes == "tablewrap":
+        return markup
+    cards = []
+    for term, *values in body:
+        fields = "".join(f'<div><dt>{inline(label, prefix)}</dt><dd>{inline(value, prefix)}</dd></div>'
+                         for label, value in zip(head[1:], values) if value)
+        definition = f'<dl>{fields}</dl>' if fields else ""
+        cards.append(f'<li><h3>{inline(term, prefix)}</h3>{definition}</li>')
+    return markup + f'<ul class="gloss-cards">{"".join(cards)}</ul>'
 
 
 def ulist(items: list[tuple[int, str]], prefix: str) -> str:
@@ -161,7 +190,7 @@ def ulist(items: list[tuple[int, str]], prefix: str) -> str:
     return "".join(parts)
 
 
-def md(body: str, prefix: str, drop_h1: bool = True) -> str:
+def md(body: str, prefix: str, drop_h1: bool = True, *, glossary=False) -> str:
     lines = [scrub(x) for x in body.replace("\r\n", "\n").split("\n")]
     out, para, i = [], [], 0
 
@@ -187,7 +216,7 @@ def md(body: str, prefix: str, drop_h1: bool = True) -> str:
             while i < len(lines) and lines[i].strip().startswith("|"):
                 rows.append(lines[i].strip())
                 i += 1
-            out.append(table(rows, prefix))
+            out.append(table(rows, prefix, glossary=glossary))
         elif re.match(r"[-*]\s+", s):
             flush()
             items = []
@@ -215,29 +244,115 @@ def md(body: str, prefix: str, drop_h1: bool = True) -> str:
 
 
 # ---------- 틀 ----------
-def page(title: str, body: str, prefix: str = "", active: str = "", head: str = "") -> str:
-    nav = "".join(f'<a href="{prefix}{h}"{" class=on" if h == active else ""}>{t}</a>' for h, t in NAV)
+def page(title: str, body: str, prefix: str = "", active: str = "", head: str = "", *, concept=False, globe=False) -> str:
+    current = "page" if not prefix else "location"
+    active_attr = f' class="on" aria-current="{current}"'
+    nav = "".join(f'<a href="{prefix}{h}"{active_attr if h == active else ""}>{t}</a>' for h, t in NAV)
+    body_attr = ' class="concept-page"' if concept else ' class="globe-page"' if globe else ""
+    more = (f'<nav class="footer-links" aria-label="더 둘러보기">'
+            f'{"".join(f'<a href="{prefix}{href}">{label}</a>' for href, label in NAV)}</nav>')
+    # 지구본은 화면 높이를 모두 쓰므로 바닥글을 두지 않는다. 작성 방식과 출처는 지구본 안에 적는다.
+    footer = "" if globe else f"""
+<footer>{more}<p>노트는 AI(Claude Code, Codex)가 공식 출처를 열어 작성하고 사용자가 검토하는 중입니다. {status_badge(False)}</p>
+<p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 {TODAY}.</p></footer>"""
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)} · 커피 온톨로지 위키</title><link rel="stylesheet" href="{prefix}style.css">{head}</head>
-<body><header class="top"><a class="brand" href="{prefix}index.html">커피 온톨로지 위키</a><nav>{nav}</nav></header>
-<main>{body}</main>
-<footer><p>노트는 AI(Claude Code, Codex)가 공식 출처를 열어 작성하고 사용자가 검토하는 중입니다. <span class="chip todo">검수 전</span> 표시는 아직 DB 검수를 거치지 않은 내용입니다.</p>
-<p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 {TODAY}.</p></footer></body></html>"""
+<title>{html.escape(title)} · 커피 온톨로지 위키</title><link rel="stylesheet" href="{prefix}style.css">
+<script src="{prefix}table-scroll.js" defer></script>{head_tags(prefix)}{head}</head>
+<body{body_attr}><a class="skip" href="#main">본문 바로가기</a><header class="top"><a class="brand" href="{prefix}index.html">커피 온톨로지 위키</a><nav aria-label="사이트 메뉴">{nav}</nav></header>
+<main id="main" tabindex="-1">{body}</main>{footer}</body></html>"""
 
 
 def write(rel: str, text: str) -> None:
     p = OUT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(text, encoding="utf-8")
+    p.write_text(text, encoding="utf-8", newline="\n")
+
+
+PRIVATE_PATH = re.compile(
+    r"(?<![A-Za-z])[A-Za-z]:[\\/]|\\\\[^\s\\<>]+[\\/]|(?:file|obsidian)://|"
+    r"(?<![\w/:])/(?:Users|home|private|mnt/[a-z])/|\bAppData[\\/]", re.IGNORECASE
+)
+PRIVATE_KEY = re.compile(
+    r"-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----|\b(?:sk-[A-Za-z0-9_-]{16,}|"
+    r"gh[pousr]_[A-Za-z0-9]{24,}|github_pat_[A-Za-z0-9_]{24,}|AIza[A-Za-z0-9_-]{35}|"
+    r"(?:AKIA|ASIA)[A-Z0-9]{16}|xox[baprs]-[A-Za-z0-9-]{10,})\b|"
+    r"[?&](?:api[_-]?key|token|access[_-]?token|secret|password)=[^&\s\"'<>]+", re.IGNORECASE
+)
+
+
+def verify_concept_output(stage, private_paths):
+    known = [path.replace("\\", "/").casefold() for path in private_paths if path]
+    for file in stage.rglob("*"):
+        if not file.is_file():
+            continue
+        if file.relative_to(stage).parts[0] == "fonts" and file.suffix == ".woff2":
+            with file.open("rb") as font:
+                if font.read(4) != b"wOF2":
+                    raise ValueError("웹 글꼴 파일 형식을 확인해 주세요.")
+            continue
+        if is_icon(file.relative_to(stage)):
+            if not file.read_bytes().startswith(PNG_HEAD):
+                raise ValueError("앱 아이콘 파일 형식을 확인해 주세요.")
+            continue
+        if is_picture(file.relative_to(stage)):
+            head = file.read_bytes()[:12]
+            if head[:4] != b"RIFF" or head[8:] != b"WEBP":
+                raise ValueError(f"지구본 그림 파일 형식을 확인해 주세요. {file.name}")
+            continue
+        if is_library(file.relative_to(stage)):
+            if not library_unchanged(file):
+                raise ValueError(f"지구본 라이브러리가 처음 받은 것과 다릅니다. {file.name}")
+            continue
+        for number, row in enumerate(file.read_text(encoding="utf-8").splitlines(), 1):
+            decoded = unquote(html.unescape(html.unescape(row)))
+            normalized = decoded.replace("\\", "/").casefold()
+            if PRIVATE_PATH.search(decoded) or any(path in normalized for path in known) or PRIVATE_KEY.search(decoded):
+                raise ValueError(f"공개 가능한 내용인지 확인해 주세요. {file.relative_to(stage).as_posix()}:{number}")
+
+
+def load_seed_status():
+    return seed_status((ROOT / "db" / "seed.sql").read_text(encoding="utf-8"))
+
+
+def render_concept(note, *, wiki_concepts, wiki_sources, predicates, relations, relation_section):
+    body = article(note, concepts=concepts, sources=sources, domains=DOMAIN, kinds=KIND,
+                   wiki_concepts=wiki_concepts, wiki_sources=wiki_sources, predicates=predicates,
+                   relations=relations, relation_section=relation_section, md=md,
+                   inline=lambda text, prefix: inline(scrub(text), prefix))
+    head = '<link rel="stylesheet" href="../concept.css">'
+    return page(note["stem"], body, "../", "tree.html", head, concept=True)
+
+
+def copy_theme(target):
+    for name in ("style.css", "concept.css", "graph.css", "table-scroll.js", "search.js",
+                 "wiki-search.js", "graph.js", "graph-layout.js", "app.js"):
+        shutil.copyfile(SITE / name, target / name)
+    fonts = target / "fonts"
+    fonts.mkdir(exist_ok=True)
+    for asset in sorted((SITE / "fonts").glob("song-myung-*")):
+        if asset.is_file():
+            shutil.copyfile(asset, fonts / asset.name)
+    copy_globe(SITE, target)
+
+
+def remove_stale_files(stage, destination):
+    """전체 빌드에서 더 만들지 않는 파일을 지운다."""
+    for file in sorted(destination.rglob("*")):
+        if file.is_file() and not file.is_relative_to(stage) and not (stage / file.relative_to(destination)).exists():
+            file.unlink()
+
+
+def publish_files(stage, destination):
+    for file in sorted(stage.rglob("*")):
+        if file.is_file():
+            target = destination / file.relative_to(stage)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            file.replace(target)
 
 
 def chip(text: str, cls: str = "") -> str:
     return f'<span class="chip {cls}">{html.escape(text)}</span>'
-
-
-def status_chip(fm: dict) -> str:
-    return chip("DB 반영", "ok") if fm.get("db_status") == "in_db" else chip("검수 전", "todo")
 
 
 # ---------- 트리 ----------
@@ -262,15 +377,18 @@ def depth(c: dict) -> int:
     return 1 + max((depth(k) for k in c["kids"]), default=0) if c["kids"] else 0
 
 
-def tree_html(c: dict, level: int = 0) -> str:
+def tree_html(c: dict, wiki_concepts, level: int = 0) -> str:
     fm = c["fm"]
-    label = (f'<a href="concepts/{c["slug"]}.html">{html.escape(c["stem"])}</a>'
-             f'<span class="kind">{KIND.get(fm.get("kind"), fm.get("kind", ""))}</span>'
-             + (chip("DB", "ok") if fm.get("db_status") == "in_db" else ""))
+    concept = wiki_concepts[fm["concept_id"]]
+    display_name = branch_label(c, DOMAIN)
+    search_names = html.escape(f'{display_name} {c["stem"]}'.lower())
+    label = (f'<a href="{html.escape(concept["url"])}">{html.escape(display_name)}</a>'
+             f'<span class="kind">{KIND.get(concept["kind"], concept["kind"])}</span>'
+             + (status_badge(True) if concept["status"] == "applied" else ""))
     if not c["kids"]:
-        return f'<div class="leaf" data-name="{html.escape(c["stem"].lower())}">{label}</div>'
-    kids = "".join(tree_html(k, level + 1) for k in c["kids"])
-    return (f'<details{" open" if level < 1 else ""} data-name="{html.escape(c["stem"].lower())}"><summary>{label}'
+        return f'<div class="leaf" data-name="{search_names}">{label}</div>'
+    kids = "".join(tree_html(k, wiki_concepts, level + 1) for k in c["kids"])
+    return (f'<details{" open" if level < 1 else ""} data-name="{search_names}"><summary>{label}'
             f'<span class="n">{count(c)}</span></summary><div class="kids">{kids}</div></details>')
 
 
@@ -378,78 +496,10 @@ def bar_chart(rounds: list[dict]) -> str:
             f'<text x="{left}" y="{h - 6}" class="lab" text-anchor="start">차수</text></svg>')
 
 
-def build(vault: Path, log: Path | None, use_db: bool) -> None:
-    load_notes(vault)
-    root = build_tree()
-    rounds = parse_rounds(log)
-    db = db_counts(use_db)
-    cand, cand_body = candidate_counts(vault)
-    in_db = sum(1 for c in concepts.values() if c["fm"].get("db_status") == "in_db")
-    snaps = {s["date"]: s for s in load_json("snapshots.json", [])}
-    snaps[TODAY] = {"date": TODAY, "concept_notes": len(concepts), "source_notes": len(sources), "concepts_in_db": in_db,
-                    "db_concepts": db.get("rows", {}).get("concept"), "db_relations": db.get("rows", {}).get("claim_revision"),
-                    "candidate_concepts": cand["concepts"], "candidate_relations": cand["relations"]}
-    snaps = sorted(snaps.values(), key=lambda s: s["date"])
-    save_json("snapshots.json", snaps)
-    checks = load_json("question_checks.json", [])
-
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir()
-    shutil.copy(SITE / "style.css", OUT / "style.css")
-    (OUT / ".nojekyll").write_text("", encoding="utf-8")
-
-    # 개념과 출처 노트
-    for c in concepts.values():
-        fm = c["fm"]
-        chips = chip(KIND.get(fm.get("kind"), str(fm.get("kind", "")))) + "".join(
-            chip(DOMAIN.get(d, d), "dom") for d in fm.get("domains") or []) + status_chip(fm)
-        body = f'<h1>{html.escape(c["stem"])}</h1><p class="chips">{chips}</p>{md(c["body"], "../")}'
-        write(f'concepts/{c["slug"]}.html', page(c["stem"], body, "../"))
-    for s in sources.values():
-        fm = s["fm"]
-        url = str(fm.get("url") or "")
-        meta = chip(f'확인일 {fm.get("checked_on")}') if fm.get("checked_on") else ""
-        link = f'<p><a class="src" href="{html.escape(url)}" target="_blank" rel="noopener">원문 열기</a></p>' if url.startswith("http") else ""
-        body = f'<h1>{html.escape(s["stem"])}</h1><p class="chips">{chip("출처")}{meta}</p>{link}{md(s["body"], "../")}'
-        write(f'sources/{s["slug"]}.html', page(s["stem"], body, "../"))
-
-    # 홈
-    doms = sorted(root["kids"], key=lambda k: -count(k))
-    dom_rows = "".join(f'<tr><td><a href="concepts/{d["slug"]}.html">{html.escape(d["stem"])}</a></td>'
-                       f'<td class="num">{count(d) + 1}</td><td class="num">{depth(d)}단계</td></tr>' for d in doms)
-    recent = "".join(f'<li><strong>{r["round"]}차</strong> ({r["date"]}, {r["author"]}) 누적 {r["total"]}개 · {html.escape(r["summary"])}</li>'
-                     for r in reversed(rounds[-3:]))
-    rows = db.get("rows", {})
-    home = f"""<h1>커피 온톨로지 위키</h1>
-<p class="lead">커피를 나무와 품종에서 한 잔의 음료, 무역과 문화까지 하나의 줄기로 정리하는 개인 위키입니다. 노트마다 근거로 쓴 출처와 확인일을 적고, 검수한 개념과 관계는 PostgreSQL DB로 옮깁니다.</p>
-<div class="stats">
-<div><b>{len(concepts)}</b><span>개념 노트</span></div>
-<div><b>{len(sources)}</b><span>출처 노트</span></div>
-<div><b>{rows.get("concept", "?")} / {rows.get("claim_revision", "?")}</b><span>DB에 들어간 개념 / 관계</span></div>
-<div><b>{cand["concepts"] + cand["relations"]}</b><span>DB 검수 대기 (개념 {cand["concepts"]}, 관계 {cand["relations"]})</span></div>
-</div>
-<h2>키워 가는 방법</h2>
-<ol class="loop">
-<li><strong>위키 넓히기</strong> · AI가 공식 출처를 열어 개념 노트를 차수별로 더합니다. 지금 {rounds[-1]["round"]}차까지 진행했습니다. <a href="progress.html">발전 기록</a></li>
-<li><strong>DB 검수</strong> · 위키가 제안한 개념과 관계를 사람이 검수해 DB에 넣습니다. 지금은 SCA 커핑 사례만 들어가 있습니다. <a href="db.html">DB 구조</a></li>
-<li><strong>질문 확인</strong> · 떠올린 질문에 위키와 DB로 답할 수 있는지 확인하고, 답하지 못한 원인을 다음 수집과 검수에 반영합니다.</li>
-</ol>
-<h2>분야 9개</h2>
-<p>모든 개념은 <a href="concepts/{root["slug"]}.html">커피</a> 아래 분야 시작점 9개 중 하나로 이어집니다. 전체는 <a href="tree.html">개념 트리</a>에서 볼 수 있습니다. 노트 수에는 분야 시작점 노트도 들어 있고, 깊이는 분야 시작점을 0단계로 셉니다.</p>
-<div class="tablewrap"><table><thead><tr><th>분야 시작점</th><th>노트 수</th><th>가장 깊은 노트</th></tr></thead><tbody>{dom_rows}</tbody></table></div>
-<h2>최근 기록</h2><ul>{recent}</ul>"""
-    _, hub = split_front((vault / HUB_REL / "커피 온톨로지 위키.md").read_text(encoding="utf-8"))
-    quick = re.search(r"^## 빠른 탐색\n(.*?)(?=^## |\Z)", hub, re.S | re.M)
-    if quick:
-        home = home.replace("<h2>분야 9개</h2>", "<h2>먼저 읽어 볼 질문</h2><p>위키로 답할 수 있게 정리한 질문과 먼저 읽을 노트입니다.</p>"
-                            + md(quick.group(1), "") + "<h2>분야 9개</h2>", 1)
-    write("index.html", page("홈", home, "", "index.html"))
-
-    # 개념 트리
+def render_tree(root, wiki_concepts):
     tree = f"""<h1>개념 트리</h1><p>커피에서 시작하는 줄기를 따라 개념 노트 {len(concepts)}편을 펼쳐 봅니다. 숫자는 아래에 달린 노트 수입니다.</p>
 <p><input id="q" type="search" placeholder="개념 이름 찾기" aria-label="개념 이름 찾기"> <button id="all">모두 펼치기</button> <button id="reset">처음처럼</button></p>
-<div id="tree">{tree_html(root)}</div>
+<div id="tree">{tree_html(root, wiki_concepts)}</div>
 <script>
 const items=[...document.querySelectorAll('#tree [data-name]')];
 const dets=[...document.querySelectorAll('#tree details')];
@@ -460,9 +510,98 @@ items.forEach(e=>{{const hit=e.dataset.name.includes(q)||[...e.querySelectorAll(
 document.getElementById('all').onclick=()=>{{document.getElementById('q').value='';reset();dets.forEach(d=>d.open=true);}};
 document.getElementById('reset').onclick=()=>{{document.getElementById('q').value='';reset();}};
 </script>"""
-    write("tree.html", page("개념 트리", tree, "", "tree.html"))
+    return page("개념 트리", tree, "", "tree.html")
 
-    # 발전 기록
+
+def render_search():
+    body = """<div class="wiki-search">
+<h1>검색</h1>
+<noscript><p>개념 트리에서 이름을 찾아볼 수 있습니다. <a href="tree.html">개념 트리 보기</a></p></noscript>
+<div id="search-app" hidden>
+  <form id="search-form" role="search" aria-label="개념 검색" hidden>
+    <label for="search-q">개념 검색</label>
+    <input type="search" id="search-q" name="q" autocomplete="off" placeholder="이름이나 설명을 입력하세요">
+    <details id="search-filter-panel" open>
+      <summary>거르기<span id="search-filter-count"></span></summary>
+      <div class="search-filters">
+        <label for="search-domain">분야
+          <select id="search-domain" name="domain"><option value="">모든 분야</option></select>
+        </label>
+        <label for="search-kind">종류
+          <select id="search-kind" name="kind"><option value="">모든 종류</option></select>
+        </label>
+        <label for="search-db-status">DB 상태
+          <select id="search-db-status" name="status">
+            <option value="">모든 상태</option><option value="applied">반영됨</option><option value="proposed">제안</option>
+          </select>
+        </label>
+      </div>
+    </details>
+  </form>
+  <p id="search-status" role="status" aria-atomic="true"></p>
+  <div id="search-error" hidden><button id="search-retry" type="button">다시 시도</button></div>
+  <div id="search-empty" class="search-actions" hidden>
+    <button id="search-clear" type="button">검색 조건 지우기</button>
+    <a href="tree.html">개념 트리 보기</a>
+  </div>
+  <ul id="search-results" role="list" aria-label="검색 결과"></ul>
+</div>
+</div>"""
+    return page("검색", body, "", "search.html", '<script src="search.js" type="module"></script>')
+
+
+def render_graph():
+    body = """<div class="wiki-graph">
+<h1>관계도</h1>
+<noscript><p>개념 트리에서 관계를 읽을 수 있습니다. <a href="tree.html">개념 트리 보기</a></p></noscript>
+<div id="graph-app" hidden>
+  <p id="graph-status" role="status" aria-atomic="true"></p>
+  <button id="graph-retry" type="button" hidden>다시 시도</button>
+  <form id="graph-search" role="search" aria-label="개념 찾기" hidden>
+    <label for="graph-query">개념 찾기</label>
+    <input type="search" id="graph-query" autocomplete="off">
+    <p id="graph-search-status" class="graph-search-status" role="status" aria-atomic="true" hidden></p>
+    <ul id="graph-search-results" class="graph-search-results" aria-label="찾은 개념" role="list" hidden></ul>
+  </form>
+  <nav id="graph-recent" class="graph-recent" aria-label="지나온 개념" hidden>
+    <p>지나온 개념</p><ol role="list"></ol>
+  </nav>
+  <section id="graph-start" hidden>
+    <h2>분야 고르기</h2>
+    <ul id="graph-domains" class="graph-domains" role="list"></ul>
+  </section>
+  <section id="graph-view" hidden>
+    <h2 id="graph-current" tabindex="-1"></h2>
+    <a id="graph-detail" class="graph-touch">개념 상세 보기</a>
+    <div id="graph-neighborhood">
+      <details id="graph-diagram" open>
+        <summary>그림 보기</summary>
+        <ul class="graph-legend" aria-label="선의 뜻" role="list">
+          <li>관계</li><li>읽는 갈래</li>
+        </ul>
+        <div id="graph-diagram-actions" class="graph-actions"></div>
+        <div id="graph-canvas"></div>
+      </details>
+      <section id="graph-neighbors">
+        <h3>이어진 개념</h3>
+        <div id="graph-lists" class="graph-lists"></div>
+      </section>
+      <section id="graph-evidence" aria-labelledby="graph-evidence-title" tabindex="-1" hidden>
+        <h3 id="graph-evidence-title">관계 근거</h3>
+        <div id="graph-evidence-content"></div>
+      </section>
+    </div>
+    <section id="graph-fallback" hidden>
+      <p>기록된 관계가 없습니다. 줄기에서 이어지는 개념을 볼 수 있습니다.</p>
+      <div id="graph-branches" class="graph-lists"></div>
+    </section>
+  </section>
+</div>
+</div>"""
+    head = '<link rel="stylesheet" href="graph.css"><script src="graph.js" type="module"></script>'
+    return page("관계도", body, "", "graph.html", head)
+
+def render_progress(rounds, snaps, checks):
     rrows = "".join(f'<tr><td>{r["round"]}</td><td>{r["date"]}</td><td>{r["author"]}</td><td class="num">{r["total"] or ""}</td>'
                     f'<td class="num">{("+" + str(r["added"])) if r.get("added") else ""}</td><td>{html.escape(r["summary"])}</td></tr>'
                     for r in reversed(rounds))
@@ -477,13 +616,102 @@ document.getElementById('reset').onclick=()=>{{document.getElementById('q').valu
 <p class="note">자료: 위키 수집 진행기록. 1~3차는 합계만 있습니다. 4~13차는 Claude Code, 14차부터는 Codex가 수집했습니다.</p>
 <div class="tablewrap"><table class="rounds"><thead><tr><th>차수</th><th>날짜</th><th>작성</th><th>누적</th><th>추가</th><th>내용</th></tr></thead><tbody>{rrows}</tbody></table></div>
 <h2>현황 기록</h2>
-<div class="tablewrap"><table><thead><tr><th>날짜</th><th>개념 노트</th><th>출처 노트</th><th>DB 개념</th><th>DB 관계</th><th>검수 대기 개념</th><th>검수 대기 관계</th></tr></thead><tbody>{srows}</tbody></table></div>
+<div class="tablewrap"><table><thead><tr><th>날짜</th><th>개념 노트</th><th>출처 노트</th><th>DB 개념</th><th>DB 관계</th><th>제안 개념</th><th>제안 관계</th></tr></thead><tbody>{srows}</tbody></table></div>
 <h2>질문 확인 기록</h2>
 <p>떠올린 질문에 위키와 DB로 답할 수 있는지 확인한 결과입니다.</p>
 <div class="tablewrap"><table><thead><tr><th>날짜</th><th>질문</th><th>답한 쪽</th><th>결과</th><th>메모</th></tr></thead><tbody>{qrows}</tbody></table></div>"""
-    write("progress.html", page("발전 기록", prog, "", "progress.html"))
+    open_history = """<script>
+const historySection = document.getElementById('concept-history');
+function openConceptHistory() {
+    const entry = document.getElementById(location.hash.slice(1));
+    if (!entry?.classList.contains('concept-history-item') || !historySection.contains(entry)) return;
+    historySection.open = true;
+    entry.open = true;
+    requestAnimationFrame(() => entry.scrollIntoView());
+}
+openConceptHistory();
+window.addEventListener('hashchange', openConceptHistory);
+</script>"""
+    return page("발전 기록", prog + authorship_history(concepts, md) + open_history, "", "progress.html")
+
+
+def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> None:
+    load_notes(vault)
+    root = build_tree()
+    if root is None:
+        raise ValueError("볼트에서 개념 노트를 읽지 못했습니다.")
+    seed = load_seed_status()
+    rounds = load_json("rounds.json", []) if site_only else parse_rounds(log)
+    db = db_counts(use_db and not site_only)
+    cand, cand_body = candidate_counts(vault)
+    _, gbody = split_front((vault / HUB_REL / "커피 용어장.md").read_text(encoding="utf-8"))
+    search_words = json.loads((SITE / "search_words.json").read_text(encoding="utf-8"))["words"]
+    wiki, relation_sections = build_wiki_data(
+        concepts, sources, DOMAIN, KIND, seed, gbody, cand_body, search_words, cells=cells, inline=inline, md=md)
+    wiki_concepts = {entry["id"]: entry for entry in wiki["concepts"]}
+    wiki_sources = {entry["id"]: entry for entry in wiki["sources"]}
+    predicates = {entry["id"]: entry["label"] for entry in wiki["predicates"]}
+    relations = defaultdict(list)
+    for relation in wiki["relations"]:
+        relations[relation["s"]].append(relation)
+        if relation["o"] != relation["s"]:
+            relations[relation["o"]].append(relation)
+    in_db = sum(1 for c in concepts.values() if c["fm"].get("db_status") == "in_db")
+    snaps = {s["date"]: s for s in load_json("snapshots.json", [])}
+    if not site_only:
+        snaps[TODAY] = {"date": TODAY, "concept_notes": len(concepts), "source_notes": len(sources), "concepts_in_db": in_db,
+                        "db_concepts": db.get("rows", {}).get("concept"), "db_relations": db.get("rows", {}).get("claim_revision"),
+                        "candidate_concepts": cand["concepts"], "candidate_relations": cand["relations"]}
+    snaps = sorted(snaps.values(), key=lambda item: item["date"])
+    if not site_only:
+        save_json("snapshots.json", snaps)
+    checks = load_json("question_checks.json", [])
+
+    copy_theme(OUT)
+    (OUT / ".nojekyll").write_text("", encoding="utf-8")
+
+    # 개념과 출처 노트
+    for c in concepts.values():
+        concept_id = c["fm"]["concept_id"]
+        write(wiki_concepts[concept_id]["url"], render_concept(
+            c, wiki_concepts=wiki_concepts, wiki_sources=wiki_sources, predicates=predicates,
+            relations=relations[concept_id], relation_section=relation_sections[concept_id]))
+    for s in sources.values():
+        source = wiki_sources[s["fm"]["source_id"]]
+        url = source["url"]
+        meta = chip(f'확인일 {source["checkedOn"]}') if source["checkedOn"] else ""
+        link = f'<p><a class="src" href="{html.escape(url)}" target="_blank" rel="noopener">원문 열기</a></p>' if url else ""
+        body = f'<h1>{html.escape(s["stem"])}</h1><p class="chips">{chip("출처")}{meta}</p>{link}{md(s["body"], "../")}'
+        write(source["page"], page(s["stem"], body, "../"))
+
+    _, hub = split_front((vault / HUB_REL / "커피 온톨로지 위키.md").read_text(encoding="utf-8"))
+    by_name = {concept["name"]: concept for concept in wiki["concepts"]}
+    questions, missing = read_questions(hub, by_name)
+    missing = [name for name in missing if name.split("#")[0] not in SPECIAL]
+    if missing:
+        print(f"[확인 필요] 빠른 탐색 질문이 가리키는 개념 노트가 없다: {missing}")
+    domain_pages = DomainPages(wiki, questions, inline)
+    created = {c["fm"]["concept_id"]: str(c["fm"].get("created") or "") for c in concepts.values()}
+    # DB를 읽지 않은 빌드는 마지막으로 읽은 값을 쓴다.
+    last_db = next((x for x in reversed(snaps) if x.get("db_concepts") is not None), {})
+    home_db = db if db.get("rows") else {"rows": {"concept": last_db.get("db_concepts"),
+                                                 "claim_revision": last_db.get("db_relations") or 0}}
+    write("index.html", page("홈", render_home(domain_pages, created, rounds, home_db, cand), "", "index.html"))
+    write("domains.html", page("분야", domain_pages.render_index(), "", "domains.html"))
+    write("questions.html", page("질문", domain_pages.render_questions(), "", "questions.html"))
+    for domain in wiki["domains"]:
+        write(f'domains/{domain["id"]}.html', page(domain["name"], domain_pages.render(domain), "../", "domains.html"))
+    write("tree.html", render_tree(root, wiki_concepts))
+    write("search.html", render_search())
+    write("graph.html", render_graph())
+    write("globe.html", page("지구본", GLOBE_BODY, "", "globe.html", GLOBE_HEAD, globe=True))
+    if broken := broken_wiki_links(OUT):
+        raise ValueError(f"지구본이 가리키는 위키 페이지가 없습니다. {broken}")
+    write("data/wiki.json", json.dumps(wiki, ensure_ascii=False, indent=2) + "\n")
+    write("progress.html", render_progress(rounds, snaps, checks))
 
     # DB 구조
+    rows = db.get("rows", {})
     desc = {"domain": "분야", "concept": "개념(ID, 이름, 종류)", "concept_domain": "개념이 속한 분야", "concept_alias": "개념의 다른 이름",
             "predicate": "관계 유형", "claim": "관계 하나마다 붙는 ID", "claim_revision": "관계의 판본(주어, 관계, 대상, 근거 기간, 검수 상태, 출처)",
             "source_edition": "출처 문서와 확인일", "article": "개념 설명 글", "paragraph": "글의 문단", "paragraph_evidence": "문단이 근거로 쓴 관계",
@@ -492,6 +720,8 @@ document.getElementById('reset').onclick=()=>{{document.getElementById('q').valu
     preds = ", ".join(f'{html.escape(p["name"])}(<code>{p["id"]}</code>)' for p in db.get("predicates", []))
     ctypes = "".join(f"<li>{html.escape(k)} {v}건</li>" for k, v in sorted(cand["by_type"].items(), key=lambda x: -x[1]))
     erd = (SITE / "erd.mmd").read_text(encoding="utf-8")
+    links = "".join(f"<li><code>{a}</code> 하나에 <code>{b}</code> 여러 개 ({html.escape(label)})</li>"
+                    for a, b, label in re.findall(r'^\s*(\w+) \|\|--\S+ (\w+) : "(.+?)"', erd, re.M))
     due_text = "".join(f" 현재 관계 {d['count']}건은 {d['date']} 전에 원문을 다시 확인해야 하고, 그날부터 현재 관계 조회에서 빠집니다."
                        for d in db.get("due", []))
     dbp = f"""<h1>DB 구조</h1>
@@ -503,21 +733,24 @@ document.getElementById('reset').onclick=()=>{{document.getElementById('q').valu
 <li><strong>로트 검수 설계</strong> · <code>schema.sql</code>에는 원두 로트의 관계 후보를 사람이 검수하는 표 3개(<code>lot_source</code>, <code>lot_candidate</code>, <code>lot_review</code>)가 있지만 운영 DB에는 아직 만들지 않았습니다. 아래 그림은 운영 DB에 있는 표만 그렸습니다.</li>
 </ul>
 <pre class="mermaid">{html.escape(erd)}</pre>
+<h2>표 사이의 연결</h2><p>괄호 안은 두 표를 잇는 뜻입니다.</p><ul>{links}</ul>
 <h2>표와 행 수</h2><p class="note">{db.get("checked_on", "")} 기준</p>
 <div class="tablewrap"><table><thead><tr><th>표</th><th>행</th><th>담는 것</th></tr></thead><tbody>{trow}</tbody></table></div>
 <h2>관계 유형</h2><p>DB에 있는 관계 유형: {preds}</p>
 <p>위키가 제안한 관계 {cand["relations"]}건의 유형:</p><ul>{ctypes}</ul>
 <p>DB에 없는 유형은 검수 전에 관계 유형을 늘릴지 먼저 정해야 합니다.</p>"""
-    head = ('<script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";'
-            'mermaid.initialize({startOnLoad:false,theme:"neutral"});await mermaid.run();</script>')
+    # 그림 도구를 받지 못하면 그림 원본을 숨긴다. 같은 내용이 바로 아래 목록에 있다.
+    head = ('<script type="module">try{const {default:mermaid}=await import('
+            '"https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs");'
+            'mermaid.initialize({startOnLoad:false,theme:"neutral"});await mermaid.run();}'
+            'catch{document.querySelector("pre.mermaid").hidden=true}</script>')
     write("db.html", page("DB 구조", dbp, "", "db.html", head))
 
     # DB 반영 후보, 용어장
     cbody = (f'<h1>DB 반영 후보</h1><p>위키가 DB에 넣자고 제안한 개념 {cand["concepts"]}건과 관계 {cand["relations"]}건입니다. '
-             f'모두 검수 전입니다.</p>' + md(cand_body, ""))
+             f'{status_badge(False)}</p>' + md(cand_body, ""))
     write("candidates.html", page("DB 반영 후보", cbody, "", "candidates.html"))
-    _, gbody = split_front((vault / HUB_REL / "커피 용어장.md").read_text(encoding="utf-8"))
-    write("glossary.html", page("용어장", "<h1>커피 용어장</h1>" + md(gbody, ""), "", "glossary.html"))
+    write("glossary.html", page("용어장", "<h1>커피 용어장</h1>" + md(gbody, "", glossary=True), "", "glossary.html"))
 
     # 참고 프로젝트: 반영 상태는 site/data/reference_status.json에서 프로젝트별로 고친다
     rstat = load_json("reference_status.json", {"checked_on": TODAY, "default": "설계만 참고, 옮긴 것 없음", "projects": {}})
@@ -549,8 +782,32 @@ document.getElementById('reset').onclick=()=>{{document.getElementById('q').valu
 <div class="tablewrap"><table class="refs"><thead><tr><th>프로젝트</th><th>참고하는 분야</th><th>반영 상태</th><th>이용 조건</th><th>확인일</th></tr></thead><tbody>{"".join(ref_rows)}</tbody></table></div>"""
     write("references.html", page("참고 프로젝트", rbody, "", "references.html"))
 
-    leaks = [str(p.relative_to(OUT)) for p in OUT.rglob("*.html") if re.search(r"[A-Za-z]:\\\\|Users[\\/]ENCO|AppData", p.read_text(encoding="utf-8"))]
-    print(f"개념 {len(concepts)}, 출처 {len(sources)}, 차수 {len(rounds)}, 후보 {cand}, 경로 노출 {len(leaks)}건 {leaks[:5]}")
+    write("offline.html", page("오프라인", OFFLINE_BODY, "", ""))
+    write_app_files(SITE, OUT)
+
+    print(f"개념 {len(concepts)}, 출처 {len(sources)}, 차수 {len(rounds)}, 후보 {cand}")
+
+
+def build_staged(vault, log, use_db, private_paths, *, site_only=False):
+    global OUT
+    destination = OUT
+    destination.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".site-build-", dir=destination) as directory:
+        stage = Path(directory)
+        try:
+            OUT = stage
+            build(vault, log, use_db, site_only=site_only)
+            old_concepts = {file.name for file in (destination / "concepts").glob("*.html")}
+            new_concepts = {file.name for file in (stage / "concepts").glob("*.html")}
+            missing = old_concepts - new_concepts
+            if site_only and missing:
+                raise ValueError(f"주소가 유지되지 않는 기존 개념 페이지가 {len(missing)}개 있습니다.")
+            verify_concept_output(stage, private_paths)
+        finally:
+            OUT = destination
+        if not site_only:
+            remove_stale_files(stage, destination)
+        publish_files(stage, destination)
 
 
 def main() -> None:
@@ -558,15 +815,22 @@ def main() -> None:
     ap.add_argument("--vault")
     ap.add_argument("--log")
     ap.add_argument("--no-db", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--concept-only", action="store_true", help="--site-only와 같은 방식으로 사이트를 갱신합니다.")
+    mode.add_argument("--site-only", action="store_true", help="기록 JSON과 DB 사본을 고치지 않고 사이트를 갱신합니다.")
     a = ap.parse_args()
     local = json.loads((SITE / "local_paths.json").read_text(encoding="utf-8")) if (SITE / "local_paths.json").exists() else {}
     vault = Path(a.vault or local["vault"])
+    private_paths = [str(vault), *(local.get(key) for key in ("vault", "log", "project"))]
+    if a.concept_only or a.site_only:
+        build_staged(vault, None, False, private_paths, site_only=True)
+        return
     log = Path(a.log or local.get("log", "")) if (a.log or local.get("log")) else None
     if local.get("project"):  # DB 정의 파일은 원본 폴더에서 복사해 둘이 어긋나지 않게 한다
         (ROOT / "db").mkdir(exist_ok=True)
         for name in ("schema.sql", "seed.sql"):
             shutil.copy(Path(local["project"]) / name, ROOT / "db" / name)
-    build(vault, log, not a.no_db)
+    build_staged(vault, log, not a.no_db, private_paths)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지구본 · 커피 온톨로지 위키</title><link rel="stylesheet" href="style.css">
+<script src="table-scroll.js" defer></script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#faf7f2"><link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><script src="app.js" defer></script><link rel="stylesheet" href="globe/globe.css"><script src="globe/topojson-client.min.js" defer></script><script src="globe/globe.gl.min.js" defer></script><script src="globe/map.js" defer></script><script src="globe/data.js" defer></script><script src="globe/scene.js" defer></script><script src="globe/globe.js" defer></script></head>
+<body class="globe-page"><a class="skip" href="#main">본문 바로가기</a><header class="top"><a class="brand" href="index.html">커피 온톨로지 위키</a><nav aria-label="사이트 메뉴"><a href="index.html">홈</a><a href="search.html">검색</a><a href="domains.html">분야</a><a href="graph.html">관계도</a><a href="globe.html" class="on" aria-current="page">지구본</a><a href="tree.html">개념 트리</a><a href="glossary.html">용어장</a><a href="questions.html">질문</a><a href="progress.html">발전 기록</a><a href="db.html">DB 구조</a><a href="candidates.html">DB 반영 후보</a><a href="references.html">참고 프로젝트</a></nav></header>
+<main id="main" tabindex="-1"><div class="stage" id="stage">
+  <div id="globe" aria-hidden="true"></div>
+  <div id="ships" aria-hidden="true"></div>
+  <div class="scene" id="scene" role="group" aria-label="커피가 거치는 곳을 차례로 그린 그림" hidden></div>
+  <p class="nogl" id="nogl" hidden>이 브라우저에서는 3D 지구본을 그릴 수 없습니다. 목록으로 같은 내용을 볼 수 있습니다.</p>
+  <div class="tools" id="tools" hidden>
+    <button type="button" id="home" aria-label="세계로 돌아가기">세계<span class="wide">로 돌아가기</span></button>
+    <span class="seg" id="mode" role="group" aria-label="이동 경로를 보는 방식" hidden><button type="button" id="aspic" aria-pressed="true">그림</button><button type="button" id="asmap" aria-pressed="false">지구본</button></span>
+    <button type="button" id="pause" hidden>멈추기</button>
+    <button type="button" id="zin" aria-label="확대">+</button>
+    <button type="button" id="zout" aria-label="축소">−</button>
+    <button type="button" id="help">보는 법</button>
+  </div>
+  <section class="guide" id="guide" aria-label="보는 법" hidden>
+    <h2>세 단계로 들어갑니다</h2>
+    <ol>
+      <li><b>나라</b>를 누르면 그 나라의 지역이 나옵니다.</li>
+      <li><b>지역</b>을 누르면 국내에서 파는 커피와 농장이 나옵니다.</li>
+      <li><b>커피가 들어온 길</b>에서는 농장부터 가공소를 거쳐 배나 비행기로 한국까지 따라갑니다.</li>
+    </ol>
+    <p>나라 색은 국내에 들어온 커피에서 가장 많이 보이는 품종입니다.</p>
+    <button type="button" id="guideok">시작하기</button>
+  </section>
+</div>
+<section id="panel" tabindex="-1" aria-label="지구본 내용" aria-live="polite">
+  <h1>커피 지구본</h1>
+  <p>국내에서 파는 생두가 어느 나라, 어느 지역, 어느 농장에서 왔는지 따라가 봅니다.</p>
+  <p>지구본을 불러오고 있습니다. 이 글이 계속 보이면 인터넷 연결을 확인하고 새로고침해 주세요.</p>
+  <p><a href="search.html">위키에서 찾아보기</a></p>
+</section></main></body></html>

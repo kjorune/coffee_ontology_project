@@ -1,0 +1,129 @@
+.wiki-graph :is(h2, h3, h4, h5, p) { overflow-wrap: anywhere }
+.wiki-graph h2 { margin-top: 24px }
+.wiki-graph h4, .wiki-graph h5 { margin: 0 0 6px }
+.wiki-graph h4 { font-size: 1rem }
+.wiki-graph h5 { margin-top: 12px; color: var(--muted); font-size: .875rem }
+.graph-touch, .wiki-graph noscript a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+}
+#graph-status:empty { margin: 0 }
+#graph-search { max-width: 640px; margin: 0 0 12px }
+#graph-search label { display: block; margin-bottom: 4px; font-weight: 600 }
+#graph-search input { width: 100% }
+.graph-search-status { margin: 8px 0 4px; color: var(--muted); font-size: .875rem }
+.graph-search-results {
+  max-height: 275px;
+  overflow: auto;
+  margin: 0;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+  list-style: none;
+}
+.graph-search-results li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+  padding-inline: 4px;
+}
+.graph-search-results li + li { border-top: 1px solid var(--line) }
+.graph-search-results small { color: var(--muted) }
+.graph-recent { margin: 8px 0 12px }
+.graph-recent p { margin: 0; color: var(--muted); font-size: .875rem }
+.graph-recent ol { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 0; list-style: none }
+.graph-domains {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+.graph-domains a {
+  display: flex;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+}
+#graph-diagram { margin-block: 12px }
+#graph-diagram > summary { min-height: 44px; padding-block: 10px; cursor: pointer }
+.graph-legend, .graph-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+}
+.graph-legend { padding: 0; list-style: none; color: var(--muted); font-size: .875rem }
+.graph-legend li { display: flex; align-items: center; gap: 6px }
+.graph-legend li::before { content: ""; width: 28px; border-top: 2px solid var(--muted) }
+.graph-legend li + li::before { border-top-style: dashed }
+#graph-canvas { width: 100% }
+.graph-svg { display: block; width: 100%; height: auto; fill: var(--fg) }
+.graph-svg-edge { fill: none; stroke: var(--muted); stroke-width: 1.3 }
+.graph-svg-reading { stroke-dasharray: 5 4 }
+.graph-svg-arrow { fill: var(--muted) }
+.graph-svg :is(.graph-svg-node, .graph-svg-center, .graph-svg-evidence) > rect {
+  rx: var(--radius-card);
+  fill: var(--soft);
+  stroke: var(--line);
+}
+.graph-svg .graph-svg-center > rect { fill: var(--bg); stroke: var(--fg); stroke-width: 2 }
+.graph-svg .graph-svg-evidence > rect { fill: var(--bg) }
+.graph-svg .graph-svg-evidence[aria-current="true"] > rect { stroke: var(--accent); stroke-width: 2 }
+.graph-svg a:hover > rect, .graph-svg a:focus-visible > rect { stroke: var(--accent); stroke-width: 2 }
+.graph-svg a:focus-visible { outline: none }
+.graph-svg .graph-svg-name, .graph-svg .graph-svg-group { font-size: 14px; font-weight: 600 }
+.graph-svg .graph-svg-direction, .graph-svg .graph-svg-center .graph-svg-name { font-size: 15px; font-weight: 700 }
+.graph-svg .graph-svg-action { fill: var(--accent); font-size: 13px; font-weight: 600 }
+.graph-svg .graph-svg-group { fill: var(--muted) }
+.graph-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.graph-list-lane {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+}
+.graph-list-lane ul, .graph-branch-links, .graph-sources { margin: 0; padding: 0; list-style: none }
+.graph-list-lane li {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 2px;
+  border-top: 1px solid var(--line);
+}
+.graph-list-lane li a { min-width: 0 }
+.graph-evidence-button { flex: none }
+.graph-evidence-button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent) }
+#graph-evidence {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+}
+#graph-evidence:focus { outline: 2px solid var(--accent); outline-offset: 3px }
+#graph-evidence h3 { margin-top: 0 }
+.graph-evidence-direction { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 12px }
+.graph-evidence-direction dt { color: var(--muted); font-size: .8125rem }
+.graph-evidence-direction dd { margin: 0; font-weight: 600 }
+.graph-db-status { font-size: .875rem }
+.graph-sources li { padding-block: 6px; border-top: 1px solid var(--line) }
+.graph-sources a { margin-inline-start: 10px }
+.graph-sources p { margin: 0; color: var(--muted); font-size: .875rem }
+@media (max-width: 600px) {
+  .graph-lists { grid-template-columns: minmax(0, 1fr) }
+  #graph-diagram { margin-block: 16px }
+}
+/* The heading receives focus after a move so that screen readers announce it. It is not a control. */
+#graph-current:focus { outline: none }

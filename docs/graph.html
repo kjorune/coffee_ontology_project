@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>관계도 · 커피 온톨로지 위키</title><link rel="stylesheet" href="style.css">
+<script src="table-scroll.js" defer></script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#faf7f2"><link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><script src="app.js" defer></script><link rel="stylesheet" href="graph.css"><script src="graph.js" type="module"></script></head>
+<body><a class="skip" href="#main">본문 바로가기</a><header class="top"><a class="brand" href="index.html">커피 온톨로지 위키</a><nav aria-label="사이트 메뉴"><a href="index.html">홈</a><a href="search.html">검색</a><a href="domains.html">분야</a><a href="graph.html" class="on" aria-current="page">관계도</a><a href="globe.html">지구본</a><a href="tree.html">개념 트리</a><a href="glossary.html">용어장</a><a href="questions.html">질문</a><a href="progress.html">발전 기록</a><a href="db.html">DB 구조</a><a href="candidates.html">DB 반영 후보</a><a href="references.html">참고 프로젝트</a></nav></header>
+<main id="main" tabindex="-1"><div class="wiki-graph">
+<h1>관계도</h1>
+<noscript><p>개념 트리에서 관계를 읽을 수 있습니다. <a href="tree.html">개념 트리 보기</a></p></noscript>
+<div id="graph-app" hidden>
+  <p id="graph-status" role="status" aria-atomic="true"></p>
+  <button id="graph-retry" type="button" hidden>다시 시도</button>
+  <form id="graph-search" role="search" aria-label="개념 찾기" hidden>
+    <label for="graph-query">개념 찾기</label>
+    <input type="search" id="graph-query" autocomplete="off">
+    <p id="graph-search-status" class="graph-search-status" role="status" aria-atomic="true" hidden></p>
+    <ul id="graph-search-results" class="graph-search-results" aria-label="찾은 개념" role="list" hidden></ul>
+  </form>
+  <nav id="graph-recent" class="graph-recent" aria-label="지나온 개념" hidden>
+    <p>지나온 개념</p><ol role="list"></ol>
+  </nav>
+  <section id="graph-start" hidden>
+    <h2>분야 고르기</h2>
+    <ul id="graph-domains" class="graph-domains" role="list"></ul>
+  </section>
+  <section id="graph-view" hidden>
+    <h2 id="graph-current" tabindex="-1"></h2>
+    <a id="graph-detail" class="graph-touch">개념 상세 보기</a>
+    <div id="graph-neighborhood">
+      <details id="graph-diagram" open>
+        <summary>그림 보기</summary>
+        <ul class="graph-legend" aria-label="선의 뜻" role="list">
+          <li>관계</li><li>읽는 갈래</li>
+        </ul>
+        <div id="graph-diagram-actions" class="graph-actions"></div>
+        <div id="graph-canvas"></div>
+      </details>
+      <section id="graph-neighbors">
+        <h3>이어진 개념</h3>
+        <div id="graph-lists" class="graph-lists"></div>
+      </section>
+      <section id="graph-evidence" aria-labelledby="graph-evidence-title" tabindex="-1" hidden>
+        <h3 id="graph-evidence-title">관계 근거</h3>
+        <div id="graph-evidence-content"></div>
+      </section>
+    </div>
+    <section id="graph-fallback" hidden>
+      <p>기록된 관계가 없습니다. 줄기에서 이어지는 개념을 볼 수 있습니다.</p>
+      <div id="graph-branches" class="graph-lists"></div>
+    </section>
+  </section>
+</div>
+</div></main>
+<footer><nav class="footer-links" aria-label="더 둘러보기"><a href="index.html">홈</a><a href="search.html">검색</a><a href="domains.html">분야</a><a href="graph.html">관계도</a><a href="globe.html">지구본</a><a href="tree.html">개념 트리</a><a href="glossary.html">용어장</a><a href="questions.html">질문</a><a href="progress.html">발전 기록</a><a href="db.html">DB 구조</a><a href="candidates.html">DB 반영 후보</a><a href="references.html">참고 프로젝트</a></nav><p>노트는 AI(Claude Code, Codex)가 공식 출처를 열어 작성하고 사용자가 검토하는 중입니다. <span class="status-label"><span class="status-badge proposed">제안</span><small class="status-hint">DB 검수 전</small></span></p>
+<p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 2026-12-24.</p></footer></body></html>

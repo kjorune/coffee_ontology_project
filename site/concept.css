@@ -1,0 +1,125 @@
+.concept-back,
+.concept-jump,
+.concept-mobile-source {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.concept-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 260px;
+  gap: 28px;
+  align-items: start;
+}
+
+.concept-entry {
+  max-width: 680px;
+  min-width: 0;
+}
+
+.concept-heading {
+  border-block-start: 2px solid var(--fg);
+  padding-block: 20px 12px;
+}
+
+.concept-heading h1 {
+  margin-block: 0 16px;
+}
+
+.concept-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.concept-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-card);
+  padding: 2px 12px;
+  max-width: 100%;
+}
+
+.concept-chip {
+  min-height: 32px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.concept-lead { color: var(--fg); margin: 0 0 12px; font-size: 1.125rem }
+.concept-mobile-source { display: none }
+.concept-muted { color: var(--muted) }
+
+.concept-context h2,
+.concept-rail h2 { font-size: 1rem; border: 0; padding: 0; margin: 0 0 12px }
+.concept-trail { margin-block: 0 24px; font-size: .875rem }
+.concept-trail ol { padding: 0; margin: 0; list-style: none }
+.concept-trail li { margin: 0; font-weight: 550 }
+.concept-trail li:not(:last-child) { padding-bottom: 4px }
+.concept-trail li[aria-current] { color: var(--fg); font-weight: 700 }
+.concept-trail a { display: inline-flex; align-items: center; min-height: 44px }
+.concept-fields ul, .concept-related ul, .concept-sources, .relation-group ul {
+  padding: 0;
+  list-style: none;
+}
+.concept-fields li + li, .concept-related li + li { border-top: 1px solid var(--line) }
+.concept-fields a, .concept-related a { display: flex; align-items: center; min-height: 44px }
+
+.concept-entry section, .concept-entry details { margin-block: 32px }
+.concept-entry h2 { margin: 0 0 12px; padding: 8px 0 0; font-size: 1.25rem }
+.concept-practice > summary { cursor: pointer; min-height: 44px; border-top: 1px solid var(--line); padding-block: 8px }
+.concept-practice > summary h2 { display: inline; border: 0; padding: 0; margin: 0 }
+.concept-entry p { margin-block: 0 12px }
+.concept-entry :is(pre, code, a) { overflow-wrap: anywhere }
+.concept-entry pre { white-space: pre-wrap }
+.concept-entry ul:not([class]) { padding-inline-start: 18px }
+.concept-entry th, .concept-entry td { white-space: normal; overflow-wrap: anywhere; min-width: 0 }
+.concept-entry table { table-layout: fixed }
+.concept-entry figure, .concept-entry img { max-width: 100% }
+
+.concept-card, .concept-sources li {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+  padding: 18px;
+}
+.concept-rail { color: var(--muted); font-size: .875rem }
+.concept-rail > p { padding-inline: 18px; margin-top: 8px }
+.concept-rail .concept-card p { margin: 0 }
+.concept-sources { display: grid; gap: 10px }
+.concept-sources li { padding: 10px 14px 12px }
+.concept-source-link { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px;
+  min-height: 44px; font-size: .9375rem; font-weight: 650 }
+.concept-source-link span, .concept-source-date { color: var(--muted); font-size: .8125rem; font-weight: 400 }
+.concept-sources .concept-source-date { margin: 0 }
+.concept-sources .concept-source-passage { margin: 6px 0 0; font-size: .875rem }
+.concept-authorship { font-size: .875rem; color: var(--muted) }
+.concept-authorship a { display: inline-block; padding-block: 8px }
+
+.relation-group h3 { padding-bottom: 8px; margin: 20px 0 0; font-size: 1rem }
+.concept-entry .relation-group ul { padding: 0 }
+.relation-group li { border-top: 1px solid var(--line); padding-block: 8px }
+.relation-evidence { display: block; color: var(--muted); font-size: .8125rem }
+.relation-group .relation-summary { margin: 0 0 6px; font-size: .875rem }
+.relation-group li > a, .relation-evidence a { display: inline-flex; align-items: center; min-height: 44px; max-width: 100% }
+@media (max-width: 1023px) {
+  .concept-layout { grid-template-columns: minmax(170px, 210px) minmax(0, 680px) }
+  .concept-rail { grid-column: 2 }
+}
+
+@media (max-width: 767px) {
+  .concept-layout { display: block }
+  .concept-fields, .concept-rail, .concept-back { display: none }
+  .concept-trail { margin-bottom: 12px }
+  .concept-trail ol { display: flex; gap: 0 8px; flex-wrap: wrap; align-items: center }
+  .concept-trail li:not(:last-child) { padding-bottom: 0 }
+  .concept-trail li + li::before { content: "›"; color: var(--muted); margin-inline-end: 8px }
+  .concept-mobile-source { display: inline-flex; flex-wrap: wrap; gap: 0 4px; font-size: .875rem }
+  .concept-entry th, .concept-entry td { padding-inline: 4px; font-size: .8125rem }
+  .concept-entry [id] { scroll-margin-top: 68px }
+}
