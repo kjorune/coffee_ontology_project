@@ -53,13 +53,14 @@ async function savePage(key, response) {
 async function respond(event, url) {
   const key = pageKey(url);
   const isPage = event.request.mode === "navigate";
+  const isFont = /\/fonts\/.+\.woff2$/u.test(url.pathname);
   if (/\/(fonts|icons)\//u.test(url.pathname)) {
     const asset = await findSaved(key);
     if (asset) return asset;
   }
   const fromServer = (async () => {
     const response = await fetch(event.request, { cache: "no-cache" });
-    if (isPage && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
+    if ((isPage || isFont) && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
     return response;
   })();
   const usable = fromServer.then((response) => response.status < 500 ? response : undefined, () => undefined);

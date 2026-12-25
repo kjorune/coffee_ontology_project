@@ -19,6 +19,7 @@ HEAD = ('<link rel="stylesheet" href="globe/globe.css">'
 BODY = """<div class="stage" id="stage">
   <div id="globe" aria-hidden="true"></div>
   <div id="ships" aria-hidden="true"></div>
+  <p class="key" id="key" hidden></p>
   <div class="scene" id="scene" role="group" aria-label="커피가 거치는 곳을 차례로 그린 그림" hidden></div>
   <p class="nogl" id="nogl" hidden>이 브라우저에서는 3D 지구본을 그릴 수 없습니다. 목록으로 같은 내용을 볼 수 있습니다.</p>
   <div class="tools" id="tools" hidden>
@@ -30,13 +31,12 @@ BODY = """<div class="stage" id="stage">
     <button type="button" id="help">보는 법</button>
   </div>
   <section class="guide" id="guide" aria-label="보는 법" hidden>
-    <h2>세 단계로 들어갑니다</h2>
-    <ol>
-      <li><b>나라</b>를 누르면 그 나라의 지역이 나옵니다.</li>
-      <li><b>지역</b>을 누르면 국내에서 파는 커피와 농장이 나옵니다.</li>
-      <li><b>커피가 들어온 길</b>에서는 농장부터 가공소를 거쳐 배나 비행기로 한국까지 따라갑니다.</li>
-    </ol>
-    <p>나라 색은 국내에 들어온 커피에서 가장 많이 보이는 품종입니다.</p>
+    <h2>보는 길은 두 가지입니다</h2>
+    <ul>
+      <li><b>나라와 지역으로 찾기</b> 지구본이나 목록에서 나라를 누르고 지역을 누르면, 국내에서 파는 커피와 농장이 나옵니다.</li>
+      <li><b>커피가 들어온 길로 찾기</b> 농장과 가공소를 차례로 따라가고, 나라마다 다른 방식을 비교합니다.</li>
+    </ul>
+    <p>나라 색은 국내 상품에서 가장 많이 보이는 품종입니다. 진한 회색은 확인한 국내 상품이 없는 산지입니다.</p>
     <button type="button" id="guideok">시작하기</button>
   </section>
 </div>

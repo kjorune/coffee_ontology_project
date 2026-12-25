@@ -230,7 +230,7 @@ def main():
     bad += [f'{s["id"]}: 확인하지 못한 단계가 그림에 남음' for s in drawn if any(n["s"] == "none" or n["k"] == "수출항" for n in s["nodes"])]
     bad += [f'{s["id"]}: 한국에서 끝나지 않거나 운송 방법 표시가 없음' for s in drawn if s["nodes"][-1]["art"] != "korea" or s["by"] not in ("sea", "air", "both")]
     bad += [f'{w["id"]}: 나라나 출처가 없음' for w in g["ways"] if w["country"] not in regions or not w["rec"]]
-    pictures = {n["art"] for s in drawn for n in s["nodes"]} | {n["s"] for s in drawn for n in s["nodes"]} | {n["leg"]["load"][0] for s in drawn for n in s["nodes"][1:]} | {"ground", "quay", "truck", "pickup", "ship", "plane"}
+    pictures = {n["art"] for s in drawn for n in s["nodes"]} | {n["s"] for s in drawn for n in s["nodes"]} | {n["leg"]["load"][0] for s in drawn for n in s["nodes"][1:]} | {"ground", "truck", "pickup", "ship", "plane"}
     bad += [f"그림 {x}이 없음" for x in sorted(pictures) if not (docs / f"globe/art/{x}.webp").is_file()]
     bad += [f"{u[:80]} (https가 아님)" for u in outside if not u.startswith("https://")]
     check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}')

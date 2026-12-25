@@ -1,5 +1,5 @@
 // 빌드가 버전과 파일 목록을 채운다. site/sw.template.js를 고친다.
-const version = "e258bc2b6e99";
+const version = "1006e93f53a6";
 const files = [
   "index.html",
   "search.html",
@@ -34,8 +34,8 @@ const files = [
   "style.css",
   "table-scroll.js",
   "wiki-search.js",
-  "fonts/song-myung-korean.woff2",
-  "fonts/song-myung-latin.woff2"
+  "fonts/gowun-batang/gowun-batang-bold.css",
+  "fonts/pretendard-1.3.9/pretendardvariable-dynamic-subset.css"
 ];
 const prefix = "coffee-wiki-";
 const coreName = `${prefix}core-${version}`;
@@ -89,13 +89,14 @@ async function savePage(key, response) {
 async function respond(event, url) {
   const key = pageKey(url);
   const isPage = event.request.mode === "navigate";
+  const isFont = /\/fonts\/.+\.woff2$/u.test(url.pathname);
   if (/\/(fonts|icons)\//u.test(url.pathname)) {
     const asset = await findSaved(key);
     if (asset) return asset;
   }
   const fromServer = (async () => {
     const response = await fetch(event.request, { cache: "no-cache" });
-    if (isPage && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
+    if ((isPage || isFont) && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
     return response;
   })();
   const usable = fromServer.then((response) => response.status < 500 ? response : undefined, () => undefined);

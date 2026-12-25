@@ -42,6 +42,9 @@ KIND = {"topic": "주제", "variety": "품종", "species": "종", "taxon": "분�
 DOMAIN = {"biology": "식물·품종·재배환경", "farming": "농업·생산자·산지 가공", "trade": "무역·물류·금융",
           "manufacturing": "로스팅·식품 제조·포장", "brewing": "추출·음료·장비", "assessment": "품질·감각·평가",
           "retail": "브랜드·유통·외식", "culture": "소비·역사·문화", "sustainability": "환경·노동·제도"}
+# 본문 글꼴 Pretendard와 큰 제목 글꼴 고운바탕. 둘 다 공식 배포 파일을 고치지 않고 쓴다.
+# 글자 조각으로 나뉘어 있어 브라우저는 페이지에 나온 글자의 조각만 받는다.
+FONT_CSS = ("fonts/pretendard-1.3.9/pretendardvariable-dynamic-subset.css", "fonts/gowun-batang/gowun-batang-bold.css")
 NAV = [("index.html", "홈"), ("search.html", "검색"), ("domains.html", "분야"), ("graph.html", "관계도"), ("globe.html", "지구본"),
        ("tree.html", "개념 트리"), ("glossary.html", "용어장"), ("questions.html", "질문"),
        ("progress.html", "발전 기록"), ("db.html", "DB 구조"), ("candidates.html", "DB 반영 후보"),
@@ -257,7 +260,7 @@ def page(title: str, body: str, prefix: str = "", active: str = "", head: str = 
 <p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 {TODAY}.</p></footer>"""
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)} · 커피 온톨로지 위키</title><link rel="stylesheet" href="{prefix}style.css">
+<title>{html.escape(title)} · 커피 온톨로지 위키</title>{"".join(f'<link rel="stylesheet" href="{prefix}{css}">' for css in FONT_CSS)}<link rel="stylesheet" href="{prefix}style.css">
 <script src="{prefix}table-scroll.js" defer></script>{head_tags(prefix)}{head}</head>
 <body{body_attr}><a class="skip" href="#main">본문 바로가기</a><header class="top"><a class="brand" href="{prefix}index.html">커피 온톨로지 위키</a><nav aria-label="사이트 메뉴">{nav}</nav></header>
 <main id="main" tabindex="-1">{body}</main>{footer}</body></html>"""
@@ -328,11 +331,8 @@ def copy_theme(target):
     for name in ("style.css", "concept.css", "graph.css", "table-scroll.js", "search.js",
                  "wiki-search.js", "graph.js", "graph-layout.js", "app.js"):
         shutil.copyfile(SITE / name, target / name)
-    fonts = target / "fonts"
-    fonts.mkdir(exist_ok=True)
-    for asset in sorted((SITE / "fonts").glob("song-myung-*")):
-        if asset.is_file():
-            shutil.copyfile(asset, fonts / asset.name)
+    for css in FONT_CSS:
+        shutil.copytree((SITE / css).parent, (target / css).parent, dirs_exist_ok=True)
     copy_globe(SITE, target)
 
 
@@ -805,7 +805,11 @@ def build_staged(vault, log, use_db, private_paths, *, site_only=False):
             verify_concept_output(stage, private_paths)
         finally:
             OUT = destination
-        if not site_only:
+        if site_only:
+            # 글꼴과 지구본 폴더는 통째로 복사하므로 여기서도 안 쓰는 파일을 지운다
+            for name in ("fonts", "globe"):
+                remove_stale_files(stage / name, destination / name)
+        else:
             remove_stale_files(stage, destination)
         publish_files(stage, destination)
 

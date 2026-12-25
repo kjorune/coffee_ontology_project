@@ -441,6 +441,8 @@ compact.addEventListener("change", () => {
   drawDiagram();
 });
 new ResizeObserver(() => drawDiagram()).observe(canvas);
+// 글꼴이 늦게 도착하면 글자 폭이 달라지므로 상자를 다시 잰다
+document.fonts.addEventListener("loadingdone", () => { if (!canvas.contains(document.activeElement)) drawDiagram(true); });
 window.addEventListener("popstate", () => {
   if (!index) return;
   resetSearch();
