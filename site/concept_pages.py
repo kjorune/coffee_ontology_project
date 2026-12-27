@@ -85,7 +85,7 @@ EVIDENCE_LABELS = {
     "Sales Channels": "판매 경로",
     "Published standards": "발표된 표준",
     "Daily Prices": "일별 가격",
-    "Dry process": "건식 가공",
+    "Dry process": "내추럴 가공",
     "Magazine Issue": "잡지 호",
     "Bean Size": "콩 크기",
     "Crop Area": "재배 면적",
@@ -218,7 +218,7 @@ EVIDENCE_LABELS = {
     "Turkish Coffee": "튀르키예 커피",
     "Use": "용도",
     "Version 1.4 at a glance": "1.4판 한눈에 보기",
-    "Wet process": "습식 가공",
+    "Wet process": "워시드 가공",
     "What is Espresso Coffee Foam": "에스프레소 거품이란",
     "What is sample roasting": "샘플 로스팅이란",
     "What's included in the law": "법이 정한 내용",
@@ -490,7 +490,7 @@ def authorship_history(concepts, md):
 
 
 def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sources, predicates,
-            relations, relation_section, md, inline):
+            relations, relation_section, md, inline, globe_spot=None):
     concept_id = note["fm"]["concept_id"]
     concept = wiki_concepts[concept_id]
     title = html.escape(note["stem"])
@@ -592,8 +592,10 @@ def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sour
             f'<h2>출처와 확인일</h2><p>{summary}<br>{last_check}</p>'
             f'<a href="#concept-sources" class="concept-jump">출처 전체 보기</a></div>'
             f'{relation_jump}</aside>')
+    globe = (f'<p><a class="concept-jump" href="../{html.escape(globe_spot[0])}">지구본에서 {html.escape(globe_spot[1])} 보기</a></p>'
+             if globe_spot else "")
     entry = (f'<article class="concept-entry"><header class="concept-heading"><h1>{title}</h1>'
-             f'<div class="concept-tags">{chips}{badge}</div>{lead}'
+             f'<div class="concept-tags">{chips}{badge}</div>{lead}{globe}'
              f'<a class="concept-mobile-source" href="#concept-sources">{summary} · {last_check}</a>'
              f'</header>{"".join(body)}</article>')
     return f'<div class="concept-layout">{context}{entry}{rail}</div>'

@@ -53,14 +53,15 @@ async function savePage(key, response) {
 async function respond(event, url) {
   const key = pageKey(url);
   const isPage = event.request.mode === "navigate";
-  const isFont = /\/fonts\/.+\.woff2$/u.test(url.pathname);
+  // 글꼴 조각과 한 잔까지의 그림은 브라우저가 받은 것만 저장한다
+  const isKept = /\/(fonts\/.+\.woff2|journey\/.+\.webp)$/u.test(url.pathname);
   if (/\/(fonts|icons)\//u.test(url.pathname)) {
     const asset = await findSaved(key);
     if (asset) return asset;
   }
   const fromServer = (async () => {
     const response = await fetch(event.request, { cache: "no-cache" });
-    if ((isPage || isFont) && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
+    if ((isPage || isKept) && response.ok && !response.redirected) event.waitUntil(savePage(key, response.clone()));
     return response;
   })();
   const usable = fromServer.then((response) => response.status < 500 ? response : undefined, () => undefined);

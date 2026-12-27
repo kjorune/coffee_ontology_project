@@ -53,7 +53,7 @@ def is_library(relative):
 
 
 def is_picture(relative):
-    return relative.as_posix().startswith("globe/art/") and relative.suffix == ".webp"
+    return relative.suffix == ".webp" and relative.as_posix().startswith(("globe/art/", "journey/"))
 
 
 def library_unchanged(file):
@@ -67,8 +67,61 @@ def copy_globe(site, out):
     shutil.copytree(site / "globe" / "art", out / "globe" / "art", dirs_exist_ok=True)
 
 
+def read_globe(folder):
+    text = (folder / "globe" / "data.js").read_text(encoding="utf-8")
+    return json.loads(re.fullmatch(r"window\.COFFEE=(.*);\s*", text, re.S)[1])
+
+
+def search_list(data, words):
+    """검색 화면이 위키 개념과 함께 찾을 지구본의 나라, 지역, 경로, 상품. words는 search_words.json의 globe 칸이다."""
+    entries = []
+    names = {country["id"]: country["name"] for country in data["countries"]}
+    regions = {(country["id"], region["id"]): region["name"] for country in data["countries"] for region in country["regions"]}
+
+    def places(route):
+        # 모든 경로가 한국에서 끝나므로 마지막 단계의 이름은 찾는 데 쓰지 않는다
+        return [text for node in route["nodes"] if node["art"] != "korea" for text in (node["k"], node["t"])]
+
+    def add(group, label, name, url, about, *found_by):
+        extra = [word for word, targets in words.items() if name in targets]
+        entries.append({"group": group, "label": label, "name": name, "url": "globe.html" + url, "about": about,
+                        "words": list(dict.fromkeys(word for word in (*found_by, *extra) if word and word != name))})
+
+    add("화면", "지구본 화면", "커피 지구본", "", "국내에서 파는 생두가 어느 나라, 어느 지역, 어느 농장에서 왔는지 따라가 봅니다.")
+    add("화면", "지구본 화면", "커피가 들어온 길", "#routes", "나라마다 다른 생산 방식과, 산지에서 확인된 길을 그림으로 따라갑니다.", "이동 경로")
+    for country in data["countries"]:
+        count = country["n"]
+        add("나라", "나라", country["name"], f'#{country["id"]}', f"국내에서 파는 상품 {count}개" if count else "확인한 국내 상품이 없습니다.")
+        for region in country["regions"]:
+            add("지역", f'{country["name"]}의 지역', region["name"], f'#{country["id"]}/{region["id"]}',
+                " · ".join(filter(None, (region["about"], f'상품 {region["n"]}개' if region["n"] else ""))),
+                country["name"], region["id"])
+    for story in data["stories"]:
+        lines = [line["t"] for node in story["nodes"] for line in node.get("leg", {}).get("lines", ())]
+        add("경로", "커피의 이동 경로", story["name"], f'#route/{story["id"]}', story["kind"], story["kind"],
+            *places(story), *lines, *(data["items"][number]["t"] for number in story["products"]))
+    for way in data["ways"]:
+        name = way.get("area") or names[way["country"]]
+        add("경로", "나라에서 흔한 방식", f"{name} 커피가 움직이는 방식", f'#route/{way["id"]}', way["kind"], way["kind"], names[way["country"]],
+            *places(way))
+    for number, item in enumerate(data["items"]):
+        # 판매처가 가공법 칸에 수상 경력을 함께 적은 상품이 있다. 화면에는 가공법만 보인다
+        process = item["p"].split("수상경력")[0].strip()
+        mill = item["st"] or item["mill"]
+        about = (f'농장 {item["farm"]}' if item["farm"] else "", f"가공소 {mill}" if mill else "", item["v"], process, f'{item["s"]}에서 판매')
+        add("상품", "상품", item["t"], f'#{item["c"]}/{item["r"] or "-"}/{number}', " · ".join(filter(None, about)),
+            names[item["c"]], regions.get((item["c"], item["r"])), item["farm"], item["by"], item["st"], item["mill"], item["where"], item["v"], item["p"], item["s"])
+    return entries
+
+
+def region_spots(data):
+    """위키 노트가 있는 지역. 노트 주소마다 지구본에서 열 자리와 보일 이름을 돌려준다."""
+    return {region["url"]: (f'globe.html#{country["id"]}/{region["id"]}', region["name"])
+            for country in data["countries"] for region in country["regions"] if "url" in region}
+
+
 def broken_wiki_links(out):
-    """지구본의 나라가 가리키는 위키 페이지 가운데 없는 것을 돌려준다."""
-    text = (out / "globe" / "data.js").read_text(encoding="utf-8")
-    data = json.loads(re.fullmatch(r"window\.COFFEE=(.*);\s*", text, re.S)[1])
-    return [f'{country["name"]}: {country["url"]}' for country in data["countries"] if not (out / country["url"]).is_file()]
+    """지구본의 나라와 지역이 가리키는 위키 페이지 가운데 없는 것을 돌려준다."""
+    data = read_globe(out)
+    places = [place for country in data["countries"] for place in (country, *country["regions"])]
+    return [f'{place["name"]}: {place["url"]}' for place in places if "url" in place and not (out / place["url"]).is_file()]

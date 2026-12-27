@@ -78,11 +78,20 @@ export function searchConcepts(index, query, accepts = () => true) {
   }
   return hits.sort((a, b) =>
     a.rank[0] - b.rank[0] || a.rank[1] - b.rank[1] || a.rank[2] - b.rank[2] ||
-    byName(a.concept.name, b.concept.name));
+    (a.concept.order || 0) - (b.concept.order || 0) || byName(a.concept.name, b.concept.name));
 }
 
 export function searchWordNote(words) {
-  return words.map((word) => `'${word}'`).join(", ") + "로도 찾습니다.";
+  const offset = words.at(-1).codePointAt(words.at(-1).length - 1) - 0xAC00;
+  const tail = offset >= 0 && offset < 11172 ? offset % 28 : 0;
+  // 받침이 없거나 ㄹ이면 '로', 다른 받침이면 '으로'
+  return words.map((word) => `'${word}'`).join(", ") + `${tail && tail !== 8 ? "으로" : "로"}도 찾습니다.`;
+}
+
+// 하나씩은 찾을 수 있는 말인지 본다. 비슷한 말로 바꿀 낱말을 고를 때 쓴다.
+export function findsAnything(index, word) {
+  const wanted = term(word);
+  return index.some((entry) => matchTerm(entry, wanted));
 }
 
 export function watchQuery(input, update) {
@@ -113,6 +122,16 @@ export async function readWiki(forceReload) {
   const data = await response.json();
   if (data.schemaVersion !== 1) throw new Error("Unknown wiki data version");
   return data;
+}
+
+// 지구본의 나라, 지역, 경로, 상품. 개념과 같은 방법으로 찾도록 모양을 맞춘다.
+export async function readGlobe(forceReload) {
+  const response = await fetch("data/globe.json", { cache: forceReload ? "reload" : "default" });
+  if (!response.ok) throw new Error("Globe list unavailable");
+  const kinds = ["화면", "나라", "지역", "경로", "상품"];
+  return (await response.json()).entries.map(({ words, ...entry }) => ({
+    ...entry, aliases: words, englishNames: [], definition: "", beginner: "", order: kinds.indexOf(entry.group),
+  }));
 }
 
 export function element(tag, className = "", text = "") {

@@ -5,7 +5,7 @@ const SHORT = { landrace: "재래종", geisha: "게이샤", sl: "SL 계열", bou
 const byId = Object.fromEntries(D.countries.map((c) => [c.id, c])), byNum = Object.fromEntries(D.countries.map((c) => [c.num, c]));
 const story = (id) => D.stories.find((s) => s.id === id) || D.ways.find((s) => s.id === id), wayOf = (c) => D.ways.find((w) => w.country === c), KR = "한국", art = (name) => `globe/art/${name}.webp`;
 // w: 들어온 길 화면, m: 고른 달, k: 따라가기에서 보고 있는 단계
-const state = { c: null, r: null, s: null, f: null, w: null, m: null, k: null, side: null };
+const state = { c: null, r: null, s: null, f: null, w: null, m: null, k: null, side: null, i: null };
 const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
 // quiet: 움직임을 멈춘 상태, asMap: 이동 경로를 그림 대신 지구본으로 보는 상태
 let globe = null, quiet = calm, asMap = false;
@@ -24,7 +24,8 @@ function el(tag, attrs = {}, ...kids) {
 const dot = (f) => el("span", { class: "dot", c: f ? fam[f].color : null });
 const safe = (u) => (/^https:\/\//.test(u) ? u : null);
 
-// 주소 끝의 #ET/guji, #route/tafese/2, #routes/2026-10 으로 화면을 되살린다
+// 주소 끝의 #ET/guji, #route/tafese/2, #routes/2026-10 으로 화면을 되살린다.
+// 검색에서 고른 상품은 #CR/lossantos/12 로 들어온다. 자료가 바뀌면 상품 번호도 바뀌므로 자리를 찾은 뒤 주소에서 번호를 지운다
 function hash() {
   if (state.s) return `#route/${state.s}${state.k == null ? "" : "/" + (state.k + 1)}`;
   if (state.w) return `#routes${state.m ? "/" + state.m : ""}`;
@@ -32,19 +33,25 @@ function hash() {
 }
 function go(next, push = true) {
   const key = document.activeElement && document.activeElement.dataset.key, top = $("panel").scrollTop;
-  Object.assign(state, { c: null, r: null, s: null, w: null, m: null, k: null, side: null }, next);
+  Object.assign(state, { c: null, r: null, s: null, w: null, m: null, k: null, side: null, i: null }, next);
+  if (state.i != null) history.replaceState(null, "", hash());
   if (push && location.hash !== hash()) history.pushState(null, "", hash());
   render(); stage();
   // 같은 화면에서 품종이나 달만 바꾼 때에는 보던 자리와 고른 단추를 그대로 둔다
   const again = key && document.querySelector(`[data-key="${key}"]`);
   if (again) { $("panel").scrollTop = top; again.focus({ preventScroll: true }); }
   if (state.k != null) mark();
+  const found = document.querySelector(".bean.found");
+  if (found) { found.focus({ preventScroll: true }); found.scrollIntoView({ block: found.offsetHeight > $("panel").clientHeight - 40 ? "start" : "center" }); }
 }
 function fromHash() {
   const [a, b, k] = decodeURIComponent(location.hash.slice(1)).split("/");
   if (a === "route" && story(b)) return { s: b, k: story(b).nodes[k - 1] ? k - 1 : null };
   if (a === "routes") return { w: true, m: MONTHS.includes(b) ? b : null };
-  if (byId[a]) return { c: a, r: byId[a].regions.some((r) => r.id === b) ? b : null };
+  if (byId[a]) {
+    const r = byId[a].regions.some((x) => x.id === b) ? b : null, item = D.items[k];
+    return { c: a, r, i: item && item.c === a && (item.r || null) === r ? +k : null };
+  }
   return {};
 }
 
@@ -96,7 +103,7 @@ function countryView(c) {
     D.started[c.id] ? started(c) : null,
     apart(c.id),
     lost.length ? [el("h2", { class: "sec" }, "지역을 적지 않은 상품"), lost.map((i) => bean(i))] : null,
-    el("p", {}, el("a", { href: c.url }, `위키에서 ${c.name} 자세히 읽기`)),
+    el("p", { class: "to-wiki" }, el("a", { href: c.url }, `위키에서 ${c.name} 자세히 읽기`)),
   ];
 }
 // 농장이 직접 가공을 시작한 해를 한 줄에 하나씩 같은 눈금 위에 놓는다
@@ -129,7 +136,8 @@ function topFam(c, r) {
 function bean(i, linked = true) {
   const to = linked && storyOf(i);
   const row = (k, v) => (v ? [el("dt", {}, k), el("dd", {}, v)] : []);
-  return el("article", { class: "bean" }, el("h3", {}, i.t), el("div", {}, i.f.map((f) => el("span", { class: "fam" }, dot(f), SHORT[f]))),
+  const found = state.i != null && D.items[state.i] === i;
+  return el("article", { class: found ? "bean found" : "bean", tabindex: found ? "-1" : null }, found ? el("p", { class: "from-search" }, "검색에서 고른 상품") : null, el("h3", {}, i.t), el("div", {}, i.f.map((f) => el("span", { class: "fam" }, dot(f), SHORT[f]))),
     el("dl", { class: "facts" }, row("농장", i.farm), row("생산자", i.by), row("가공소", i.st || i.mill), row("지역", i.where), row("고도", i.alt), row("품종", i.v), row("가공", i.p), row("국내 입고", i.d && day(i.d))),
     safe(i.u) ? el("a", { href: i.u, target: "_blank", rel: "noopener" }, `${i.s}에서 보기`) : i.s, to ? el("button", { type: "button", class: "goto", onclick: () => go({ s: to.id }) }, "이 커피의 경로 보기") : null);
 }
@@ -138,6 +146,7 @@ function regionView(c, r) {
   const farms = new Set(list.map((i) => i.farm).filter(Boolean)).size;
   return [
     crumb(["세계", {}], [c.name, { c: c.id }], [r.name]), el("h1", {}, r.name), el("p", {}, r.about),
+    r.url ? el("p", { class: "to-wiki" }, el("a", { href: r.url }, `위키에서 ${r.note} 자세히 읽기`)) : null,
     s.map(storyCard),
     el("h2", { class: "sec" }, list.length ? `국내에서 파는 커피 ${list.length}개${farms > 1 ? ` · 농장 ${farms}곳` : ""}` : "국내에서 파는 커피"),
     list.length ? list.map((i) => bean(i)) : el("p", {}, "확인한 판매처 4곳에는 이 지역을 적은 상품이 없습니다."),
@@ -484,3 +493,5 @@ $("tools").hidden = false;
 addEventListener("popstate", () => go(fromHash(), false));
 try { start(); } catch (e) { console.error(e); globe = null; }
 go(fromHash(), false);
+// 좁은 화면에서는 처음 안내가 검색에서 고른 상품을 덮는다. 이때는 닫아 두고 다음에 열 때 보여 준다
+if (state.i != null && matchMedia("(max-width:860px)").matches) $("guide").hidden = true;

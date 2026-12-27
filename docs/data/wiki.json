@@ -220,7 +220,7 @@
     },
     {
       "id": "event",
-      "label": "발표"
+      "label": "행사·발표"
     },
     {
       "id": "organization",
@@ -245,6 +245,10 @@
     {
       "id": "cultural_landscape",
       "label": "문화경관"
+    },
+    {
+      "id": "place",
+      "label": "산지"
     }
   ],
   "concepts": [
@@ -420,7 +424,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "여러 형태의 커피를 생두 무게로 맞춘 뒤 생두 60kg을 1자루로 세는 방식.",
-      "beginner": "국제커피기구 통계에서 1자루는 생두 60kg을 뜻한다. 볶은 커피나 인스턴트커피도 생두 무게에 해당하는 값으로 바꿔 같은 단위로 읽을 수 있다.",
+      "beginner": "국제커피기구 통계에서 1자루는 생두 60kg을 뜻한다. 원두나 인스턴트커피도 생두 무게에 해당하는 값으로 바꿔 같은 단위로 읽을 수 있다.",
       "domainIds": [
         "trade"
       ],
@@ -637,6 +641,34 @@
       ]
     },
     {
+      "id": "proposed.private-label-coffee",
+      "url": "concepts/private-label-coffee.html",
+      "name": "PB 커피",
+      "englishNames": [
+        "Private label coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "유통업체 자체 브랜드 커피"
+      ],
+      "definition": "유통업체가 자기 상표를 붙여 파는 커피.",
+      "beginner": "슈퍼마켓 같은 유통업체가 자기 이름이나 상표를 붙여 파는 커피다. PB는 영어 private brand의 머리글자다. 커피를 볶은 회사와 상표의 주인이 다를 수 있다.",
+      "domainIds": [
+        "retail"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-retail-and-foodservice",
+        "proposed.coffee-brands",
+        "proposed.private-label-coffee"
+      ],
+      "sourceIds": [
+        "proposed.cbi-eastern-europe-coffee-market-entry"
+      ]
+    },
+    {
       "id": "proposed.sca-q-grader-license-credential",
       "url": "concepts/sca-q-grader-license-credential.html",
       "name": "Q Grader 자격",
@@ -663,6 +695,67 @@
       "sourceIds": [
         "proposed.sca-q-grader-license",
         "sca.cva.2026-11-29"
+      ]
+    },
+    {
+      "id": "proposed.ready-to-drink-coffee",
+      "url": "concepts/ready-to-drink-coffee.html",
+      "name": "RTD 커피",
+      "englishNames": [
+        "Ready-to-drink coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "RTD",
+        "캔커피",
+        "바로 마시는 액상 커피 음료",
+        "캔 커피"
+      ],
+      "definition": "병이나 캔에 담아 바로 마시게 만든 커피 음료.",
+      "beginner": "병 콜드브루나 캔 라테처럼 바로 마실 수 있게 만들어 파는 커피 음료다. RTD는 영어 ready to drink의 머리글자다. 물을 더 붓거나 따로 추출하지 않고 마신다.",
+      "domainIds": [
+        "brewing",
+        "retail"
+      ],
+      "kind": "product_type",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.ready-to-drink-coffee"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4",
+        "proposed.ico-ica-2022"
+      ]
+    },
+    {
+      "id": "proposed.s795-variety",
+      "url": "concepts/s795-variety.html",
+      "name": "S795",
+      "englishNames": [
+        "S795 (Selection 3)"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "인도에서 S.288과 켄트를 교배해 만든 아라비카 품종.",
+      "beginner": "인도에서 가장 널리 기르는 아라비카 품종 가운데 하나다. 인도 중앙커피연구소가 S.288과 켄트를 교배해 만들었다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.arabica",
+        "proposed.s795-variety"
+      ],
+      "sourceIds": [
+        "proposed.wcr-s795"
       ]
     },
     {
@@ -1027,59 +1120,6 @@
       ]
     },
     {
-      "id": "proposed.dry-process-cherry-drying",
-      "url": "concepts/dry-process-cherry-drying.html",
-      "name": "건식 가공의 체리 건조",
-      "englishNames": [],
-      "aliases": [],
-      "searchWords": [],
-      "definition": "수확한 체리를 껍질과 과육이 붙은 채로 말리는 단계.",
-      "beginner": "수확한 커피 체리를 껍질과 과육이 붙은 채로 말리는 단계다. 체리를 얇게 펴 햇볕에 두고 자주 뒤집는다. 건조기를 쓰는 곳도 있다. 다 마른 체리는 껍질을 벗기는 탈각 단계로 넘긴다.",
-      "domainIds": [
-        "farming"
-      ],
-      "kind": "processing_step",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.whole-cherry-dry-processing",
-        "proposed.dry-process-cherry-drying"
-      ],
-      "sourceIds": [
-        "proposed.ico-quality-glossary",
-        "proposed.ico-cdr-2020"
-      ]
-    },
-    {
-      "id": "proposed.dry-process-dehusking",
-      "url": "concepts/dry-process-dehusking.html",
-      "name": "건식 가공의 탈각",
-      "englishNames": [],
-      "aliases": [],
-      "searchWords": [],
-      "definition": "마른 커피 체리의 겉부분을 벗겨 생두를 꺼내는 단계.",
-      "beginner": "마른 커피 체리의 겉부분을 벗겨 생두를 꺼내는 단계다. 건식 가공에서는 체리를 통째로 말리므로 겉껍질과 마른 과육, 파치먼트를 함께 벗긴다.",
-      "domainIds": [
-        "farming"
-      ],
-      "kind": "processing_step",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.whole-cherry-dry-processing",
-        "proposed.dry-process-dehusking"
-      ],
-      "sourceIds": [
-        "proposed.ico-quality-glossary",
-        "proposed.ico-cdr-2020",
-        "proposed.fao-coffee-processing"
-      ]
-    },
-    {
       "id": "proposed.fairtrade-coffee-certification",
       "url": "concepts/fairtrade-coffee-certification.html",
       "name": "공정무역 커피 인증",
@@ -1107,6 +1147,61 @@
       "sourceIds": [
         "proposed.fairtrade-coffee-standard",
         "proposed.fairtrade-coffee-price-2026-07-30"
+      ]
+    },
+    {
+      "id": "proposed.coffee-production-in-guatemala",
+      "url": "concepts/coffee-production-in-guatemala.html",
+      "name": "과테말라의 커피 생산",
+      "englishNames": [
+        "Coffee production in Guatemala"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "과테말라에서 아라비카와 로부스타를 기르는 일.",
+      "beginner": "과테말라에서는 재배 면적의 약 98%에 아라비카를, 나머지 2%에 로부스타를 심는다. 미국 농무부는 아라비카를 주로 높은 지대에서 기른다고 설명한다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-guatemala"
+      ],
+      "sourceIds": [
+        "proposed.usda-gain-gt2026-0003",
+        "proposed.inguat-guatemala-coffee-origins-and-harvest"
+      ]
+    },
+    {
+      "id": "proposed.guji-coffee-origin",
+      "url": "concepts/guji-coffee-origin.html",
+      "name": "구지",
+      "englishNames": [
+        "Guji"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "에티오피아 남부에서 쓰이는 커피 산지 이름.",
+      "beginner": "구지는 에티오피아 남부 커피를 가리키는 산지 이름으로 쓰인다. 연구진이 조사한 서구지는 오로미아주에 있는 행정구역이다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-ethiopia",
+        "proposed.guji-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.coffee-science-guji-amaro-altitude",
+        "proposed.ethiopian-arabica-growing-region-2024"
       ]
     },
     {
@@ -1168,6 +1263,36 @@
         "proposed.ico-ica-2022",
         "proposed.ico-ed-2409-rev3",
         "proposed.ico-about-us"
+      ]
+    },
+    {
+      "id": "proposed.coffee-grinder-burrs",
+      "url": "concepts/coffee-grinder-burrs.html",
+      "name": "그라인더 날",
+      "englishNames": [
+        "Coffee grinder burrs"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "그라인더 버",
+        "burr"
+      ],
+      "definition": "한 쌍으로 맞물려 원두를 부수는 그라인더 부품.",
+      "beginner": "그라인더 안에서 원두를 부수는 한 쌍의 부품이다. 쓰던 날과 같은 사양의 새 날을 끼워도 가루의 크기 분포가 달라질 수 있다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "equipment",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing-equipment",
+        "proposed.coffee-grinder",
+        "proposed.coffee-grinder-burrs"
+      ],
+      "sourceIds": [
+        "proposed.griffiths-coffee-grinder-burr-wear-2018"
       ]
     },
     {
@@ -1254,6 +1379,98 @@
       ]
     },
     {
+      "id": "proposed.whole-cherry-dry-processing",
+      "url": "concepts/whole-cherry-dry-processing.html",
+      "name": "내추럴 가공",
+      "englishNames": [],
+      "aliases": [
+        "건식 가공"
+      ],
+      "searchWords": [
+        "내추럴",
+        "natural",
+        "자연건조",
+        "내츄럴",
+        "커피 체리 건식 가공"
+      ],
+      "definition": "체리를 통째로 말린 뒤 마른 껍질을 벗기는 가공법.",
+      "beginner": "커피 체리를 껍질과 과육이 붙은 채로 말리는 가공법이다. 마른 껍질을 벗기면 내추럴 생두가 된다. 건식 가공이라고도 부른다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.whole-cherry-dry-processing"
+      ],
+      "sourceIds": [
+        "proposed.ico-quality-glossary",
+        "proposed.ico-cdr-2020"
+      ]
+    },
+    {
+      "id": "proposed.dry-process-cherry-drying",
+      "url": "concepts/dry-process-cherry-drying.html",
+      "name": "내추럴 가공의 체리 건조",
+      "englishNames": [],
+      "aliases": [],
+      "searchWords": [
+        "건식 가공의 체리 건조"
+      ],
+      "definition": "수확한 체리를 껍질과 과육이 붙은 채로 말리는 단계.",
+      "beginner": "수확한 커피 체리를 껍질과 과육이 붙은 채로 말리는 단계다. 체리를 얇게 펴 햇볕에 두고 자주 뒤집는다. 건조기를 쓰는 곳도 있다. 다 마른 체리는 껍질을 벗기는 탈각 단계로 넘긴다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.whole-cherry-dry-processing",
+        "proposed.dry-process-cherry-drying"
+      ],
+      "sourceIds": [
+        "proposed.ico-quality-glossary",
+        "proposed.ico-cdr-2020"
+      ]
+    },
+    {
+      "id": "proposed.dry-process-dehusking",
+      "url": "concepts/dry-process-dehusking.html",
+      "name": "내추럴 가공의 탈각",
+      "englishNames": [],
+      "aliases": [],
+      "searchWords": [
+        "드라이밀",
+        "dry mill",
+        "건식 가공의 탈각"
+      ],
+      "definition": "마른 커피 체리의 겉부분을 벗겨 생두를 꺼내는 단계.",
+      "beginner": "마른 커피 체리의 겉부분을 벗겨 생두를 꺼내는 단계다. 내추럴 가공에서는 체리를 통째로 말리므로 겉껍질과 마른 과육, 파치먼트를 함께 벗긴다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.whole-cherry-dry-processing",
+        "proposed.dry-process-dehusking"
+      ],
+      "sourceIds": [
+        "proposed.ico-quality-glossary",
+        "proposed.ico-cdr-2020",
+        "proposed.fao-coffee-processing"
+      ]
+    },
+    {
       "id": "proposed.coffee-farm-yield",
       "url": "concepts/coffee-farm-yield.html",
       "name": "농장 단위 수확량",
@@ -1275,6 +1492,34 @@
       ],
       "sourceIds": [
         "proposed.cirad-green-coffee-carbon-footprint-method"
+      ]
+    },
+    {
+      "id": "proposed.nueva-segovia-coffee-origin",
+      "url": "concepts/nueva-segovia-coffee-origin.html",
+      "name": "누에바 세고비아",
+      "englishNames": [
+        "Nueva Segovia"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "니카라과 북부의 커피 재배지와 농가가 있는 주.",
+      "beginner": "누에바 세고비아는 니카라과 북부에 있는 주로, 커피를 재배한다. 북부 산지 연구는 디필토, 마쿠엘리소, 모손테를 디필토 일대의 후보지로 묶었다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-nicaragua",
+        "proposed.nueva-segovia-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.el-higo-nicaragua-coffee-zoning-2012",
+        "proposed.una-jalapa-coffee-agroecosystems"
       ]
     },
     {
@@ -1314,7 +1559,9 @@
         "Coffee production in Nicaragua"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "니카라구아"
+      ],
       "definition": "니카라과에서 커피를 재배해 생산하는 일과 그 규모.",
       "beginner": "니카라과는 커피를 생산한다. USDA의 2026년 12월 전망에서 니카라과 생산량의 대부분은 아라비카가 차지한다.",
       "domainIds": [
@@ -1330,7 +1577,8 @@
         "proposed.coffee-production-in-nicaragua"
       ],
       "sourceIds": [
-        "proposed.usda-coffee-world-markets-2026-12"
+        "proposed.usda-coffee-world-markets-2026-12",
+        "proposed.el-higo-nicaragua-coffee-zoning-2012"
       ]
     },
     {
@@ -1355,37 +1603,6 @@
         "proposed.coffee-beverages",
         "proposed.coffee-beverage-types",
         "proposed.nitro-coffee"
-      ],
-      "sourceIds": [
-        "proposed.itc-coffee-guide-4"
-      ]
-    },
-    {
-      "id": "proposed.single-origin-roasted-coffee",
-      "url": "concepts/single-origin-roasted-coffee.html",
-      "name": "단일 산지 커피",
-      "englishNames": [
-        "Single-origin coffee"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "싱글 오리진",
-        "싱글오리진"
-      ],
-      "definition": "산지 하나를 밝혀 판매하는 볶은 커피.",
-      "beginner": "커피가 어디에서 나왔는지 밝히고 산지 하나를 내세워 파는 제품이다. 볶은 원두를 팔 때 이 이름을 쓴다.",
-      "domainIds": [
-        "manufacturing",
-        "retail"
-      ],
-      "kind": "product_type",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-manufacturing",
-        "proposed.coffee-product-forms",
-        "proposed.roasted-coffee",
-        "proposed.single-origin-roasted-coffee"
       ],
       "sourceIds": [
         "proposed.itc-coffee-guide-4"
@@ -1446,6 +1663,62 @@
       ]
     },
     {
+      "id": "proposed.rotating-drum-coffee-roaster",
+      "url": "concepts/rotating-drum-coffee-roaster.html",
+      "name": "드럼 로스터",
+      "englishNames": [
+        "Rotating-drum coffee roaster"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "회전하는 드럼으로 원두를 섞는 로스터.",
+      "beginner": "드럼이 회전하면 원두가 벽을 따라 올라갔다가 떨어진다. 원두가 뜨거운 공기를 지나거나 달궈진 벽에 닿을 때 열을 받는다.",
+      "domainIds": [
+        "manufacturing"
+      ],
+      "kind": "equipment",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-roasting",
+        "proposed.coffee-roaster-machine",
+        "proposed.rotating-drum-coffee-roaster"
+      ],
+      "sourceIds": [
+        "proposed.al-shemmeri-coffee-rotating-drum-pept-2023"
+      ]
+    },
+    {
+      "id": "proposed.drip-coffee-basket-geometry",
+      "url": "concepts/drip-coffee-basket-geometry.html",
+      "name": "드리퍼의 모양",
+      "englishNames": [
+        "Drip coffee basket geometry"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "드리퍼"
+      ],
+      "definition": "드립 추출에서 필터와 가루를 받치는 부분의 모양.",
+      "beginner": "드리퍼는 필터와 커피 가루를 받친다. 바닥이 평평한 모양도 있고 아래쪽으로 좁아지는 모양도 있다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.drip-brewing",
+        "proposed.drip-coffee-basket-geometry"
+      ],
+      "sourceIds": [
+        "proposed.frost-drip-basket-geometry-2019"
+      ]
+    },
+    {
       "id": "proposed.drip-brewing",
       "url": "concepts/drip-brewing.html",
       "name": "드립 추출",
@@ -1472,7 +1745,8 @@
       "sourceIds": [
         "proposed.batali-2020-brew-temperature",
         "proposed.liang-2021-full-immersion",
-        "proposed.pour-over-coffee-water-jet-2025"
+        "proposed.pour-over-coffee-water-jet-2025",
+        "proposed.frost-drip-basket-geometry-2019"
       ]
     },
     {
@@ -1515,8 +1789,8 @@
         "디카페",
         "decaf"
       ],
-      "definition": "카페인을 빼낸 생두, 볶은 커피, 인스턴트커피.",
-      "beginner": "카페인을 빼낸 커피다. 생두, 볶은 커피, 인스턴트커피에 모두 디카페인 제품이 있다.",
+      "definition": "카페인을 빼낸 생두, 원두, 인스턴트커피.",
+      "beginner": "카페인을 빼낸 커피다. 생두, 원두, 인스턴트커피에 모두 디카페인 제품이 있다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -1531,6 +1805,106 @@
       "sourceIds": [
         "proposed.ico-ica-2022",
         "proposed.eu-directive-1999-4-coffee-extracts"
+      ]
+    },
+    {
+      "id": "proposed.tarrazu-coffee-origin",
+      "url": "concepts/tarrazu-coffee-origin.html",
+      "name": "따라주",
+      "englishNames": [
+        "Tarrazú"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "타라수",
+        "타라주",
+        "타라수 커피",
+        "Tarrazu"
+      ],
+      "definition": "코스타리카 산호세주 커피의 원산지 명칭.",
+      "beginner": "따라주(Tarrazú)는 코스타리카 산호세주의 행정구역 이름이자 커피 원산지 명칭이다. 원산지 명칭의 생산 구역은 따라주, 도타, 레온 코르테스의 지정 구역 가운데 해발 1,200m 이상이다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-costa-rica",
+        "proposed.tarrazu-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.wipo-lisbon-ao-1151-tarrazu",
+        "proposed.costa-rica-pgr-tarrazu-appellation"
+      ]
+    },
+    {
+      "id": "proposed.coffee-bloom",
+      "url": "concepts/coffee-bloom.html",
+      "name": "뜸들이기",
+      "englishNames": [
+        "Bloom"
+      ],
+      "aliases": [
+        "블루밍"
+      ],
+      "searchWords": [
+        "블루밍",
+        "뜸",
+        "블룸"
+      ],
+      "definition": "추출을 시작할 때 커피 가루를 조금 적시는 단계.",
+      "beginner": "푸어오버로 내릴 때 커피 가루에 물을 조금 부어 먼저 적시는 단계다. 가루가 젖으면 이산화탄소가 나온다. 블루밍이라고도 부른다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.drip-brewing",
+        "proposed.pour-over-coffee-brewing",
+        "proposed.coffee-bloom"
+      ],
+      "sourceIds": [
+        "proposed.pour-over-coffee-water-jet-2025"
+      ]
+    },
+    {
+      "id": "proposed.latte-art",
+      "url": "concepts/latte-art.html",
+      "name": "라테 아트",
+      "englishNames": [
+        "Latte art"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "라떼아트",
+        "라떼 아트",
+        "라테아트"
+      ],
+      "definition": "스티밍한 우유로 커피 표면에 무늬를 만드는 일.",
+      "beginner": "스티밍한 우유로 커피 음료 표면에 무늬를 만드는 일이다. 우유를 붓는 것만으로 그리기도 하고 도구로 선을 긋기도 한다.",
+      "domainIds": [
+        "brewing",
+        "culture"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.milk-coffee-beverages",
+        "proposed.latte-art"
+      ],
+      "sourceIds": [
+        "proposed.wlac-rules-2026",
+        "proposed.barista-plant-based-milk-review-2025"
       ]
     },
     {
@@ -1587,7 +1961,9 @@
         "proposed.coffee-roaster-machine"
       ],
       "sourceIds": [
-        "proposed.roasting-technologies-ethiopia-2020"
+        "proposed.roasting-technologies-ethiopia-2020",
+        "proposed.al-shemmeri-coffee-rotating-drum-pept-2023",
+        "proposed.meana-batch-fluidized-bed-roaster-2019"
       ]
     },
     {
@@ -1655,10 +2031,14 @@
       "searchWords": [
         "배전도",
         "약배전",
-        "강배전"
+        "강배전",
+        "중배전",
+        "라이트 로스트",
+        "미디엄 로스트",
+        "다크 로스트"
       ],
       "definition": "커피를 볶은 정도를 색으로 나눈 구분.",
-      "beginner": "커피를 얼마나 볶았는지 나타내는 말이다. 볶은 콩의 색에 따라 약한 로스팅, 중간 로스팅, 강한 로스팅으로 나눈다.",
+      "beginner": "커피를 얼마나 볶았는지 나타내는 말이다. 원두의 색에 따라 약배전(라이트), 중배전(미디엄), 강배전(다크)으로 나눈다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -1673,7 +2053,8 @@
       "sourceIds": [
         "proposed.itc-coffee-guide-4",
         "proposed.cotter-hopfer-frozen-coffee-aroma",
-        "proposed.roasted-arabica-color-curve-2025"
+        "proposed.roasted-arabica-color-curve-2025",
+        "proposed.sca-roast-degree-perception"
       ]
     },
     {
@@ -1769,7 +2150,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "같은 가루 양에서 일반 에스프레소보다 많이 받은 음료.",
-      "beginner": "룽고는 에스프레소 기계로 추출한다. 같은 양의 가루로 일반 에스프레소를 내릴 때보다 잔에 더 많이 받는다.",
+      "beginner": "룽고는 에스프레소 머신으로 추출한다. 같은 양의 가루로 일반 에스프레소를 내릴 때보다 잔에 더 많이 받는다.",
       "domainIds": [
         "brewing"
       ],
@@ -1879,7 +2260,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "같은 가루 양에서 일반 에스프레소보다 적게 받은 음료.",
-      "beginner": "리스트레토는 에스프레소 기계로 적은 양을 받아 만드는 음료다. 같은 양의 가루로 일반 에스프레소를 내릴 때보다 잔에 받는 양이 적다.",
+      "beginner": "리스트레토는 에스프레소 머신으로 적은 양을 받아 만드는 음료다. 같은 양의 가루로 일반 에스프레소를 내릴 때보다 잔에 받는 양이 적다.",
       "domainIds": [
         "brewing"
       ],
@@ -1955,6 +2336,33 @@
       ]
     },
     {
+      "id": "proposed.marcala-honduras-coffee-origin",
+      "url": "concepts/marcala-honduras-coffee-origin.html",
+      "name": "마르칼라",
+      "englishNames": [
+        "Café Marcala"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "온두라스 몬테시요스 산맥 커피의 원산지 명칭.",
+      "beginner": "마르칼라는 온두라스의 행정구역 이름이며, 카페 마르칼라는 몬테시요스 산맥의 커피 원산지 명칭이다. 원산지 명칭 관리단의 자료에 따르면 원산지 명칭이 적용되는 구역은 19개 시군에 걸쳐 있다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-honduras",
+        "proposed.marcala-honduras-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.adopcam-marcala-appellation-case"
+      ]
+    },
+    {
       "id": "proposed.maillard-reaction-in-coffee-roasting",
       "url": "concepts/maillard-reaction-in-coffee-roasting.html",
       "name": "마이야르 반응",
@@ -1964,7 +2372,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "볶는 동안 환원당과 아미노산이 반응해 색과 향을 만드는 일.",
-      "beginner": "생두를 볶을 때 당과 아미노산이 열을 받아 일으키는 반응이다. 볶은 커피의 갈색과 고소한 향이 여기에서 나온다.",
+      "beginner": "생두를 볶을 때 당과 아미노산이 열을 받아 일으키는 반응이다. 원두의 갈색과 고소한 향이 여기에서 나온다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -1980,6 +2388,33 @@
         "proposed.roasting-thermal-contaminants-review-2023",
         "proposed.roasting-digital-twin-2026",
         "proposed.frontiers-coffee-melanoidins-2021"
+      ]
+    },
+    {
+      "id": "proposed.espresso-macchiato",
+      "url": "concepts/espresso-macchiato.html",
+      "name": "마키아토",
+      "englishNames": [
+        "Espresso macchiato"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "작은 잔에 에스프레소와 스티밍한 우유를 담은 음료.",
+      "beginner": "작은 잔에 에스프레소와 스티밍한 우유를 담은 음료다. 라테 아트 대회에서는 라테보다 작은 잔을 쓴다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "product_type",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.milk-coffee-beverages",
+        "proposed.espresso-macchiato"
+      ],
+      "sourceIds": [
+        "proposed.wlac-rules-2026"
       ]
     },
     {
@@ -2071,7 +2506,7 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "건식 가공한 생두에 습한 계절풍을 쐬는 가공 방식.",
+      "definition": "내추럴로 가공한 생두에 습한 계절풍을 쐬는 가공 방식.",
       "beginner": "몬순 커피는 인도 남부 서해안에서 생두에 습한 계절풍을 쐬어 만든다. 생두가 공기 중의 수분을 머금으면 크기가 커지고 색이 옅은 노란색으로 바뀐다.",
       "domainIds": [
         "farming"
@@ -2258,37 +2693,6 @@
       ]
     },
     {
-      "id": "proposed.ready-to-drink-coffee",
-      "url": "concepts/ready-to-drink-coffee.html",
-      "name": "바로 마시는 액상 커피 음료",
-      "englishNames": [
-        "Ready-to-drink coffee"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "RTD",
-        "캔커피"
-      ],
-      "definition": "병이나 캔에 담아 바로 마시게 만든 커피 음료.",
-      "beginner": "병 콜드브루나 캔 라테처럼 바로 마실 수 있게 만들어 파는 커피 음료다. 물을 더 붓거나 따로 추출하지 않고 마신다.",
-      "domainIds": [
-        "brewing",
-        "retail"
-      ],
-      "kind": "product_type",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-beverages",
-        "proposed.coffee-beverage-types",
-        "proposed.ready-to-drink-coffee"
-      ],
-      "sourceIds": [
-        "proposed.itc-coffee-guide-4",
-        "proposed.ico-ica-2022"
-      ]
-    },
-    {
       "id": "proposed.batian",
       "url": "concepts/batian.html",
       "name": "바티안",
@@ -2375,129 +2779,6 @@
       ]
     },
     {
-      "id": "proposed.roasted-coffee",
-      "url": "concepts/roasted-coffee.html",
-      "name": "볶은 커피",
-      "englishNames": [],
-      "aliases": [],
-      "searchWords": [
-        "원두"
-      ],
-      "definition": "볶은 커피는 생두를 볶아 만든 커피다.",
-      "beginner": "볶은 커피는 생두를 볶아 만든 커피다. 볶은 콩을 갈면 분쇄 커피가 된다.",
-      "domainIds": [
-        "manufacturing"
-      ],
-      "kind": "product_type",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-manufacturing",
-        "proposed.coffee-product-forms",
-        "proposed.roasted-coffee"
-      ],
-      "sourceIds": [
-        "proposed.ico-ica-2022",
-        "proposed.sca-preserving-freshness",
-        "proposed.coffee-storage-temperature-2024",
-        "proposed.itc-coffee-guide-4"
-      ]
-    },
-    {
-      "id": "proposed.oxidation-of-roasted-coffee",
-      "url": "concepts/oxidation-of-roasted-coffee.html",
-      "name": "볶은 커피의 산화",
-      "englishNames": [
-        "Oxidation of roasted coffee"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "산패"
-      ],
-      "definition": "볶은 커피 성분이 산소와 반응해 향 등이 바뀌는 과정.",
-      "beginner": "볶은 커피를 보관하면 산소와 반응해 향이 달라질 수 있다. 산화가 진행되면 원래 맡을 수 있던 향이 약해지거나 산패한 듯한 냄새가 날 수 있다.",
-      "domainIds": [
-        "manufacturing",
-        "assessment"
-      ],
-      "kind": "topic",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-manufacturing",
-        "proposed.coffee-product-forms",
-        "proposed.roasted-coffee",
-        "proposed.roasted-coffee-freshness",
-        "proposed.oxidation-of-roasted-coffee"
-      ],
-      "sourceIds": [
-        "proposed.roasted-coffee-oxidised-aroma-2022"
-      ]
-    },
-    {
-      "id": "proposed.roasted-coffee-color-measurement",
-      "url": "concepts/roasted-coffee-color-measurement.html",
-      "name": "볶은 커피의 색도 측정",
-      "englishNames": [
-        "Roast color measurement"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "아그트론"
-      ],
-      "definition": "색도계 등으로 볶은 커피의 색을 숫자로 기록하는 방법.",
-      "beginner": "볶은 커피의 색을 기기로 재어 숫자로 기록하는 일이다. 같은 생두를 약하게 볶거나 강하게 볶았을 때 색이 얼마나 다른지 비교할 수 있다.",
-      "domainIds": [
-        "manufacturing",
-        "assessment"
-      ],
-      "kind": "topic",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-manufacturing",
-        "proposed.coffee-roasting",
-        "proposed.roast-level",
-        "proposed.roasted-coffee-color-measurement"
-      ],
-      "sourceIds": [
-        "proposed.cotter-hopfer-frozen-coffee-aroma",
-        "proposed.roasted-arabica-color-curve-2025"
-      ]
-    },
-    {
-      "id": "proposed.roasted-coffee-freshness",
-      "url": "concepts/roasted-coffee-freshness.html",
-      "name": "볶은 커피의 신선도",
-      "englishNames": [
-        "Freshness"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "신선도"
-      ],
-      "definition": "볶은 커피가 처음의 향과 맛을 유지하는 정도.",
-      "beginner": "볶은 커피가 처음의 향과 맛을 얼마나 지키고 있는지 나타내는 말이다. 산소와 습기, 높은 온도, 시간이 신선도를 떨어뜨린다.",
-      "domainIds": [
-        "manufacturing",
-        "assessment"
-      ],
-      "kind": "assessment_target",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-manufacturing",
-        "proposed.coffee-product-forms",
-        "proposed.roasted-coffee",
-        "proposed.roasted-coffee-freshness"
-      ],
-      "sourceIds": [
-        "proposed.sca-preserving-freshness",
-        "proposed.coffee-storage-temperature-2024",
-        "proposed.roasted-coffee-oxidised-aroma-2022"
-      ]
-    },
-    {
       "id": "proposed.coffee-production-in-burundi",
       "url": "concepts/coffee-production-in-burundi.html",
       "name": "부룬디의 커피 생산",
@@ -2507,7 +2788,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "붉은 부르봉이 중심인 부룬디의 커피 생산.",
-      "beginner": "부룬디에서는 아라비카의 붉은 부르봉을 주로 기른다. 습식 가공 시설에서는 물을 써서 열매의 과육을 벗긴다.",
+      "beginner": "부룬디에서는 아라비카의 붉은 부르봉을 주로 기른다. 워싱스테이션에서는 물을 써서 열매의 과육을 벗긴다.",
       "domainIds": [
         "farming"
       ],
@@ -2560,7 +2841,9 @@
         "Bourbon"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "버번"
+      ],
       "definition": "부르봉섬에서 이름을 얻은 아라비카 품종.",
       "beginner": "부르봉은 아라비카 커피의 한 품종이다. 지금의 레위니옹인 부르봉섬에서 이름을 얻었다. 컵 품질이 뛰어나지만 생산량이 비교적 적고 주요 병에 약하다.",
       "domainIds": [
@@ -2612,6 +2895,36 @@
       ]
     },
     {
+      "id": "proposed.ground-coffee-particle-size-distribution",
+      "url": "concepts/ground-coffee-particle-size-distribution.html",
+      "name": "분쇄 입도 분포",
+      "englishNames": [
+        "Particle size distribution"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "입도"
+      ],
+      "definition": "분쇄물에 든 입자를 크기 구간별로 나눈 분포.",
+      "beginner": "분쇄한 커피에 크기별로 입자가 얼마나 들어 있는지 나타낸다. 같은 가루도 입자 개수를 셀 때와 표면적을 더할 때 분포가 다르게 보인다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "metric",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.coffee-grind-size",
+        "proposed.ground-coffee-particle-size-distribution"
+      ],
+      "sourceIds": [
+        "proposed.uman-2016-coffee-grinding",
+        "proposed.griffiths-coffee-grinder-burr-wear-2018"
+      ]
+    },
+    {
       "id": "proposed.roasted-ground-coffee",
       "url": "concepts/roasted-ground-coffee.html",
       "name": "분쇄 커피",
@@ -2620,8 +2933,8 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "볶은 원두를 갈아 놓은 커피.",
-      "beginner": "볶은 원두를 갈아 작은 알갱이로 만든 커피다. 물에 닿는 원두 표면이 넓어지고 안쪽도 드러난다.",
+      "definition": "원두를 갈아 놓은 커피.",
+      "beginner": "원두를 갈아 작은 알갱이로 만든 커피다. 물에 닿는 원두 표면이 넓어지고 안쪽도 드러난다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -2650,8 +2963,8 @@
       "searchWords": [
         "입자 크기"
       ],
-      "definition": "볶은 커피를 간 입자의 크기.",
-      "beginner": "볶은 커피를 얼마나 곱게 갈았는지 나타내는 말이다. 곱게 갈수록 물이 닿는 면이 넓어져 성분이 빨리 나온다.",
+      "definition": "원두를 간 입자의 크기.",
+      "beginner": "원두를 얼마나 곱게 갈았는지 나타내는 말이다. 곱게 갈수록 물이 닿는 면이 넓어져 성분이 빨리 나온다.",
       "domainIds": [
         "brewing"
       ],
@@ -2692,37 +3005,8 @@
       ],
       "sourceIds": [
         "proposed.usda-gain-br2026-0050",
-        "proposed.usda-coffee-world-markets-2026-07"
-      ]
-    },
-    {
-      "id": "proposed.coffee-bloom",
-      "url": "concepts/coffee-bloom.html",
-      "name": "블루밍",
-      "englishNames": [
-        "Bloom"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "뜸들이기"
-      ],
-      "definition": "추출을 시작할 때 커피 가루를 조금 적시는 단계.",
-      "beginner": "블루밍은 푸어오버에서 커피 가루에 처음으로 물을 붓는 단계다. 가루를 조금 적시면 이산화탄소가 나온다.",
-      "domainIds": [
-        "brewing"
-      ],
-      "kind": "processing_step",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-beverages",
-        "proposed.coffee-brewing",
-        "proposed.drip-brewing",
-        "proposed.pour-over-coffee-brewing",
-        "proposed.coffee-bloom"
-      ],
-      "sourceIds": [
-        "proposed.pour-over-coffee-water-jet-2025"
+        "proposed.usda-coffee-world-markets-2026-07",
+        "proposed.inpi-cerrado-mineiro-ig201011"
       ]
     },
     {
@@ -3119,7 +3403,9 @@
         "proposed.fao-lao-arabica-coffee-harvest-processing",
         "proposed.itc-coffee-guide-4",
         "proposed.codex-cxc-69-2009-coffee-ota",
-        "proposed.blaszkiewicz-2023-green-coffee-storage-conditions"
+        "proposed.blaszkiewicz-2023-green-coffee-storage-conditions",
+        "proposed.arabica-green-bean-lipid-oxidation-packaging-2022",
+        "proposed.robusta-green-bean-lipid-oxidation-2020"
       ]
     },
     {
@@ -3300,7 +3586,7 @@
         "결점두"
       ],
       "definition": "생두에 섞여 맛과 겉모습을 떨어뜨리는 콩이나 이물질.",
-      "beginner": "생두에 섞인 상한 콩이나 이물질이다. 볶은 커피의 겉모습과 맛을 떨어뜨리므로 수를 세어 품질을 가른다.",
+      "beginner": "생두에 섞인 상한 콩이나 이물질이다. 원두의 겉모습과 맛을 떨어뜨리므로 수를 세어 품질을 가른다.",
       "domainIds": [
         "assessment"
       ],
@@ -3400,6 +3686,62 @@
       ]
     },
     {
+      "id": "proposed.sucrose-in-green-coffee-beans",
+      "url": "concepts/sucrose-in-green-coffee-beans.html",
+      "name": "생두의 자당",
+      "englishNames": [
+        "Sucrose in green coffee beans"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "볶기 전 생두에서 측정할 수 있는 당의 한 종류.",
+      "beginner": "자당은 볶기 전 생두에 들어 있는 당이다. 같은 생두 묶음 안에서도 낱알마다 자당의 양이 다를 수 있다.",
+      "domainIds": [
+        "manufacturing",
+        "farming"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-roasting",
+        "proposed.sucrose-in-green-coffee-beans"
+      ],
+      "sourceIds": [
+        "proposed.caporaso-single-green-coffee-bean-sucrose-2018",
+        "proposed.foods-yunnan-arabica-roasting-sugars-2026"
+      ]
+    },
+    {
+      "id": "proposed.lipid-oxidation-of-green-coffee-beans",
+      "url": "concepts/lipid-oxidation-of-green-coffee-beans.html",
+      "name": "생두의 지질 산화",
+      "englishNames": [
+        "Lipid oxidation of green coffee beans"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "생두를 보관하는 동안 기름 성분이 산화하는 변화.",
+      "beginner": "생두를 보관하는 동안 생두 속 기름이 산화할 수 있다. 산화 초기에 생기는 과산화물의 양은 과산화물가로 살핀다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.green-coffee-storage",
+        "proposed.lipid-oxidation-of-green-coffee-beans"
+      ],
+      "sourceIds": [
+        "proposed.arabica-green-bean-lipid-oxidation-packaging-2022",
+        "proposed.robusta-green-bean-lipid-oxidation-2020"
+      ]
+    },
+    {
       "id": "proposed.green-coffee-container-shipping",
       "url": "concepts/green-coffee-container-shipping.html",
       "name": "생두의 컨테이너 운송",
@@ -3480,6 +3822,37 @@
       "sourceIds": [
         "proposed.itc-coffee-guide-4",
         "proposed.ico-cdr-2020"
+      ]
+    },
+    {
+      "id": "proposed.cerrado-mineiro-coffee-origin",
+      "url": "concepts/cerrado-mineiro-coffee-origin.html",
+      "name": "세하도 미네이루",
+      "englishNames": [
+        "Região do Cerrado Mineiro"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "세하도",
+        "세라도",
+        "세하두 미네이루"
+      ],
+      "definition": "브라질 미나스제라이스의 아라비카 커피 원산지 명칭.",
+      "beginner": "세하도 미네이루는 브라질 커피를 보호하는 원산지 명칭이다. 미나스제라이스의 트리앙굴루 미네이루와 알투 파라나이바가 등록 구역에 포함된다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-brazil",
+        "proposed.cerrado-mineiro-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.inpi-cerrado-mineiro-ig201011"
       ]
     },
     {
@@ -3589,93 +3962,39 @@
       "sourceIds": [
         "proposed.sca-what-is-specialty-coffee",
         "sca.cva.2026-11-29",
-        "proposed.sca-105-2025-standard"
+        "proposed.sca-105-2025-standard",
+        "proposed.cup-of-excellence-rules"
       ]
     },
     {
-      "id": "proposed.wet-process-pulping",
-      "url": "concepts/wet-process-pulping.html",
-      "name": "습식 가공의 과육 제거",
+      "id": "proposed.sidama-coffee-origin",
+      "url": "concepts/sidama-coffee-origin.html",
+      "name": "시다마",
       "englishNames": [
-        "Pulping"
+        "Sidama"
       ],
       "aliases": [],
       "searchWords": [
-        "펄핑"
+        "시다모"
       ],
-      "definition": "커피 체리의 껍질과 과육을 벗기는 가공 단계.",
-      "beginner": "수확한 커피 체리에서 껍질과 과육을 기계로 벗겨 내는 단계다. 씨앗은 파치먼트와 끈적한 점액질에 싸인 채 남는다.",
+      "definition": "에티오피아 남부의 커피 산지.",
+      "beginner": "시다마는 에티오피아 남부에 있는 지역으로, 커피를 재배한다. 연구진이 시다마 셰베디노에서 조사한 곳은 해발 1,708~1,904m에 있다.",
       "domainIds": [
         "farming"
       ],
-      "kind": "processing_step",
+      "kind": "place",
       "status": "proposed",
       "path": [
         "proposed.coffee",
         "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.coffee-cherry-wet-processing",
-        "proposed.wet-process-pulping"
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-ethiopia",
+        "proposed.sidama-coffee-origin"
       ],
       "sourceIds": [
-        "proposed.itc-coffee-guide-4",
-        "proposed.ico-cdr-2020"
-      ]
-    },
-    {
-      "id": "proposed.wet-process-fermentation",
-      "url": "concepts/wet-process-fermentation.html",
-      "name": "습식 가공의 발효",
-      "englishNames": [
-        "Fermentation"
-      ],
-      "aliases": [],
-      "searchWords": [],
-      "definition": "미생물로 점액질을 분해하는 습식 가공의 단계.",
-      "beginner": "과육을 벗긴 커피에 남은 끈적한 점액질을 미생물이 분해하게 두는 단계다. 점액질이 풀리면 물로 씻어 낸다.",
-      "domainIds": [
-        "farming"
-      ],
-      "kind": "processing_step",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.coffee-cherry-wet-processing",
-        "proposed.wet-process-fermentation"
-      ],
-      "sourceIds": [
-        "proposed.itc-coffee-guide-4",
-        "proposed.ico-cdr-2020"
-      ]
-    },
-    {
-      "id": "proposed.wet-process-parchment-drying",
-      "url": "concepts/wet-process-parchment-drying.html",
-      "name": "습식 가공의 파치먼트 건조",
-      "englishNames": [
-        "Parchment drying"
-      ],
-      "aliases": [],
-      "searchWords": [],
-      "definition": "씻은 커피를 파치먼트가 붙은 채 말리는 가공 단계.",
-      "beginner": "씻은 커피를 속껍질인 파치먼트가 붙은 채로 말리는 단계다.",
-      "domainIds": [
-        "farming",
-        "manufacturing"
-      ],
-      "kind": "processing_step",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.coffee-cherry-wet-processing",
-        "proposed.wet-process-parchment-drying"
-      ],
-      "sourceIds": [
-        "proposed.itc-coffee-guide-4"
+        "proposed.ethiopia-southern-coffee-study-sites-2025",
+        "proposed.ethiopian-arabica-growing-region-2024",
+        "proposed.wipo-ethiopia-coffee-trademarks"
       ]
     },
     {
@@ -3725,6 +4044,38 @@
       ],
       "sourceIds": [
         "proposed.nhb-kaya-and-kopi"
+      ]
+    },
+    {
+      "id": "proposed.single-origin-roasted-coffee",
+      "url": "concepts/single-origin-roasted-coffee.html",
+      "name": "싱글 오리진 커피",
+      "englishNames": [
+        "Single-origin coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "싱글 오리진",
+        "싱글오리진",
+        "단일 산지 커피"
+      ],
+      "definition": "산지 하나를 밝혀 파는 원두.",
+      "beginner": "산지 하나를 밝히고 그 산지를 내세워 파는 커피다. 원두를 팔 때 이 이름을 쓴다.",
+      "domainIds": [
+        "manufacturing",
+        "retail"
+      ],
+      "kind": "product_type",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-product-forms",
+        "proposed.roasted-coffee",
+        "proposed.single-origin-roasted-coffee"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4"
       ]
     },
     {
@@ -3786,7 +4137,11 @@
         "proposed.wcr-batian",
         "proposed.wcr-java",
         "proposed.wcr-k7",
-        "proposed.wcr-bourbon-mayaguez-71"
+        "proposed.wcr-bourbon-mayaguez-71",
+        "proposed.ethiopia-wild-arabica-introgression-2013",
+        "proposed.ethiopia-genotypes-drought-2024",
+        "proposed.wcr-kp423",
+        "proposed.wcr-s795"
       ]
     },
     {
@@ -3859,8 +4214,8 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "볶은 커피에서 얻은 수용성 성분을 액체 상태로 둔 커피.",
-      "beginner": "볶은 커피에서 물에 녹는 성분을 뽑아 액체 상태로 둔 것이다. 국제커피협정은 이 성분을 말린 형태를 인스턴트커피로 따로 정의한다.",
+      "definition": "원두에서 얻은 수용성 성분을 액체 상태로 둔 커피.",
+      "beginner": "원두에서 물에 녹는 성분을 뽑아 액체 상태로 둔 것이다. 국제커피협정은 이 성분을 말린 형태를 인스턴트커피로 따로 정의한다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -3879,15 +4234,46 @@
       ]
     },
     {
+      "id": "proposed.espresso-dosing",
+      "url": "concepts/espresso-dosing.html",
+      "name": "에스프레소 도징",
+      "englishNames": [
+        "Espresso dosing"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "도징"
+      ],
+      "definition": "에스프레소에 쓸 커피 가루의 양을 맞춰 바스켓에 담는 작업.",
+      "beginner": "에스프레소를 한 번 내릴 커피 가루의 양을 맞춰 필터 바스켓에 담는 작업이다. 바리스타는 맛을 맞출 때 이 양을 분쇄도와 함께 조절한다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.espresso",
+        "proposed.espresso-dosing"
+      ],
+      "sourceIds": [
+        "proposed.sca-espresso-survey-2017",
+        "proposed.wbc-rules-2026",
+        "proposed.sca-dialing-in"
+      ]
+    },
+    {
       "id": "proposed.espresso-machine",
       "url": "concepts/espresso-machine.html",
-      "name": "에스프레소 기계",
+      "name": "에스프레소 머신",
       "englishNames": [
         "Espresso machine"
       ],
       "aliases": [],
       "searchWords": [
-        "에스프레소 머신"
+        "에스프레소 기계"
       ],
       "definition": "펌프로 물에 압력을 걸어 에스프레소를 추출하는 기계.",
       "beginner": "뜨거운 물에 압력을 걸어 커피 가루에 밀어 넣는 기계다. 보일러에서 나오는 증기도 쓸 수 있다.",
@@ -3916,10 +4302,11 @@
       ],
       "aliases": [],
       "searchWords": [
-        "채널링"
+        "채널링",
+        "퍽"
       ],
-      "definition": "에스프레소의 커피층에서 물이 일부 통로에 몰려 흐르는 현상.",
-      "beginner": "에스프레소를 내릴 때 물이 커피 가루층의 일부 통로에 몰려 흐르는 현상이다. 물이 층 전체를 고르게 지나가지 않는다.",
+      "definition": "에스프레소 퍽에서 물이 일부 통로에 몰려 흐르는 현상.",
+      "beginner": "에스프레소를 뽑을 때 물이 퍽 전체를 고르게 지나지 않고 일부 통로로만 몰려 흐르는 현상이다. 퍽은 바스켓에 다져 담은 커피 가루를 말한다.",
       "domainIds": [
         "brewing"
       ],
@@ -3938,32 +4325,34 @@
       ]
     },
     {
-      "id": "proposed.espresso-pre-infusion",
-      "url": "concepts/espresso-pre-infusion.html",
-      "name": "에스프레소 추출 전 적심",
+      "id": "proposed.espresso-brew-ratio",
+      "url": "concepts/espresso-brew-ratio.html",
+      "name": "에스프레소 추출비",
       "englishNames": [
-        "Espresso pre-infusion"
+        "Espresso brew ratio"
       ],
       "aliases": [],
       "searchWords": [
-        "프리인퓨전"
+        "추출비",
+        "브루 레시오"
       ],
-      "definition": "에스프레소 추출 초기에 다진 커피층을 물로 적시는 단계.",
-      "beginner": "에스프레소를 내릴 때 처음 들어가는 물로 마른 커피층을 적시는 단계다. 프리인퓨전이라고도 한다.",
+      "definition": "에스프레소에 쓴 가루와 잔에 나온 음료의 무게 비율.",
+      "beginner": "에스프레소에 쓴 커피 가루의 무게와 잔에 나온 음료의 무게를 견준 비율이다. 가루 20g으로 40g을 뽑으면 1대 2가 된다.",
       "domainIds": [
         "brewing"
       ],
-      "kind": "processing_step",
+      "kind": "metric",
       "status": "proposed",
       "path": [
         "proposed.coffee",
         "proposed.coffee-beverages",
-        "proposed.coffee-beverage-types",
-        "proposed.espresso",
-        "proposed.espresso-pre-infusion"
+        "proposed.coffee-brewing",
+        "proposed.coffee-brewing-metrics",
+        "proposed.espresso-brew-ratio"
       ],
       "sourceIds": [
-        "proposed.cameron-espresso-matter-2020"
+        "proposed.sca-espresso-survey-2017",
+        "proposed.espresso-extraction-kinetics-2023"
       ]
     },
     {
@@ -3978,7 +4367,7 @@
         "탬핑"
       ],
       "definition": "에스프레소용 커피 가루를 바스켓에서 눌러 다지는 작업.",
-      "beginner": "에스프레소를 내리기 전에 바스켓에 담은 커피 가루를 눌러 다지는 작업이다. 가루층의 윗면을 고르게 만든다.",
+      "beginner": "에스프레소를 내리기 전에 바스켓에 담은 커피 가루를 눌러 다지는 작업이다. 다진 가루 덩어리를 퍽이라고 하고, 탬핑은 퍽의 윗면을 고르게 만든다.",
       "domainIds": [
         "brewing"
       ],
@@ -4023,7 +4412,10 @@
         "proposed.espresso-foam-review-2011",
         "proposed.beverages-coffee-yerba-mate-comparison-2026",
         "proposed.cameron-espresso-matter-2020",
-        "proposed.fraunhofer-iis-espresso-channeling-2023"
+        "proposed.fraunhofer-iis-espresso-channeling-2023",
+        "proposed.sca-espresso-survey-2017",
+        "proposed.wbc-rules-2026",
+        "proposed.sca-dialing-in"
       ]
     },
     {
@@ -4051,6 +4443,38 @@
       "sourceIds": [
         "proposed.ijfs-coffee-brewing-packaging-2025",
         "proposed.foods-specialty-coffee-brewing-methods-2023"
+      ]
+    },
+    {
+      "id": "proposed.ethiopian-landrace-coffee",
+      "url": "concepts/ethiopian-landrace-coffee.html",
+      "name": "에티오피아 재래종",
+      "englishNames": [
+        "Ethiopian landrace coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "에어룸",
+        "heirloom"
+      ],
+      "definition": "에티오피아 농가가 길러 온 지역 커피나무를 묶은 말.",
+      "beginner": "에티오피아 산지의 농가가 길러 온 지역 커피나무를 묶어 부르는 말이다. 연구 기관이 골라 보급한 품종과 구분해 쓴다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-ethiopia",
+        "proposed.ethiopian-landrace-coffee"
+      ],
+      "sourceIds": [
+        "proposed.awada-landrace-coffee-2018",
+        "proposed.ethiopia-wild-arabica-introgression-2013"
       ]
     },
     {
@@ -4103,7 +4527,40 @@
       ],
       "sourceIds": [
         "proposed.usda-gain-et2026-0005",
-        "proposed.usda-coffee-world-markets-2026-07"
+        "proposed.usda-coffee-world-markets-2026-07",
+        "proposed.ethiopia-southern-coffee-study-sites-2025",
+        "proposed.coffee-science-guji-amaro-altitude",
+        "proposed.awada-landrace-coffee-2018",
+        "proposed.ethiopia-wild-arabica-introgression-2013"
+      ]
+    },
+    {
+      "id": "proposed.ethiopian-cbd-resistant-varieties",
+      "url": "concepts/ethiopian-cbd-resistant-varieties.html",
+      "name": "에티오피아의 커피열매병 저항성 품종",
+      "englishNames": [
+        "Ethiopian CBD-resistant varieties"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "커피열매병에 강한 나무를 골라 에티오피아에서 보급한 품종들.",
+      "beginner": "에티오피아 연구 기관이 숲에서 모은 커피나무 가운데 커피열매병에 강한 것을 골라 보급한 품종들이다. 74110, 74112, 74158처럼 번호로 부르는 것이 많다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.arabica",
+        "proposed.ethiopian-cbd-resistant-varieties"
+      ],
+      "sourceIds": [
+        "proposed.ethiopia-wild-arabica-introgression-2013",
+        "proposed.ethiopia-genotypes-drought-2024"
       ]
     },
     {
@@ -4163,6 +4620,91 @@
       ]
     },
     {
+      "id": "proposed.el-paraiso-honduras-coffee-origin",
+      "url": "concepts/el-paraiso-honduras-coffee-origin.html",
+      "name": "엘파라이소",
+      "englishNames": [
+        "El Paraíso"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "온두라스 국가커피위원회가 나눈 커피 산지 가운데 하나.",
+      "beginner": "엘파라이소는 온두라스 국가커피위원회가 소개하는 커피 산지다. 커피 산지는 엘파라이소주와 촐루테카주, 프란시스코모라산주에 걸쳐 있다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-honduras",
+        "proposed.el-paraiso-honduras-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.conacafe-honduras-el-paraiso-region"
+      ]
+    },
+    {
+      "id": "proposed.yirgacheffe-coffee-origin",
+      "url": "concepts/yirgacheffe-coffee-origin.html",
+      "name": "예가체프",
+      "englishNames": [
+        "Yirgacheffe"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "이르가체페"
+      ],
+      "definition": "에티오피아 남부 게데오의 커피 산지.",
+      "beginner": "예가체프는 에티오피아 남부 게데오에 있는 커피 산지다. 현장 연구에서 예가체프 조사 지점의 고도는 해발 1,745~1,980m였다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-ethiopia",
+        "proposed.yirgacheffe-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.ethiopia-southern-coffee-study-sites-2025",
+        "proposed.wipo-ethiopia-coffee-trademarks"
+      ]
+    },
+    {
+      "id": "proposed.yemeni-vernacular-coffee-names",
+      "url": "concepts/yemeni-vernacular-coffee-names.html",
+      "name": "예멘 커피의 토착 이름",
+      "englishNames": [
+        "Vernacular names of Yemeni coffee"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "예멘 농가가 커피나무를 구분해 부르는 이름.",
+      "beginner": "우다이니, 다와이리, 투파히처럼 예멘 농가가 커피나무를 부르는 이름이다. 이름이 같아도 유전으로 보면 서로 다른 나무일 수 있다.",
+      "domainIds": [
+        "biology",
+        "culture"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-yemen",
+        "proposed.yemeni-vernacular-coffee-names"
+      ],
+      "sourceIds": [
+        "proposed.yemen-vernacular-names-2022"
+      ]
+    },
+    {
       "id": "proposed.coffee-production-in-yemen",
       "url": "concepts/coffee-production-in-yemen.html",
       "name": "예멘의 커피 생산",
@@ -4185,7 +4727,8 @@
         "proposed.coffee-production-in-yemen"
       ],
       "sourceIds": [
-        "proposed.fao-coffee-value-chain-yemen-2023"
+        "proposed.fao-coffee-value-chain-yemen-2023",
+        "proposed.yemen-vernacular-names-2022"
       ]
     },
     {
@@ -4269,7 +4812,9 @@
       ],
       "sourceIds": [
         "proposed.usda-gain-ho2026-0002",
-        "proposed.usda-coffee-world-markets-2026-07"
+        "proposed.usda-coffee-world-markets-2026-07",
+        "proposed.conacafe-honduras-el-paraiso-region",
+        "proposed.adopcam-marcala-appellation-case"
       ]
     },
     {
@@ -4327,6 +4872,39 @@
       ]
     },
     {
+      "id": "proposed.milk-steaming",
+      "url": "concepts/milk-steaming.html",
+      "name": "우유 스티밍",
+      "englishNames": [
+        "Milk steaming"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "스티밍",
+        "스팀밀크",
+        "스팀 밀크",
+        "우유 거품"
+      ],
+      "definition": "증기로 우유를 데우면서 공기를 섞어 거품을 만드는 작업.",
+      "beginner": "우유에 증기를 불어 넣어 데우면서 공기를 섞는 작업이다. 이렇게 만든 우유 거품은 카푸치노와 라테에 쓴다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.milk-coffee-beverages",
+        "proposed.milk-steaming"
+      ],
+      "sourceIds": [
+        "proposed.steam-injected-milk-foam-2015",
+        "proposed.wbc-rules-2026"
+      ]
+    },
+    {
       "id": "proposed.milk-coffee-beverages",
       "url": "concepts/milk-coffee-beverages.html",
       "name": "우유를 넣은 커피 음료",
@@ -4357,7 +4935,417 @@
         "proposed.sca-why-does-milk-foam",
         "proposed.itc-coffee-guide-4",
         "proposed.iei-certified-italian-cappuccino",
-        "proposed.loc-controlled-vocabulary-coffee-drinks"
+        "proposed.loc-controlled-vocabulary-coffee-drinks",
+        "proposed.steam-injected-milk-foam-2015",
+        "proposed.wbc-rules-2026",
+        "proposed.wlac-rules-2026",
+        "proposed.barista-plant-based-milk-review-2025"
+      ]
+    },
+    {
+      "id": "proposed.huila-coffee-origin",
+      "url": "concepts/huila-coffee-origin.html",
+      "name": "우일라",
+      "englishNames": [],
+      "aliases": [],
+      "searchWords": [
+        "후일라"
+      ],
+      "definition": "콜롬비아 우일라주의 커피 산지와 등록 명칭.",
+      "beginner": "우일라는 콜롬비아의 주이고, 카페 델 우일라는 이 주 안의 지정 생산지 커피에 붙이는 원산지 명칭이다. 커피 사이언스 연구가 설명한 원산지 구역은 해발 1,000~2,200m다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-colombia",
+        "proposed.huila-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.andean-community-cafe-del-huila-017989",
+        "proposed.coffee-science-cafe-del-huila-2021"
+      ]
+    },
+    {
+      "id": "proposed.coffee-cherry-wet-processing",
+      "url": "concepts/coffee-cherry-wet-processing.html",
+      "name": "워시드 가공",
+      "englishNames": [],
+      "aliases": [
+        "습식 가공"
+      ],
+      "searchWords": [
+        "워시드",
+        "washed",
+        "수세식",
+        "웨트밀",
+        "wet mill",
+        "워싱스테이션",
+        "washing station",
+        "커피 체리 습식 가공",
+        "수세식 가공"
+      ],
+      "definition": "워시드 가공은 수확한 열매의 과육을 먼저 벗긴 뒤 씨앗을 처리하는 방식이다.",
+      "beginner": "워시드 가공은 수확한 열매의 과육을 먼저 벗긴 뒤 씨앗을 처리하는 방식이다. ICO 보고서의 예에서는 발효하고 물로 씻은 뒤 말린다. 습식 가공이라고도 부른다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.coffee-cherry-wet-processing"
+      ],
+      "sourceIds": [
+        "proposed.ico-cdr-2020",
+        "proposed.ico-quality-glossary",
+        "proposed.itc-coffee-guide-4"
+      ]
+    },
+    {
+      "id": "proposed.wet-process-pulping",
+      "url": "concepts/wet-process-pulping.html",
+      "name": "워시드 가공의 과육 제거",
+      "englishNames": [
+        "Pulping"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "펄핑",
+        "습식 가공의 과육 제거"
+      ],
+      "definition": "커피 체리의 껍질과 과육을 벗기는 가공 단계.",
+      "beginner": "수확한 커피 체리에서 껍질과 과육을 기계로 벗겨 내는 단계다. 씨앗은 파치먼트와 끈적한 점액질에 싸인 채 남는다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.coffee-cherry-wet-processing",
+        "proposed.wet-process-pulping"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4",
+        "proposed.ico-cdr-2020"
+      ]
+    },
+    {
+      "id": "proposed.wet-process-fermentation",
+      "url": "concepts/wet-process-fermentation.html",
+      "name": "워시드 가공의 발효",
+      "englishNames": [
+        "Fermentation"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "습식 가공의 발효"
+      ],
+      "definition": "미생물로 점액질을 분해하는 워시드 가공의 단계.",
+      "beginner": "과육을 벗긴 커피에 남은 끈적한 점액질을 미생물이 분해하게 두는 단계다. 점액질이 풀리면 물로 씻어 낸다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.coffee-cherry-wet-processing",
+        "proposed.wet-process-fermentation"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4",
+        "proposed.ico-cdr-2020"
+      ]
+    },
+    {
+      "id": "proposed.wet-process-parchment-drying",
+      "url": "concepts/wet-process-parchment-drying.html",
+      "name": "워시드 가공의 파치먼트 건조",
+      "englishNames": [
+        "Parchment drying"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "습식 가공의 파치먼트 건조"
+      ],
+      "definition": "씻은 커피를 파치먼트가 붙은 채 말리는 가공 단계.",
+      "beginner": "씻은 커피를 속껍질인 파치먼트가 붙은 채로 말리는 단계다.",
+      "domainIds": [
+        "farming",
+        "manufacturing"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.coffee-cherry-wet-processing",
+        "proposed.wet-process-parchment-drying"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4"
+      ]
+    },
+    {
+      "id": "proposed.roasted-coffee",
+      "url": "concepts/roasted-coffee.html",
+      "name": "원두",
+      "englishNames": [],
+      "aliases": [],
+      "searchWords": [
+        "볶은 커피"
+      ],
+      "definition": "원두는 생두를 볶은 것이다.",
+      "beginner": "원두는 생두를 볶은 것이다. 원두를 갈면 분쇄 커피가 된다.",
+      "domainIds": [
+        "manufacturing"
+      ],
+      "kind": "product_type",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-product-forms",
+        "proposed.roasted-coffee"
+      ],
+      "sourceIds": [
+        "proposed.ico-ica-2022",
+        "proposed.sca-preserving-freshness",
+        "proposed.coffee-storage-temperature-2024",
+        "proposed.itc-coffee-guide-4",
+        "proposed.santanatoglia-arabica-volatiles-2023"
+      ]
+    },
+    {
+      "id": "proposed.oxidation-of-roasted-coffee",
+      "url": "concepts/oxidation-of-roasted-coffee.html",
+      "name": "원두의 산화",
+      "englishNames": [
+        "Oxidation of roasted coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "산패",
+        "볶은 커피의 산화"
+      ],
+      "definition": "원두 성분이 산소와 반응해 향 등이 바뀌는 과정.",
+      "beginner": "원두를 보관하면 산소와 반응해 향이 달라질 수 있다. 산화가 진행되면 원래 맡을 수 있던 향이 약해지거나 산패한 듯한 냄새가 날 수 있다.",
+      "domainIds": [
+        "manufacturing",
+        "assessment"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-product-forms",
+        "proposed.roasted-coffee",
+        "proposed.roasted-coffee-freshness",
+        "proposed.oxidation-of-roasted-coffee"
+      ],
+      "sourceIds": [
+        "proposed.roasted-coffee-oxidised-aroma-2022"
+      ]
+    },
+    {
+      "id": "proposed.roasted-coffee-color-measurement",
+      "url": "concepts/roasted-coffee-color-measurement.html",
+      "name": "원두의 색도 측정",
+      "englishNames": [
+        "Roast color measurement"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "아그트론",
+        "볶은 커피의 색도 측정"
+      ],
+      "definition": "색도계 등으로 원두의 색을 숫자로 기록하는 방법.",
+      "beginner": "원두의 색을 기기로 재어 숫자로 기록하는 일이다. 같은 생두를 약하게 볶거나 강하게 볶았을 때 색이 얼마나 다른지 비교할 수 있다.",
+      "domainIds": [
+        "manufacturing",
+        "assessment"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-roasting",
+        "proposed.roast-level",
+        "proposed.roasted-coffee-color-measurement"
+      ],
+      "sourceIds": [
+        "proposed.cotter-hopfer-frozen-coffee-aroma",
+        "proposed.roasted-arabica-color-curve-2025"
+      ]
+    },
+    {
+      "id": "proposed.roasted-coffee-freshness",
+      "url": "concepts/roasted-coffee-freshness.html",
+      "name": "원두의 신선도",
+      "englishNames": [
+        "Freshness"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "신선도",
+        "볶은 커피의 신선도",
+        "디개싱"
+      ],
+      "definition": "원두가 처음의 향과 맛을 유지하는 정도.",
+      "beginner": "원두가 처음의 향과 맛을 얼마나 지키고 있는지 나타내는 말이다. 산소와 습기, 높은 온도, 시간이 신선도를 떨어뜨린다.",
+      "domainIds": [
+        "manufacturing",
+        "assessment"
+      ],
+      "kind": "assessment_target",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-product-forms",
+        "proposed.roasted-coffee",
+        "proposed.roasted-coffee-freshness"
+      ],
+      "sourceIds": [
+        "proposed.sca-preserving-freshness",
+        "proposed.coffee-storage-temperature-2024",
+        "proposed.roasted-coffee-oxidised-aroma-2022"
+      ]
+    },
+    {
+      "id": "proposed.roasted-coffee-aroma-compounds",
+      "url": "concepts/roasted-coffee-aroma-compounds.html",
+      "name": "원두의 향 성분",
+      "englishNames": [
+        "Volatile aroma compounds of roasted coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "아로마",
+        "볶은 커피의 향 성분"
+      ],
+      "definition": "원두의 향에 영향을 주는 휘발성 물질.",
+      "beginner": "원두에서 공기 중으로 옮겨 가는 휘발성 물질 가운데 향에 영향을 주는 성분이 있다. 볶는 조건에 따라 공기 중으로 나온 성분의 구성이 달라진다.",
+      "domainIds": [
+        "manufacturing"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-product-forms",
+        "proposed.roasted-coffee",
+        "proposed.roasted-coffee-aroma-compounds"
+      ],
+      "sourceIds": [
+        "proposed.santanatoglia-arabica-volatiles-2023"
+      ]
+    },
+    {
+      "id": "proposed.costa-rica-west-valley-coffee-origin",
+      "url": "concepts/costa-rica-west-valley-coffee-origin.html",
+      "name": "웨스트 밸리",
+      "englishNames": [
+        "Valle Occidental"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "코스타리카 서부 계곡",
+        "서부 계곡"
+      ],
+      "definition": "코스타리카 중앙산맥의 서쪽 커피 산지.",
+      "beginner": "웨스트 밸리는 코스타리카 커피연구소가 소개하는 커피 산지다. 스페인어 이름은 바예 옥시덴탈(Valle Occidental)이고 서쪽 계곡이라는 뜻이다. 커피는 중앙산맥의 계곡과 비탈에 있는 화산성 토양에서 자란다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "place",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-costa-rica",
+        "proposed.costa-rica-west-valley-coffee-origin"
+      ],
+      "sourceIds": [
+        "proposed.icafe-valle-occidental"
+      ]
+    },
+    {
+      "id": "proposed.wet-hulling",
+      "url": "concepts/wet-hulling.html",
+      "name": "웻 헐링",
+      "englishNames": [
+        "Wet hulling"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "길링바사",
+        "giling basah",
+        "웻훌링",
+        "만델링",
+        "습식 탈각"
+      ],
+      "definition": "젖은 파치먼트의 껍질을 벗긴 뒤 생두를 말리는 가공.",
+      "beginner": "파치먼트가 아직 젖어 있을 때 껍질을 벗기고 생두 상태로 마저 말리는 가공이다. 인도네시아 북수마트라에서 쓴다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.wet-hulling"
+      ],
+      "sourceIds": [
+        "proposed.fao-mandheling-wet-hulling"
+      ]
+    },
+    {
+      "id": "proposed.fluidized-bed-coffee-roaster",
+      "url": "concepts/fluidized-bed-coffee-roaster.html",
+      "name": "유동층 로스터",
+      "englishNames": [
+        "Fluidized-bed coffee roaster"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "열풍 로스터"
+      ],
+      "definition": "뜨거운 공기로 원두를 띄워 섞으며 볶는 로스터.",
+      "beginner": "송풍기가 밀어 올린 공기가 원두를 띄우고 섞는다. 뜨거운 공기가 원두 사이를 지나며 열을 전한다.",
+      "domainIds": [
+        "manufacturing"
+      ],
+      "kind": "equipment",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-roasting",
+        "proposed.coffee-roaster-machine",
+        "proposed.fluidized-bed-coffee-roaster"
+      ],
+      "sourceIds": [
+        "proposed.meana-batch-fluidized-bed-roaster-2019"
       ]
     },
     {
@@ -4413,34 +5401,6 @@
       ],
       "sourceIds": [
         "proposed.usda-coffee-world-markets-2026-12"
-      ]
-    },
-    {
-      "id": "proposed.private-label-coffee",
-      "url": "concepts/private-label-coffee.html",
-      "name": "유통업체 자체 브랜드 커피",
-      "englishNames": [
-        "Private label coffee"
-      ],
-      "aliases": [],
-      "searchWords": [
-        "PB 커피"
-      ],
-      "definition": "유통업체가 자기 상표를 붙여 파는 커피.",
-      "beginner": "유통업체 이름이나 유통업체가 만든 상표를 달고 나오는 커피다. 커피를 볶은 회사와 상표의 주인이 다를 수 있다.",
-      "domainIds": [
-        "retail"
-      ],
-      "kind": "topic",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-retail-and-foodservice",
-        "proposed.coffee-brands",
-        "proposed.private-label-coffee"
-      ],
-      "sourceIds": [
-        "proposed.cbi-eastern-europe-coffee-market-entry"
       ]
     },
     {
@@ -4559,7 +5519,7 @@
       "searchWords": [
         "커피믹스"
       ],
-      "definition": "볶은 커피에서 얻은 수용성 고형분을 말린 커피 제품.",
+      "definition": "원두에서 얻은 수용성 고형분을 말린 커피 제품.",
       "beginner": "물에 녹여 마실 수 있도록 만든 커피 제품이다. 동결건조 커피도 인스턴트커피의 한 종류다.",
       "domainIds": [
         "manufacturing"
@@ -4778,7 +5738,7 @@
         "질소 충전"
       ],
       "definition": "포장 안에 질소를 넣어 산소를 줄이는 방법.",
-      "beginner": "볶은 커피를 포장할 때 질소를 넣어 포장 속 산소를 줄이는 방법이다. 커피가 보관 중에 산소와 반응해 향과 맛이 달라지는 속도를 늦추는 데 쓴다.",
+      "beginner": "원두를 포장할 때 질소를 넣어 포장 속 산소를 줄이는 방법이다. 커피가 보관 중에 산소와 반응해 향과 맛이 달라지는 속도를 늦추는 데 쓴다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -4861,8 +5821,8 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "분쇄 커피층 안에서 추출이 얼마나 고르게 일어나는지를 나타내는 지표.",
-      "beginner": "추출 균일도는 물이 지나가는 커피층에서 곳마다 추출이 얼마나 고르게 일어났는지 나타낸다. 커피층 전체의 평균 수율이 같아도 위치별 수율 차이는 다를 수 있다.",
+      "definition": "커피 가루 전체에서 추출이 얼마나 고르게 일어나는지 나타내는 값.",
+      "beginner": "추출 균일도는 커피 가루 전체에서 성분이 얼마나 고르게 뽑혔는지 나타낸다. 평균 수율이 같아도 어느 자리에서는 많이, 어느 자리에서는 적게 뽑혔을 수 있다.",
       "domainIds": [
         "brewing"
       ],
@@ -4885,9 +5845,11 @@
       "name": "추출 농도",
       "englishNames": [],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "TDS"
+      ],
       "definition": "완성한 음료에서 녹은 커피 고형분이 차지하는 비율. TDS로 표시한다.",
-      "beginner": "완성한 커피에 녹아 있는 커피 성분이 음료 전체 무게의 몇 퍼센트인지 나타내는 값이다. 같은 가루를 쓰더라도 물을 많이 넣으면 대체로 농도가 낮아진다.",
+      "beginner": "내린 커피가 얼마나 진한지 나타내는 값이다. 커피에 녹아 있는 성분이 전체 무게의 몇 퍼센트인지 계산한다. 같은 가루를 쓰더라도 물을 많이 넣으면 대체로 농도가 낮아진다.",
       "domainIds": [
         "brewing"
       ],
@@ -4913,7 +5875,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "처음 쓴 커피 가루 중 액체로 옮겨 간 고형분의 비율.",
-      "beginner": "커피 가루에서 액체로 옮겨 간 성분이 처음 쓴 가루의 몇 퍼센트인지 나타내는 값이다. 완성한 음료의 농도와는 서로 다른 값을 잰다.",
+      "beginner": "커피 가루의 성분이 물에 얼마나 뽑혀 나왔는지 나타내는 값이다. 뽑혀 나온 성분이 처음 쓴 가루 무게의 몇 퍼센트인지 계산한다. 커피가 진한지 연한지를 나타내는 농도와는 다르다.",
       "domainIds": [
         "brewing"
       ],
@@ -4928,6 +5890,100 @@
       ],
       "sourceIds": [
         "proposed.sca-new-brewing-chart"
+      ]
+    },
+    {
+      "id": "proposed.reverse-osmosis-for-coffee-brewing-water",
+      "url": "concepts/reverse-osmosis-for-coffee-brewing-water.html",
+      "name": "추출용 물의 역삼투 처리",
+      "englishNames": [
+        "Reverse osmosis (RO)"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "정수"
+      ],
+      "definition": "반투과막으로 추출용 물에 녹은 물질을 줄이는 처리.",
+      "beginner": "물에 압력을 걸어 반투과막을 통과시켜 녹아 있는 물질을 줄이는 처리다. 막을 통과한 물과 통과하지 못해 용존 물질이 모인 농축수가 따로 나온다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.coffee-brewing-water",
+        "proposed.reverse-osmosis-for-coffee-brewing-water"
+      ],
+      "sourceIds": [
+        "proposed.epa-drinking-water-treatment-technologies",
+        "proposed.sca-water-quality-tds-meter",
+        "proposed.scaa-water-standard-21nov2009a"
+      ]
+    },
+    {
+      "id": "proposed.water-softening-for-coffee-brewing",
+      "url": "concepts/water-softening-for-coffee-brewing.html",
+      "name": "추출용 물의 연수 처리",
+      "englishNames": [
+        "Water softening"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "연수기",
+        "정수"
+      ],
+      "definition": "추출에 쓰는 물의 경도를 낮추는 처리.",
+      "beginner": "물의 경도를 낮추는 처리다. 양이온 교환 연수기는 물속의 칼슘과 마그네슘을 나트륨이나 칼륨과 바꾼다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.coffee-brewing-water",
+        "proposed.water-softening-for-coffee-brewing"
+      ],
+      "sourceIds": [
+        "proposed.epa-watersense-cation-exchange-softeners",
+        "proposed.epa-drinking-water-treatment-technologies",
+        "proposed.scaa-water-standard-21nov2009a"
+      ]
+    },
+    {
+      "id": "proposed.total-dissolved-solids-of-coffee-brewing-water",
+      "url": "concepts/total-dissolved-solids-of-coffee-brewing-water.html",
+      "name": "추출용 물의 총용존고형물",
+      "englishNames": [
+        "TDS of brewing water",
+        "mg/L"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "TDS"
+      ],
+      "definition": "추출하기 전 물에 녹아 있는 물질의 농도.",
+      "beginner": "추출하기 전 물에 녹아 있는 물질의 양을 나타낸다. 주전자나 기계에 넣는 물에서 잰다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "metric",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.coffee-brewing-water",
+        "proposed.total-dissolved-solids-of-coffee-brewing-water"
+      ],
+      "sourceIds": [
+        "proposed.scaa-water-standard-21nov2009a",
+        "proposed.sca-water-quality-tds-meter"
       ]
     },
     {
@@ -4987,6 +6043,66 @@
       ]
     },
     {
+      "id": "proposed.kartika-variety",
+      "url": "concepts/kartika-variety.html",
+      "name": "카르티카",
+      "englishNames": [
+        "Kartika 1"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "인도네시아가 카티모르 계통에서 골라 1993년에 보급한 품종.",
+      "beginner": "인도네시아가 1993년에 보급한 아라비카 품종이다. 인도네시아 커피코코아연구소가 포르투갈에서 들여온 카티모르 계통에서 골랐다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.timor-hybrid",
+        "proposed.catimor",
+        "proposed.kartika-variety"
+      ],
+      "sourceIds": [
+        "proposed.wcr-kartika-1"
+      ]
+    },
+    {
+      "id": "proposed.carbonic-maceration-of-coffee",
+      "url": "concepts/carbonic-maceration-of-coffee.html",
+      "name": "카보닉 매서레이션",
+      "englishNames": [
+        "Carbonic maceration of coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "커피의 탄산 침용",
+        "카보닉"
+      ],
+      "definition": "커피 체리를 이산화탄소를 채운 용기에서 발효하는 가공.",
+      "beginner": "커피 체리를 통째로 용기에 담고 이산화탄소를 채워 발효하는 가공이다. 와인을 만들 때 쓰던 방법을 커피에 옮겼다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.anaerobic-coffee-fermentation",
+        "proposed.carbonic-maceration-of-coffee"
+      ],
+      "sourceIds": [
+        "proposed.conilon-carbonic-maceration-2022",
+        "proposed.co2-natural-coffee-fermentation"
+      ]
+    },
+    {
       "id": "proposed.cascara",
       "url": "concepts/cascara.html",
       "name": "카스카라",
@@ -5014,6 +6130,35 @@
       ],
       "sourceIds": [
         "proposed.itc-coffee-guide-4"
+      ]
+    },
+    {
+      "id": "proposed.castillo-variety",
+      "url": "concepts/castillo-variety.html",
+      "name": "카스티요",
+      "englishNames": [
+        "Castillo"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "Cenicafé가 카투라와 티모르 교배종 계통에서 만든 녹병 저항성 품종.",
+      "beginner": "콜롬비아 국립커피연구소 Cenicafé가 커피잎녹병에 견디도록 만든 아라비카 품종이다. 여러 계통을 섞어 한 품종으로 보급했다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.timor-hybrid",
+        "proposed.castillo-variety"
+      ],
+      "sourceIds": [
+        "proposed.cenicafe-progenies-ripening-2026",
+        "proposed.cenicafe-progenies-leaf-size-2025"
       ]
     },
     {
@@ -5195,7 +6340,8 @@
         "proposed.wcr-oro-azteca",
         "proposed.wcr-t5175",
         "proposed.wcr-ruiru-11",
-        "proposed.epamig-technical-circular-34-2008"
+        "proposed.epamig-technical-circular-34-2008",
+        "proposed.wcr-kartika-1"
       ]
     },
     {
@@ -5431,6 +6577,40 @@
       ]
     },
     {
+      "id": "proposed.adding-ingredients-during-coffee-processing",
+      "url": "concepts/adding-ingredients-during-coffee-processing.html",
+      "name": "커피 가공 중 재료 첨가",
+      "englishNames": [
+        "Adding ingredients during coffee processing (co-fermented",
+        "infused)"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "인퓨즈드",
+        "가향 커피",
+        "코퍼먼트",
+        "공동 발효"
+      ],
+      "definition": "가공 중인 커피에 과일즙이나 허브, 향료 같은 재료를 넣는 일.",
+      "beginner": "커피를 가공하면서 과일즙, 허브, 향료 같은 재료를 넣는 일이다. SCA가 소개한 콜롬비아 시장 조사는 이런 커피를 공동 발효(co-fermented)와 인퓨즈드(infused)라는 이름으로 다룬다.",
+      "domainIds": [
+        "farming",
+        "trade"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.adding-ingredients-during-coffee-processing"
+      ],
+      "sourceIds": [
+        "proposed.sca-shifting-identity-standards",
+        "proposed.sca-green-coffee-identity-2025"
+      ]
+    },
+    {
       "id": "proposed.coffee-processing-wastewater",
       "url": "concepts/coffee-processing-wastewater.html",
       "name": "커피 가공 폐수",
@@ -5439,7 +6619,7 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "커피 열매의 습식 가공에서 생기는 폐수.",
+      "definition": "커피 열매의 워시드 가공에서 생기는 폐수.",
       "beginner": "커피 열매를 물로 가공하면 당이나 카페인 등이 섞인 물이 남는다. 제대로 처리하지 않으면 주변 물을 오염시킬 수 있다.",
       "domainIds": [
         "sustainability"
@@ -5632,8 +6812,8 @@
       "searchWords": [
         "분쇄기"
       ],
-      "definition": "볶은 원두를 가루로 가는 기구.",
-      "beginner": "볶은 원두를 가루로 가는 기구다. 맞물린 날의 간격을 조절해 가루의 굵기를 바꾼다.",
+      "definition": "원두를 가루로 가는 기구.",
+      "beginner": "원두를 가루로 가는 기구다. 맞물린 날의 간격을 조절해 가루의 굵기를 바꾼다.",
       "domainIds": [
         "brewing"
       ],
@@ -5647,7 +6827,8 @@
       ],
       "sourceIds": [
         "proposed.coffee-grinding-static-2024",
-        "proposed.single-serve-capsule-extraction-2020"
+        "proposed.single-serve-capsule-extraction-2020",
+        "proposed.griffiths-coffee-grinder-burr-wear-2018"
       ]
     },
     {
@@ -5795,7 +6976,9 @@
         "proposed.beverages-2026-kenyan-coffee-reroasting",
         "proposed.yang-coffee-roast-defects-2016",
         "proposed.coffee-roasting-porosity-thermophysical-properties-2024",
-        "proposed.food-nonenzymatic-browning-review"
+        "proposed.food-nonenzymatic-browning-review",
+        "proposed.foods-yunnan-arabica-roasting-sugars-2026",
+        "proposed.efsa-furan-methylfurans-scientific-opinion-2017"
       ]
     },
     {
@@ -5827,38 +7010,6 @@
       ]
     },
     {
-      "id": "proposed.coffee-tasters-flavor-wheel",
-      "url": "concepts/coffee-tasters-flavor-wheel.html",
-      "name": "커피 맛 바퀴",
-      "englishNames": [
-        "Coffee Taster's Flavor Wheel"
-      ],
-      "aliases": [
-        "플레이버 휠"
-      ],
-      "searchWords": [
-        "플레이버"
-      ],
-      "definition": "커피의 맛과 향을 나타내는 말을 넓은 말에서 구체적인 말로 배열한 그림.",
-      "beginner": "커피에서 느낀 맛과 향을 말로 찾도록 도와주는 둥근 그림이다. 플레이버 휠이라고도 부른다.",
-      "domainIds": [
-        "assessment"
-      ],
-      "kind": "topic",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-quality-and-assessment",
-        "proposed.coffee-value-assessment",
-        "coffee.cupping.sensory-assessment",
-        "proposed.coffee-tasters-flavor-wheel"
-      ],
-      "sourceIds": [
-        "proposed.itc-coffee-guide-4",
-        "proposed.sca-flavor-wheel-guide"
-      ]
-    },
-    {
       "id": "proposed.coffee-melanoidins",
       "url": "concepts/coffee-melanoidins.html",
       "name": "커피 멜라노이딘",
@@ -5868,7 +7019,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "커피의 마이야르 반응으로 생기는 갈색 물질.",
-      "beginner": "멜라노이딘은 커피를 볶을 때 마이야르 반응으로 생기는 갈색 물질이다. 볶은 원두와 추출한 커피에서 발견된다.",
+      "beginner": "멜라노이딘은 커피를 볶을 때 마이야르 반응으로 생기는 갈색 물질이다. 원두와 추출한 커피에서 발견된다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -6061,7 +7212,7 @@
       ],
       "aliases": [],
       "searchWords": [],
-      "definition": "볶은 원두를 갈기 직전의 원두 온도.",
+      "definition": "원두를 갈기 직전의 온도.",
       "beginner": "같은 분쇄기 눈금으로 갈아도 가루의 크기가 달라질 수 있다. 한 실험에서는 차가운 원두를 갈았을 때 가루의 평균 크기가 줄고 크기 차이도 대체로 줄었다.",
       "domainIds": [
         "brewing"
@@ -6282,7 +7433,9 @@
         "proposed.burundi-odeca-coffee-regions-and-processing",
         "proposed.world-bank-burundi-coffee-p151869-completion",
         "proposed.mida-panama-dry-coffee-2024-25",
-        "proposed.fao-coffee-value-chain-yemen-2023"
+        "proposed.fao-coffee-value-chain-yemen-2023",
+        "proposed.usda-gain-gt2026-0003",
+        "proposed.png-cic-coffee-grades-tor"
       ]
     },
     {
@@ -6589,7 +7742,11 @@
         "proposed.itc-coffee-guide-4",
         "proposed.coffee-board-india-speciality-processing",
         "proposed.fao-lao-arabica-coffee-harvest-processing",
-        "proposed.foods-self-induced-anaerobic-coffee-fermentation-2022"
+        "proposed.foods-self-induced-anaerobic-coffee-fermentation-2022",
+        "proposed.fao-mandheling-wet-hulling",
+        "proposed.starter-yeast-wet-fermentation",
+        "proposed.sca-shifting-identity-standards",
+        "proposed.sca-green-coffee-identity-2025"
       ]
     },
     {
@@ -6619,13 +7776,16 @@
     {
       "id": "proposed.coffee-wilt-disease",
       "url": "concepts/coffee-wilt-disease.html",
-      "name": "커피 시듦병",
+      "name": "커피 시들음병",
       "englishNames": [
         "Coffee wilt disease",
         "tracheomycosis"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "커피 시듦병",
+        "시듦병"
+      ],
       "definition": "곰팡이가 물관을 막아 커피나무를 말려 죽이는 병.",
       "beginner": "곰팡이가 커피나무의 뿌리로 들어가 물이 오르는 길을 막는 병이다. 잎이 누렇게 말려 떨어지고 끝내 나무가 죽는다.",
       "domainIds": [
@@ -6783,8 +7943,8 @@
       "englishNames": [],
       "aliases": [],
       "searchWords": [],
-      "definition": "커피를 마시려면 볶은 커피에서 물로 성분을 우려내거나 인스턴트커피를 물에 녹인다.",
-      "beginner": "커피를 마시려면 볶은 커피에서 물로 성분을 우려내거나 인스턴트커피를 물에 녹인다. 카페에서 마시는 에스프레소와 우유를 더한 음료도 여기에 들어간다.",
+      "definition": "커피를 마시려면 원두에서 물로 성분을 우려내거나 인스턴트커피를 물에 녹인다.",
+      "beginner": "커피를 마시려면 원두에서 물로 성분을 우려내거나 인스턴트커피를 물에 녹인다. 카페에서 마시는 에스프레소와 우유를 더한 음료도 여기에 들어간다.",
       "domainIds": [
         "brewing"
       ],
@@ -6799,7 +7959,8 @@
         "proposed.ico-delivery-modalities",
         "proposed.sca-new-brewing-chart",
         "proposed.itc-coffee-guide-4",
-        "proposed.sca-published-coffee-standards"
+        "proposed.sca-published-coffee-standards",
+        "proposed.barista-plant-based-milk-review-2025"
       ]
     },
     {
@@ -7174,65 +8335,6 @@
       ]
     },
     {
-      "id": "proposed.whole-cherry-dry-processing",
-      "url": "concepts/whole-cherry-dry-processing.html",
-      "name": "커피 체리 건식 가공",
-      "englishNames": [],
-      "aliases": [],
-      "searchWords": [
-        "내추럴",
-        "natural",
-        "자연건조"
-      ],
-      "definition": "체리를 통째로 말린 뒤 마른 껍질을 벗기는 가공법.",
-      "beginner": "열매 껍질과 과육이 붙은 커피 체리를 먼저 말리는 가공법이다. 말린 열매에서 껍질을 제거하면 내추럴 생두를 얻는다.",
-      "domainIds": [
-        "farming"
-      ],
-      "kind": "processing_method",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.whole-cherry-dry-processing"
-      ],
-      "sourceIds": [
-        "proposed.ico-quality-glossary",
-        "proposed.ico-cdr-2020"
-      ]
-    },
-    {
-      "id": "proposed.coffee-cherry-wet-processing",
-      "url": "concepts/coffee-cherry-wet-processing.html",
-      "name": "커피 체리 습식 가공",
-      "englishNames": [],
-      "aliases": [],
-      "searchWords": [
-        "워시드",
-        "washed",
-        "수세식"
-      ],
-      "definition": "습식 가공은 수확한 열매의 과육을 먼저 벗긴 뒤 씨앗을 처리하는 방식이다.",
-      "beginner": "습식 가공은 수확한 열매의 과육을 먼저 벗긴 뒤 씨앗을 처리하는 방식이다. ICO 보고서의 예에서는 발효와 세척을 거친 뒤 말린다.",
-      "domainIds": [
-        "farming"
-      ],
-      "kind": "processing_method",
-      "status": "proposed",
-      "path": [
-        "proposed.coffee",
-        "proposed.coffee-origin-production",
-        "proposed.post-harvest-coffee-processing",
-        "proposed.coffee-cherry-wet-processing"
-      ],
-      "sourceIds": [
-        "proposed.ico-cdr-2020",
-        "proposed.ico-quality-glossary",
-        "proposed.itc-coffee-guide-4"
-      ]
-    },
-    {
       "id": "proposed.coffee-shop-chain",
       "url": "concepts/coffee-shop-chain.html",
       "name": "커피 체인점",
@@ -7259,6 +8361,38 @@
       "sourceIds": [
         "proposed.itc-coffee-guide-4",
         "proposed.ico-delivery-modalities"
+      ]
+    },
+    {
+      "id": "proposed.dialing-in-coffee",
+      "url": "concepts/dialing-in-coffee.html",
+      "name": "커피 추출 세팅",
+      "englishNames": [
+        "Dialing in"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "다이얼링",
+        "다이얼인",
+        "dialing in",
+        "커피 추출 맞추기",
+        "세팅"
+      ],
+      "definition": "추출 조건을 바꿔 가며 커피의 맛을 맞추는 과정.",
+      "beginner": "낯선 원두를 쓸 때 가루의 양과 분쇄도, 추출 정도를 바꿔 가며 맛을 맞추는 과정이다. 영어로는 다이얼링 인(dialing in)이라고 한다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-brewing",
+        "proposed.dialing-in-coffee"
+      ],
+      "sourceIds": [
+        "proposed.sca-dialing-in"
       ]
     },
     {
@@ -7297,7 +8431,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "추출할 때 물에 걸리는 압력.",
-      "beginner": "추출 중 물에 걸리는 압력이다. 에스프레소에서는 물이 다진 분쇄 커피층을 지날 때 압력과 유량이 함께 달라질 수 있다.",
+      "beginner": "추출 중 물에 걸리는 압력이다. 에스프레소에서는 물이 퍽(바스켓에 다져 담은 커피 가루)을 지날 때 압력과 유량이 함께 달라질 수 있다.",
       "domainIds": [
         "brewing"
       ],
@@ -7349,7 +8483,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "커피 추출 장비는 커피에서 물로 성분을 뽑아 음료를 만드는 기구다.",
-      "beginner": "커피 추출 장비는 커피에서 물로 성분을 뽑아 음료를 만드는 기구다. 가정용 커피 추출기와 에스프레소 기계를 예로 들 수 있다.",
+      "beginner": "커피 추출 장비는 커피에서 물로 성분을 뽑아 음료를 만드는 기구다. 가정용 커피 추출기와 에스프레소 머신을 예로 들 수 있다.",
       "domainIds": [
         "brewing"
       ],
@@ -7383,7 +8517,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "추출 농도와 추출 수율처럼 커피 추출을 비교할 때 쓰는 지표.",
-      "beginner": "커피 추출을 비교할 때는 완성한 음료의 농도와 가루에서 얼마나 녹여 냈는지를 각각 본다. 두 값 모두 비율로 적지만 기준이 되는 질량이 다르다.",
+      "beginner": "커피 추출을 비교할 때는 내린 커피가 얼마나 진한지(농도)와 가루의 성분을 얼마나 뽑아냈는지(수율)를 따로 본다. 둘 다 퍼센트로 적지만 농도는 내린 커피의 무게, 수율은 처음 쓴 가루의 무게가 기준이다.",
       "domainIds": [
         "brewing"
       ],
@@ -7401,7 +8535,8 @@
         "proposed.liang-2021-full-immersion",
         "proposed.espresso-extraction-kinetics-2023",
         "proposed.moroney-extraction-uniformity-2019",
-        "proposed.rao-fuller-2018-cold-brew"
+        "proposed.rao-fuller-2018-cold-brew",
+        "proposed.sca-espresso-survey-2017"
       ]
     },
     {
@@ -7462,7 +8597,8 @@
         "proposed.espresso-fines-2024",
         "proposed.water-composition-coffee-sensory-2026",
         "proposed.sca-water-and-coffee-acidity",
-        "proposed.foods-espresso-extraction-kinetics-2023"
+        "proposed.foods-espresso-extraction-kinetics-2023",
+        "proposed.sca-dialing-in"
       ]
     },
     {
@@ -7492,7 +8628,10 @@
       "sourceIds": [
         "proposed.water-composition-coffee-sensory-2026",
         "proposed.sca-water-and-coffee-acidity",
-        "proposed.scaa-water-standard-21nov2009a"
+        "proposed.scaa-water-standard-21nov2009a",
+        "proposed.epa-watersense-cation-exchange-softeners",
+        "proposed.sca-water-quality-tds-meter",
+        "proposed.epa-drinking-water-treatment-technologies"
       ]
     },
     {
@@ -7586,7 +8725,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "커피 포장은 만든 제품을 담고 보관이나 판매를 준비하는 작업이다.",
-      "beginner": "커피 포장은 만든 제품을 담고 보관이나 판매를 준비하는 작업이다. 볶은 커피와 분쇄 커피를 포장할 때는 보관 기간도 고려한다.",
+      "beginner": "커피 포장은 만든 제품을 담고 보관이나 판매를 준비하는 작업이다. 원두와 분쇄 커피를 포장할 때는 보관 기간도 고려한다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -7974,6 +9113,38 @@
       ]
     },
     {
+      "id": "proposed.plant-based-milk-for-coffee",
+      "url": "concepts/plant-based-milk-for-coffee.html",
+      "name": "커피용 식물성 음료",
+      "englishNames": [
+        "Plant-based milk alternative for coffee"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "오트밀크",
+        "오트 밀크",
+        "귀리 우유",
+        "두유",
+        "아몬드 밀크"
+      ],
+      "definition": "커피에 우유 대신 넣도록 식물 원료로 만든 음료.",
+      "beginner": "귀리, 콩, 아몬드 같은 식물로 만들어 커피에 우유 대신 넣는 음료다. 거품이 잘 나도록 따로 만든 제품을 바리스타용이라고 부른다.",
+      "domainIds": [
+        "brewing",
+        "retail"
+      ],
+      "kind": "product_type",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.plant-based-milk-for-coffee"
+      ],
+      "sourceIds": [
+        "proposed.barista-plant-based-milk-review-2025"
+      ]
+    },
+    {
       "id": "proposed.shade-grown-coffee-practice",
       "url": "concepts/shade-grown-coffee-practice.html",
       "name": "커피의 그늘 재배",
@@ -8032,17 +9203,56 @@
       ]
     },
     {
+      "id": "proposed.coffee-aftertaste",
+      "url": "concepts/coffee-aftertaste.html",
+      "name": "커피의 뒷맛",
+      "englishNames": [
+        "Aftertaste"
+      ],
+      "aliases": [
+        "애프터테이스트"
+      ],
+      "searchWords": [
+        "애프터테이스트",
+        "여운",
+        "커피의 후미",
+        "뒷맛"
+      ],
+      "definition": "커피를 삼키거나 뱉은 뒤 남는 맛과 향.",
+      "beginner": "커피를 삼키거나 뱉은 뒤에도 입안에 남는 맛과 향이다. 애프터테이스트라고도 부른다.",
+      "domainIds": [
+        "assessment"
+      ],
+      "kind": "assessment_target",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-quality-and-assessment",
+        "proposed.coffee-value-assessment",
+        "coffee.cupping.sensory-assessment",
+        "sca.103",
+        "sensory.attributes",
+        "proposed.coffee-aftertaste"
+      ],
+      "sourceIds": [
+        "proposed.sca-103-2024-standard"
+      ]
+    },
+    {
       "id": "proposed.coffee-astringency",
       "url": "concepts/coffee-astringency.html",
-      "name": "커피의 떫은 느낌",
+      "name": "커피의 떫은맛",
       "englishNames": [
         "Astringency",
         "Mouth-drying"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "커피의 떫은 느낌",
+        "떫은맛"
+      ],
       "definition": "입안이 마르고 조이는 촉감.",
-      "beginner": "커피를 마셨을 때 혀와 입안이 마르고 조이는 느낌이다. 쓴맛 같은 맛이 아니라 촉감으로 본다.",
+      "beginner": "커피를 마셨을 때 혀와 입안이 마르고 조이는 느낌이다. 이름에는 맛이 들어가지만 쓴맛 같은 맛이 아니라 촉감으로 본다.",
       "domainIds": [
         "assessment"
       ],
@@ -8088,7 +9298,9 @@
       ],
       "sourceIds": [
         "proposed.itc-coffee-guide-4",
-        "proposed.foods-self-induced-anaerobic-coffee-fermentation-2022"
+        "proposed.foods-self-induced-anaerobic-coffee-fermentation-2022",
+        "proposed.conilon-carbonic-maceration-2022",
+        "proposed.co2-natural-coffee-fermentation"
       ]
     },
     {
@@ -8392,8 +9604,8 @@
       "englishNames": [],
       "aliases": [],
       "searchWords": [],
-      "definition": "커피는 볶은 콩이나 가루, 물에 녹이는 인스턴트커피처럼 여러 형태로 쓰인다.",
-      "beginner": "커피는 볶은 콩이나 가루, 물에 녹이는 인스턴트커피처럼 여러 형태로 쓰인다. 어떤 형태인지에 따라 마시기 전에 필요한 작업이 달라진다.",
+      "definition": "커피는 원두나 가루, 물에 녹이는 인스턴트커피처럼 여러 형태로 쓰인다.",
+      "beginner": "커피는 원두나 가루, 물에 녹이는 인스턴트커피처럼 여러 형태로 쓰인다. 어떤 형태인지에 따라 마시기 전에 필요한 작업이 달라진다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -8423,8 +9635,8 @@
       "searchWords": [
         "디테르펜"
       ],
-      "definition": "볶은 커피의 기름에 든 두 디테르펜.",
-      "beginner": "카페스톨과 카웨올은 볶은 커피의 기름에 든 성분이다. 커피를 내리고 거르는 방법에 따라 음료에 남는 두 성분의 양이 달라진다.",
+      "definition": "원두의 기름에 든 두 디테르펜.",
+      "beginner": "카페스톨과 카웨올은 원두의 기름에 든 성분이다. 커피를 내리고 거르는 방법에 따라 음료에 남는 두 성분의 양이 달라진다.",
       "domainIds": [
         "brewing"
       ],
@@ -8481,7 +9693,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "생두에 많이 들어 있고 볶으면 줄어드는 폴리페놀 무리.",
-      "beginner": "생두에 많이 든 폴리페놀이다. 원두를 볶을수록 줄어든다. 커피의 쓴맛, 산미, 떫은 느낌에 영향을 준다.",
+      "beginner": "생두에 많이 든 폴리페놀이다. 원두를 볶을수록 줄어든다. 커피의 쓴맛, 산미, 떫은맛에 영향을 준다.",
       "domainIds": [
         "manufacturing"
       ],
@@ -8555,35 +9767,57 @@
       ]
     },
     {
-      "id": "proposed.coffee-aftertaste",
-      "url": "concepts/coffee-aftertaste.html",
-      "name": "커피의 후미",
+      "id": "proposed.furan-in-coffee",
+      "url": "concepts/furan-in-coffee.html",
+      "name": "커피의 퓨란",
       "englishNames": [
-        "Aftertaste"
+        "Furan"
       ],
       "aliases": [],
-      "searchWords": [
-        "애프터테이스트",
-        "여운"
-      ],
-      "definition": "커피를 삼키거나 뱉은 뒤 남는 맛과 향.",
-      "beginner": "커피를 삼키거나 뱉은 뒤에도 입안에 맛과 향이 남는다. 커핑에서 이때 느끼는 것을 후미라고 부른다.",
+      "searchWords": [],
+      "definition": "커피를 볶는 동안 생길 수 있는 휘발성 화합물.",
+      "beginner": "퓨란은 커피를 볶는 등 식품을 가열할 때 생길 수 있는 휘발성 물질이다. 커피를 내릴 때 일부는 공기 중으로 날아갈 수 있다.",
       "domainIds": [
-        "assessment"
+        "manufacturing"
       ],
-      "kind": "assessment_target",
+      "kind": "topic",
       "status": "proposed",
       "path": [
         "proposed.coffee",
-        "proposed.coffee-quality-and-assessment",
-        "proposed.coffee-value-assessment",
-        "coffee.cupping.sensory-assessment",
-        "sca.103",
-        "sensory.attributes",
-        "proposed.coffee-aftertaste"
+        "proposed.coffee-manufacturing",
+        "proposed.coffee-roasting",
+        "proposed.furan-in-coffee"
       ],
       "sourceIds": [
-        "proposed.sca-103-2024-standard"
+        "proposed.efsa-furan-methylfurans-scientific-opinion-2017"
+      ]
+    },
+    {
+      "id": "proposed.yeast-inoculated-coffee-fermentation",
+      "url": "concepts/yeast-inoculated-coffee-fermentation.html",
+      "name": "커피의 효모 접종 발효",
+      "englishNames": [
+        "Yeast-inoculated coffee fermentation"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "이스트"
+      ],
+      "definition": "미리 고른 효모를 넣어 커피를 발효하는 방법.",
+      "beginner": "커피를 발효할 때 미리 고른 효모를 넣는 방법이다. 넣은 효모에 따라 커피의 향미가 달라질 수 있다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "processing_method",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.post-harvest-coffee-processing",
+        "proposed.yeast-inoculated-coffee-fermentation"
+      ],
+      "sourceIds": [
+        "proposed.starter-yeast-wet-fermentation"
       ]
     },
     {
@@ -8675,6 +9909,37 @@
       ]
     },
     {
+      "id": "proposed.cup-of-excellence",
+      "url": "concepts/cup-of-excellence.html",
+      "name": "컵 오브 엑설런스",
+      "englishNames": [
+        "Cup of Excellence (CoE)"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "COE",
+        "컵 오브 엑셀런스"
+      ],
+      "definition": "나라별로 커피를 심사해 상을 주고 경매로 파는 대회.",
+      "beginner": "산지 나라별로 여는 커피 품질 대회다. 여러 차례 심사해 상을 줄 커피를 뽑고 온라인 경매로 판다.",
+      "domainIds": [
+        "assessment",
+        "trade"
+      ],
+      "kind": "event",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-retail-and-foodservice",
+        "proposed.coffee-market-segmentation",
+        "proposed.specialty-coffee",
+        "proposed.cup-of-excellence"
+      ],
+      "sourceIds": [
+        "proposed.cup-of-excellence-rules"
+      ]
+    },
+    {
       "id": "proposed.coffee-production-in-kenya",
       "url": "concepts/coffee-production-in-kenya.html",
       "name": "케냐의 커피 생산",
@@ -8703,6 +9968,34 @@
       ]
     },
     {
+      "id": "proposed.kent-variety",
+      "url": "concepts/kent-variety.html",
+      "name": "켄트",
+      "englishNames": [
+        "Kent"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "1911년 인도 마이소르의 농장에서 고른 아라비카 품종.",
+      "beginner": "인도 남서부 마이소르의 농장에서 고른 아라비카 품종이다. 1911년에 L. P. 켄트가 나무 한 그루를 골라 시작했다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.arabica",
+        "proposed.kent-variety"
+      ],
+      "sourceIds": [
+        "proposed.wcr-kp423"
+      ]
+    },
+    {
       "id": "proposed.coffee-production-in-costa-rica",
       "url": "concepts/coffee-production-in-costa-rica.html",
       "name": "코스타리카의 커피 생산",
@@ -8726,7 +10019,9 @@
       ],
       "sourceIds": [
         "proposed.usda-gain-cs2026-0004",
-        "proposed.usda-coffee-world-markets-2026-07"
+        "proposed.usda-coffee-world-markets-2026-07",
+        "proposed.wipo-lisbon-ao-1151-tarrazu",
+        "proposed.icafe-valle-occidental"
       ]
     },
     {
@@ -8814,6 +10109,34 @@
       ]
     },
     {
+      "id": "proposed.colombia-variety",
+      "url": "concepts/colombia-variety.html",
+      "name": "콜롬비아 품종",
+      "englishNames": [
+        "Colombia variety"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "Cenicafé가 카투라와 티모르 교배종 계통에서 만든 녹병 저항성 품종.",
+      "beginner": "콜롬비아 국립커피연구소 Cenicafé가 커피잎녹병에 견디도록 만든 아라비카 품종이다. 영문 이름은 나라 이름과 같은 Colombia다.",
+      "domainIds": [
+        "biology",
+        "farming"
+      ],
+      "kind": "variety",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-plants-and-growing-environments",
+        "proposed.coffea",
+        "proposed.timor-hybrid",
+        "proposed.colombia-variety"
+      ],
+      "sourceIds": [
+        "proposed.cenicafe-progenies-ripening-2026"
+      ]
+    },
+    {
       "id": "proposed.coffee-production-in-colombia",
       "url": "concepts/coffee-production-in-colombia.html",
       "name": "콜롬비아의 커피 생산",
@@ -8837,7 +10160,8 @@
       ],
       "sourceIds": [
         "proposed.usda-gain-co2026-0008",
-        "proposed.usda-coffee-world-markets-2026-07"
+        "proposed.usda-coffee-world-markets-2026-07",
+        "proposed.andean-community-cafe-del-huila-017989"
       ]
     },
     {
@@ -9046,7 +10370,7 @@
       "aliases": [],
       "searchWords": [],
       "definition": "곱게 간 원두를 체즈베에서 데우고 거르지 않고 따르는 커피.",
-      "beginner": "볶은 원두를 곱게 갈아 체즈베에 물과 함께 데운 커피다. 거르지 않고 잔에 따라 가루가 가라앉게 둔다.",
+      "beginner": "원두를 곱게 갈아 체즈베에 물과 함께 데운 커피다. 거르지 않고 잔에 따라 가루가 가라앉게 둔다.",
       "domainIds": [
         "culture"
       ],
@@ -9088,7 +10412,9 @@
       ],
       "sourceIds": [
         "proposed.wcr-t8667",
-        "proposed.wcr-t5296"
+        "proposed.wcr-t5296",
+        "proposed.cenicafe-progenies-ripening-2026",
+        "proposed.cenicafe-progenies-leaf-size-2025"
       ]
     },
     {
@@ -9129,7 +10455,9 @@
         "Gesha"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "게샤"
+      ],
       "definition": "CATIE 기록번호 T2722에서 이어진 아라비카 품종.",
       "beginner": "파나마 게이샤는 에티오피아의 커피 숲에서 수집한 나무에서 이어진 아라비카 품종이다. 높은 곳에서 잘 관리하면 컵 품질이 매우 높고 꽃, 재스민, 복숭아 같은 향으로 알려졌다.",
       "domainIds": [
@@ -9355,6 +10683,33 @@
       ]
     },
     {
+      "id": "proposed.coffee-production-in-papua-new-guinea",
+      "url": "concepts/coffee-production-in-papua-new-guinea.html",
+      "name": "파푸아뉴기니의 커피 생산",
+      "englishNames": [
+        "Coffee production in Papua New Guinea"
+      ],
+      "aliases": [],
+      "searchWords": [],
+      "definition": "고지대 아라비카와 해안 로부스타가 나는 파푸아뉴기니의 커피 생산.",
+      "beginner": "파푸아뉴기니 커피산업공사에 따르면 커피의 약 99%가 고지대에서 난 아라비카이고, 나머지는 해안 지역에서 난 로부스타다. 커피 재배 연구를 정리한 리뷰 논문은 아라비카를 해발 600m보다 높은 곳에서 기른다고 설명한다.",
+      "domainIds": [
+        "farming"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-origin-production",
+        "proposed.coffee-producing-countries",
+        "proposed.coffee-production-in-papua-new-guinea"
+      ],
+      "sourceIds": [
+        "proposed.png-cic-coffee-grades-tor",
+        "proposed.png-coffee-nutrition-review"
+      ]
+    },
+    {
       "id": "proposed.coffee-production-in-peru",
       "url": "concepts/coffee-production-in-peru.html",
       "name": "페루의 커피 생산",
@@ -9516,6 +10871,66 @@
       ]
     },
     {
+      "id": "proposed.espresso-pre-infusion",
+      "url": "concepts/espresso-pre-infusion.html",
+      "name": "프리인퓨전",
+      "englishNames": [
+        "Espresso pre-infusion"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "에스프레소 추출 전 적심"
+      ],
+      "definition": "에스프레소 추출 초기에 퍽(다져 담은 커피 가루)을 물로 적시는 단계.",
+      "beginner": "에스프레소를 뽑을 때 맨 처음 들어간 물이 마른 퍽을 적시는 단계다. 퍽은 바스켓에 다져 담은 커피 가루를 말한다.",
+      "domainIds": [
+        "brewing"
+      ],
+      "kind": "processing_step",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-beverages",
+        "proposed.coffee-beverage-types",
+        "proposed.espresso",
+        "proposed.espresso-pre-infusion"
+      ],
+      "sourceIds": [
+        "proposed.cameron-espresso-matter-2020"
+      ]
+    },
+    {
+      "id": "proposed.coffee-tasters-flavor-wheel",
+      "url": "concepts/coffee-tasters-flavor-wheel.html",
+      "name": "플레이버 휠",
+      "englishNames": [
+        "Coffee Taster's Flavor Wheel"
+      ],
+      "aliases": [],
+      "searchWords": [
+        "플레이버",
+        "커피 맛 바퀴"
+      ],
+      "definition": "커피의 맛과 향을 나타내는 말을 넓은 말에서 구체적인 말로 배열한 그림.",
+      "beginner": "커피에서 느낀 맛과 향을 말로 찾도록 도와주는 둥근 그림이다.",
+      "domainIds": [
+        "assessment"
+      ],
+      "kind": "topic",
+      "status": "proposed",
+      "path": [
+        "proposed.coffee",
+        "proposed.coffee-quality-and-assessment",
+        "proposed.coffee-value-assessment",
+        "coffee.cupping.sensory-assessment",
+        "proposed.coffee-tasters-flavor-wheel"
+      ],
+      "sourceIds": [
+        "proposed.itc-coffee-guide-4",
+        "proposed.sca-flavor-wheel-guide"
+      ]
+    },
+    {
       "id": "proposed.korean-dabang-culture",
       "url": "concepts/korean-dabang-culture.html",
       "name": "한국 다방 문화",
@@ -9577,7 +10992,9 @@
         "Aroma"
       ],
       "aliases": [],
-      "searchWords": [],
+      "searchWords": [
+        "아로마"
+      ],
       "definition": "커피 가루와 추출한 커피에서 코로 맡는 냄새.",
       "beginner": "커피에서 코로 맡는 냄새다. SCA는 물을 붓기 전 가루에서 나는 냄새를 프래그런스, 추출한 커피에서 나는 냄새를 아로마라고 나눠 부른다.",
       "domainIds": [
@@ -9610,7 +11027,10 @@
       "aliases": [],
       "searchWords": [
         "펄프드 내추럴",
-        "허니 프로세스"
+        "허니 프로세스",
+        "레드 허니",
+        "화이트 허니",
+        "옐로우 허니"
       ],
       "definition": "과육을 벗기고 점액질을 남긴 채 말리는 커피 가공 방식.",
       "beginner": "커피 열매의 껍질과 과육을 벗긴 뒤 끈적한 점액질을 씻지 않고 말리는 방식이다.",
@@ -9641,8 +11061,8 @@
       "searchWords": [
         "펄프드 내추럴"
       ],
-      "definition": "혼합 가공은 건식과 습식 가공의 요소를 섞어 쓰는 방식이다.",
-      "beginner": "혼합 가공은 건식과 습식 가공의 요소를 섞어 쓰는 방식이다. 과육을 먼저 벗겨 내고 세척 없이 말리는 방식이 그 예다.",
+      "definition": "혼합 가공은 내추럴 가공과 워시드 가공의 요소를 섞어 쓰는 방식이다.",
+      "beginner": "혼합 가공은 내추럴 가공과 워시드 가공의 요소를 섞어 쓰는 방식이다. 과육을 먼저 벗겨 내고 세척 없이 말리는 방식이 그 예다.",
       "domainIds": [
         "farming"
       ],
@@ -9689,6 +11109,20 @@
     }
   ],
   "sources": [
+    {
+      "id": "proposed.wlac-rules-2026",
+      "title": "2026년 세계 라테 아트 챔피언십 규칙",
+      "url": "https://wcc.coffee/s/2026-World-Latte-Art-Championship-Rules-and-Regulations.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wlac-rules-2026.html"
+    },
+    {
+      "id": "proposed.wbc-rules-2026",
+      "title": "2026년 세계 바리스타 챔피언십 규칙",
+      "url": "https://wcc.coffee/s/2026-World-Barista-Championship-Official-Rules-and-Regulations.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wbc-rules-2026.html"
+    },
     {
       "id": "proposed.4c-services-about",
       "title": "4C 서비스의 4C 인증 소개",
@@ -9830,6 +11264,13 @@
       "page": "sources/fao-coffee-crop.html"
     },
     {
+      "id": "proposed.fao-mandheling-wet-hulling",
+      "title": "FAO의 만델링 커피 웻 헐링 시험",
+      "url": "https://www.fao.org/fileadmin/user_upload/agns/pdf/coffee/Annex-E.6.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/fao-mandheling-wet-hulling.html"
+    },
+    {
       "id": "proposed.foods-specialty-coffee-brewing-methods-2023",
       "title": "Foods 스페셜티 커피 추출 방식 비교 2023",
       "url": "https://www.mdpi.com/2304-8158/12/22/4125",
@@ -9949,13 +11390,6 @@
       "page": "sources/ico-about-us.html"
     },
     {
-      "id": "proposed.ico-green-bean-equivalent-conversion-factors",
-      "title": "ICO 볶은 커피와 가공품의 생두 환산계수",
-      "url": "https://icocoffee.org/wp-content/uploads/2023/01/conversion-factors-e.pdf",
-      "checkedOn": "2026-12-23",
-      "page": "sources/ico-green-bean-equivalent-conversion-factors.html"
-    },
-    {
       "id": "proposed.ico-world-coffee-statistics-database-guide",
       "title": "ICO 세계 커피 통계 데이터베이스 안내",
       "url": "https://ico.org/what-we-do/world-coffee-statistics-database/",
@@ -9968,6 +11402,13 @@
       "url": "https://ico.org/documents/cy2024-25/fgsc-3-r1e-definitions-specialty-coffee.pdf",
       "checkedOn": "2026-12-23",
       "page": "sources/ico-fgsc-03-24-rev1-specialty-definitions.html"
+    },
+    {
+      "id": "proposed.ico-green-bean-equivalent-conversion-factors",
+      "title": "ICO 원두와 가공품의 생두 환산계수",
+      "url": "https://icocoffee.org/wp-content/uploads/2023/01/conversion-factors-e.pdf",
+      "checkedOn": "2026-12-23",
+      "page": "sources/ico-green-bean-equivalent-conversion-factors.html"
     },
     {
       "id": "proposed.ico-certificates-of-origin-rules",
@@ -10166,18 +11607,18 @@
       "page": "sources/sca.cva.2026-11-29.html"
     },
     {
-      "id": "proposed.sca-flavor-wheel-guide",
-      "title": "SCA 커피 맛 바퀴 사용 안내",
-      "url": "https://sca.coffee/sca-news/how-to-use-the-flavor-wheel-in-eight-steps-ab2hy",
-      "checkedOn": "2026-12-12",
-      "page": "sources/sca-flavor-wheel-guide.html"
-    },
-    {
       "id": "sca.announcement.2024-11-04",
       "title": "SCA 커핑 표준 채택 발표",
       "url": "https://sca.coffee/sca-news?offset=1731690000882",
       "checkedOn": "2026-12-08",
       "page": "sources/sca.announcement.2024-11-04.html"
+    },
+    {
+      "id": "proposed.sca-flavor-wheel-guide",
+      "title": "SCA 플레이버 휠 사용 안내",
+      "url": "https://sca.coffee/sca-news/how-to-use-the-flavor-wheel-in-eight-steps-ab2hy",
+      "checkedOn": "2026-12-12",
+      "page": "sources/sca-flavor-wheel-guide.html"
     },
     {
       "id": "proposed.sca-102-2024-standard",
@@ -10218,7 +11659,7 @@
       "id": "proposed.scaa-water-standard-21nov2009a",
       "title": "SCAA 스페셜티 커피 추출용 물 표준 2009년판",
       "url": "https://static1.squarespace.com/static/587af1d4db29d69a1a226b95/t/62d5e2682f806f1ecf0501d4/1658184296410/SCAE%2Bwater-standards.pdf",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-27",
       "page": "sources/scaa-water-standard-21nov2009a.html"
     },
     {
@@ -10232,8 +11673,22 @@
       "id": "proposed.sca-espresso-survey-2017",
       "title": "SCA의 2017년 에스프레소 추출 설문 소개",
       "url": "https://sca.coffee/sca-news/25-magazine/issue-3/defining-ever-changing-espresso-25-magazine-issue-3-zyx36",
-      "checkedOn": "2026-12-12",
+      "checkedOn": "2026-12-27",
       "page": "sources/sca-espresso-survey-2017.html"
+    },
+    {
+      "id": "proposed.sca-green-coffee-identity-2025",
+      "title": "SCA의 2025년 생두 정체성 논의 정리",
+      "url": "https://sca.coffee/sca-news/25/issue-24-green-coffee-identity-zht4g",
+      "checkedOn": "2026-12-27",
+      "page": "sources/sca-green-coffee-identity-2025.html"
+    },
+    {
+      "id": "proposed.sca-dialing-in",
+      "title": "SCA의 다이얼링 인 설명",
+      "url": "https://sca.coffee/sca-news/coffee-decoded-14-dialling-in",
+      "checkedOn": "2026-12-27",
+      "page": "sources/sca-dialing-in.html"
     },
     {
       "id": "proposed.sca-drip-brew-sourness",
@@ -10241,6 +11696,13 @@
       "url": "https://sca.coffee/sca-news/25/issue-15/manipulating-and-measuring-a-key-attribute-in-drip-brew-coffee-zwlhz",
       "checkedOn": "2026-12-12",
       "page": "sources/sca-drip-brew-sourness.html"
+    },
+    {
+      "id": "proposed.sca-roast-degree-perception",
+      "title": "SCA의 로스팅 정도와 맛 연구 소개",
+      "url": "https://sca.coffee/sca-news/25-magazine/issue-5/modulating-perception-25-magazine-issue-5-dxzar",
+      "checkedOn": "2026-12-26",
+      "page": "sources/sca-roast-degree-perception.html"
     },
     {
       "id": "proposed.sca-less-strong-more-sweet",
@@ -10257,6 +11719,13 @@
       "page": "sources/sca-why-does-milk-foam.html"
     },
     {
+      "id": "proposed.sca-water-quality-tds-meter",
+      "title": "SCA의 추출용 물 총용존고형물 측정기 설명",
+      "url": "https://sca.coffee/sca-news/community/addressing-water-quality-issues-the-tds-meter-42f7t",
+      "checkedOn": "2026-12-27",
+      "page": "sources/sca-water-quality-tds-meter.html"
+    },
+    {
       "id": "proposed.sca-water-and-coffee-acidity",
       "title": "SCA의 커피 산미와 물의 알칼리도 설명",
       "url": "https://sca.coffee/sca-news/25/issue-9/english/water-and-coffee-acidity-how-to-adapt-your-water-for-different-extraction-methods-25-magazine-issue-9-pxjby",
@@ -10269,6 +11738,13 @@
       "url": "https://sca.coffee/sca-news/25-magazine/issue-4/preserving-freshness-race-time-25-magazine-issue-4-2spkp",
       "checkedOn": "2026-12-12",
       "page": "sources/sca-preserving-freshness.html"
+    },
+    {
+      "id": "proposed.sca-shifting-identity-standards",
+      "title": "SCA의 커피 정체성 기준 설명",
+      "url": "https://sca.coffee/sca-news/read/understanding-shifting-coffee-identity-standards-gttde",
+      "checkedOn": "2026-12-27",
+      "page": "sources/sca-shifting-identity-standards.html"
     },
     {
       "id": "proposed.sca-cold-brew-vs-chilled-hot-brew",
@@ -10346,6 +11822,13 @@
       "url": "https://www.waterfootprint.org/resources/Report14.pdf",
       "checkedOn": "2026-12-23",
       "page": "sources/unesco-ihe-coffee-virtual-water-report-14.html"
+    },
+    {
+      "id": "proposed.usda-gain-gt2026-0003",
+      "title": "USDA 과테말라 커피 보고서 2026년 4월",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Coffee+Annual_Guatemala+City_Guatemala_GT2026-0003.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/usda-gain-gt2026-0003.html"
     },
     {
       "id": "proposed.usda-gain-mx2026-0026",
@@ -10509,6 +11992,20 @@
       "page": "sources/global-coffee-genetic-resources-strategy-2017.html"
     },
     {
+      "id": "proposed.wipo-lisbon-ao-1151-tarrazu",
+      "title": "WIPO 리스본 공보 따라주 원산지 명칭 제1151호",
+      "url": "https://www.wipo.int/documents/d/lisbon-system/docs-en-bulletin_2020_49.pdf#page=28",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wipo-lisbon-ao-1151-tarrazu.html"
+    },
+    {
+      "id": "proposed.wipo-ethiopia-coffee-trademarks",
+      "title": "WIPO 에티오피아 커피 상표 사례",
+      "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-coffee-war-ethiopia-and-the-starbucks-story",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wipo-ethiopia-coffee-trademarks.html"
+    },
+    {
       "id": "proposed.wcr-ihcafe-90",
       "title": "World Coffee Research IHCAFE 90 품종 자료",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/ihcafe-90",
@@ -10521,6 +12018,20 @@
       "url": "https://varieties.worldcoffeeresearch.org/varieties/k7",
       "checkedOn": "2026-12-13",
       "page": "sources/wcr-k7.html"
+    },
+    {
+      "id": "proposed.wcr-kp423",
+      "title": "World Coffee Research KP423 품종 자료",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kp423",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wcr-kp423.html"
+    },
+    {
+      "id": "proposed.wcr-s795",
+      "title": "World Coffee Research S795 품종 자료",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/s795",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wcr-s795.html"
     },
     {
       "id": "proposed.wcr-sl14",
@@ -10691,6 +12202,13 @@
       "page": "sources/wcr-java.html"
     },
     {
+      "id": "proposed.wcr-kartika-1",
+      "title": "World Coffee Research 카르티카 1 품종 자료",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kartika-1",
+      "checkedOn": "2026-12-27",
+      "page": "sources/wcr-kartika-1.html"
+    },
+    {
       "id": "proposed.wcr-caturra",
       "title": "World Coffee Research 카투라 품종 자료",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
@@ -10775,6 +12293,13 @@
       "page": "sources/wcr-pacas.html"
     },
     {
+      "id": "proposed.inguat-guatemala-coffee-origins-and-harvest",
+      "title": "과테말라 관광청의 커피 재배지와 수확 안내",
+      "url": "https://visitguatemala.gt/en/blog/guatemalan-coffee/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/inguat-guatemala-coffee-origins-and-harvest.html"
+    },
+    {
       "id": "proposed.fairtrade-coffee-price-2026-07-30",
       "title": "국제공정무역기구 2026년 커피 가격 공지",
       "url": "https://www.fairtrade.net/content/dam/fairtrade/fairtrade-international/standards/standards-and-pricing-work-in-progress/2026-07-30_Coffee%20Price%20Announcement_EN.pdf",
@@ -10789,11 +12314,25 @@
       "page": "sources/fairtrade-coffee-standard.html"
     },
     {
+      "id": "proposed.awada-landrace-coffee-2018",
+      "title": "남부 에티오피아 재래종 커피 개량 정리",
+      "url": "https://www.intechopen.com/chapters/65909",
+      "checkedOn": "2026-12-27",
+      "page": "sources/awada-landrace-coffee-2018.html"
+    },
+    {
       "id": "proposed.boma-arabica-center-of-origin",
       "title": "남수단 보마 고원의 아라비카 자연 분포 연구",
       "url": "https://www.frontiersin.org/articles/10.3389/fsufs.2021.761611/full",
       "checkedOn": "2026-12-23",
       "page": "sources/boma-arabica-center-of-origin.html"
+    },
+    {
+      "id": "proposed.caporaso-single-green-coffee-bean-sucrose-2018",
+      "title": "낱알 생두의 자당과 카페인 및 트리고넬린 측정 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5886291/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/caporaso-single-green-coffee-bean-sucrose-2018.html"
     },
     {
       "id": "proposed.cotter-hopfer-frozen-coffee-aroma",
@@ -10803,11 +12342,25 @@
       "page": "sources/cotter-hopfer-frozen-coffee-aroma.html"
     },
     {
+      "id": "proposed.una-jalapa-coffee-agroecosystems",
+      "title": "니카라과 국립농업대 할라파 커피 재배지 조사",
+      "url": "https://repositorio.una.edu.ni/5143/1/tnf08r288.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/una-jalapa-coffee-agroecosystems.html"
+    },
+    {
       "id": "proposed.cagro-2026-freeze-drying-coffee",
       "title": "동결건조와 분무동결건조 커피 비교 연구",
       "url": "https://www.scielo.br/j/cagro/a/H9qzfFHzbSQTmSCVzw8N98S/?lang=en",
       "checkedOn": "2026-12-12",
       "page": "sources/cagro-2026-freeze-drying-coffee.html"
+    },
+    {
+      "id": "proposed.frost-drip-basket-geometry-2019",
+      "title": "드립 커피 바스켓 모양의 감각과 농도 비교 연구",
+      "url": "https://ift.onlinelibrary.wiley.com/doi/abs/10.1111/1750-3841.14696",
+      "checkedOn": "2026-12-27",
+      "page": "sources/frost-drip-basket-geometry-2019.html"
     },
     {
       "id": "proposed.rainforest-alliance-sas-1-4",
@@ -10822,6 +12375,13 @@
       "url": "https://knowledge.rainforest-alliance.org/docs/premium-annex",
       "checkedOn": "2026-12-12",
       "page": "sources/rainforest-alliance-premium-annex.html"
+    },
+    {
+      "id": "proposed.robusta-green-bean-lipid-oxidation-2020",
+      "title": "로부스타 생두의 가속 보관 중 지질 산화 연구",
+      "url": "https://www.mdpi.com/1420-3049/25/5/1157",
+      "checkedOn": "2026-12-27",
+      "page": "sources/robusta-green-bean-lipid-oxidation-2020.html"
     },
     {
       "id": "proposed.roasting-technologies-ethiopia-2020",
@@ -10880,6 +12440,13 @@
       "page": "sources/liberica-excelsa-names-2026.html"
     },
     {
+      "id": "proposed.adopcam-marcala-appellation-case",
+      "title": "마르칼라 원산지 명칭 관리단의 등록 사례",
+      "url": "https://asipi.org/biblioteca/wp-content/uploads/sites/14/download-manager-files/Indicaciones-Geograficas-ASIPI.pdf#page=56",
+      "checkedOn": "2026-12-27",
+      "page": "sources/adopcam-marcala-appellation-case.html"
+    },
+    {
       "id": "proposed.moka-refractometry-2026",
       "title": "모카포트 추출 수율 연구",
       "url": "https://www.mdpi.com/2076-3417/16/21/10474",
@@ -10892,6 +12459,20 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13579507/",
       "checkedOn": "2026-12-12",
       "page": "sources/water-composition-coffee-sensory-2026.html"
+    },
+    {
+      "id": "proposed.epa-watersense-cation-exchange-softeners",
+      "title": "미국 EPA의 양이온 교환 연수기 설명",
+      "url": "https://www.epa.gov/watersense/cation-exchange-water-softeners",
+      "checkedOn": "2026-12-27",
+      "page": "sources/epa-watersense-cation-exchange-softeners.html"
+    },
+    {
+      "id": "proposed.epa-drinking-water-treatment-technologies",
+      "title": "미국 EPA의 양이온 교환과 역삼투 수처리 설명",
+      "url": "https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies",
+      "checkedOn": "2026-12-27",
+      "page": "sources/epa-drinking-water-treatment-technologies.html"
     },
     {
       "id": "proposed.fda-water-activity-in-foods-itg-39",
@@ -10929,20 +12510,6 @@
       "page": "sources/roasted-arabica-color-curve-2025.html"
     },
     {
-      "id": "proposed.uman-2016-coffee-grinding",
-      "title": "볶은 커피의 분쇄와 원두 온도 연구",
-      "url": "https://www.nature.com/articles/srep24483",
-      "checkedOn": "2026-12-23",
-      "page": "sources/uman-2016-coffee-grinding.html"
-    },
-    {
-      "id": "proposed.roasted-coffee-oxidised-aroma-2022",
-      "title": "볶은 커피의 산화취 성분 연구",
-      "url": "https://www.mdpi.com/2304-8158/11/24/4083",
-      "checkedOn": "2026-12-23",
-      "page": "sources/roasted-coffee-oxidised-aroma-2022.html"
-    },
-    {
       "id": "proposed.burundi-odeca-coffee-regions-and-processing",
       "title": "부룬디 커피개발청의 산지와 가공 소개",
       "url": "https://odeca.gov.bi/",
@@ -10964,6 +12531,13 @@
       "page": "sources/iac-o-agronomico-59-1-coffee-cultivars.html"
     },
     {
+      "id": "proposed.inpi-cerrado-mineiro-ig201011",
+      "title": "브라질 INPI 세하도 미네이루 원산지 명칭 등록 자료",
+      "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_RegiodoCerradoMineiroDO.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/inpi-cerrado-mineiro-ig201011.html"
+    },
+    {
       "id": "proposed.nab-maslin-green-coffee-carbon-footprint",
       "title": "브라질과 베트남 생두의 영국 수출 탄소 발자국 연구",
       "url": "https://discovery.ucl.ac.uk/10118702/1/geo2.96.pdf",
@@ -10976,6 +12550,13 @@
       "url": "https://culinary.moc.gov.sa/-/media/Project/Ministries/Commission/culinaryarts/Culinary-Arts-Books/Sector-Reports/RT-in-the-Kingdom-Eng.pdf#page=53",
       "checkedOn": "2026-12-08",
       "page": "sources/saudi-culinary-arts-hospitality.html"
+    },
+    {
+      "id": "proposed.griffiths-coffee-grinder-burr-wear-2018",
+      "title": "새 그라인더 날과 사용한 날의 입도 비교 연구",
+      "url": "https://www.innovationinfo.org/articles/IJFB/IJFB-1-108.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/griffiths-coffee-grinder-burr-wear-2018.html"
     },
     {
       "id": "proposed.blaszkiewicz-2023-green-coffee-storage-conditions",
@@ -11048,6 +12629,20 @@
       "page": "sources/naidoo-2011-coffee-diterpenes.html"
     },
     {
+      "id": "proposed.santanatoglia-arabica-volatiles-2023",
+      "title": "아라비카 생두와 원두의 휘발성 성분 비교 연구",
+      "url": "https://www.mdpi.com/2304-8158/12/3/489",
+      "checkedOn": "2026-12-27",
+      "page": "sources/santanatoglia-arabica-volatiles-2023.html"
+    },
+    {
+      "id": "proposed.arabica-green-bean-lipid-oxidation-packaging-2022",
+      "title": "아라비카 생두의 가속 보관과 포장별 지질 산화 연구",
+      "url": "https://www.mdpi.com/2304-8158/11/19/3040",
+      "checkedOn": "2026-12-27",
+      "page": "sources/arabica-green-bean-lipid-oxidation-packaging-2022.html"
+    },
+    {
       "id": "proposed.gruter-2022-coffee-land-suitability",
       "title": "아라비카와 캐슈너트 및 아보카도의 재배 적합지 전망 연구",
       "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0261976",
@@ -11076,10 +12671,17 @@
       "page": "sources/beverages-coffee-yerba-mate-comparison-2026.html"
     },
     {
+      "id": "proposed.andean-community-cafe-del-huila-017989",
+      "title": "안데스공동체 콜롬비아 우일라 원산지 명칭 목록",
+      "url": "https://api.comunidadandina.org/uploads/LISTADO_DENOMINACIONES_DE_ORIGEN_CAN_07025d1e91.pdf#page=7",
+      "checkedOn": "2026-12-27",
+      "page": "sources/andean-community-cafe-del-huila-017989.html"
+    },
+    {
       "id": "proposed.espresso-extraction-kinetics-2023",
       "title": "에스프레소 추출 속도와 분쇄도, 온도 연구",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10418593/",
-      "checkedOn": "2026-12-12",
+      "checkedOn": "2026-12-27",
       "page": "sources/espresso-extraction-kinetics-2023.html"
     },
     {
@@ -11104,11 +12706,39 @@
       "page": "sources/espresso-foam-review-2011.html"
     },
     {
+      "id": "proposed.ethiopia-southern-coffee-study-sites-2025",
+      "title": "에티오피아 남부 커피 조사 지점과 고도",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12404338/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/ethiopia-southern-coffee-study-sites-2025.html"
+    },
+    {
       "id": "proposed.howard-2018-coffee-rural-ethiopia",
       "title": "에티오피아 농촌의 커피 의례 연구",
       "url": "https://www.anthropologymatters.com/index.php/anth_matters/article/download/510/630/2071",
       "checkedOn": "2026-12-12",
       "page": "sources/howard-2018-coffee-rural-ethiopia.html"
+    },
+    {
+      "id": "proposed.ethiopia-wild-arabica-introgression-2013",
+      "title": "에티오피아 산림 커피와 보급 품종의 유전 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3689350/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/ethiopia-wild-arabica-introgression-2013.html"
+    },
+    {
+      "id": "proposed.ethiopia-genotypes-drought-2024",
+      "title": "에티오피아 선발 품종의 가뭄 반응 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10975139/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/ethiopia-genotypes-drought-2024.html"
+    },
+    {
+      "id": "proposed.ethiopian-arabica-growing-region-2024",
+      "title": "에티오피아 아라비카 시료의 산지와 성분 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11168431/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/ethiopian-arabica-growing-region-2024.html"
     },
     {
       "id": "proposed.ethiopia-coffee-traceability-2024",
@@ -11118,11 +12748,25 @@
       "page": "sources/ethiopia-coffee-traceability-2024.html"
     },
     {
+      "id": "proposed.el-higo-nicaragua-coffee-zoning-2012",
+      "title": "엘 이고 니카라과 북부 커피 산지 구획 연구",
+      "url": "https://ribuni.uni.edu.ni/205/1/RevHigV3-04.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/el-higo-nicaragua-coffee-zoning-2012.html"
+    },
+    {
       "id": "proposed.yemeni-coffee-nir-2024",
       "title": "예멘 생두의 산지 판별 연구",
       "url": "https://www.nature.com/articles/s41598-024-64074-9",
       "checkedOn": "2026-12-12",
       "page": "sources/yemeni-coffee-nir-2024.html"
+    },
+    {
+      "id": "proposed.yemen-vernacular-names-2022",
+      "title": "예멘 커피의 토착 이름과 유전 연구",
+      "url": "https://doi.org/10.3390/agronomy12081970",
+      "checkedOn": "2026-12-27",
+      "page": "sources/yemen-vernacular-names-2022.html"
     },
     {
       "id": "proposed.unesco-austria-viennese-coffeehouse",
@@ -11132,6 +12776,13 @@
       "page": "sources/unesco-austria-viennese-coffeehouse.html"
     },
     {
+      "id": "proposed.conacafe-honduras-el-paraiso-region",
+      "title": "온두라스 국가커피위원회 엘파라이소 커피 산지 자료",
+      "url": "https://conacafehn.com/regiones-cafetaleras/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/conacafe-honduras-el-paraiso-region.html"
+    },
+    {
       "id": "proposed.uganda-regenerative-coffee-agriculture-handbook-2023",
       "title": "우간다 커피 농장의 재생 농업 안내서",
       "url": "https://ugandacoffee.go.ug/sites/default/files/2024-01/Coffee%20Reg%20Ag%20Handbook%20Uganda%20Final.pdf",
@@ -11139,10 +12790,24 @@
       "page": "sources/uganda-regenerative-coffee-agriculture-handbook-2023.html"
     },
     {
+      "id": "proposed.uman-2016-coffee-grinding",
+      "title": "원두의 분쇄와 온도 연구",
+      "url": "https://www.nature.com/articles/srep24483",
+      "checkedOn": "2026-12-27",
+      "page": "sources/uman-2016-coffee-grinding.html"
+    },
+    {
+      "id": "proposed.roasted-coffee-oxidised-aroma-2022",
+      "title": "원두의 산화취 성분 연구",
+      "url": "https://www.mdpi.com/2304-8158/11/24/4083",
+      "checkedOn": "2026-12-23",
+      "page": "sources/roasted-coffee-oxidised-aroma-2022.html"
+    },
+    {
       "id": "proposed.foods-yunnan-arabica-roasting-sugars-2026",
       "title": "윈난 아라비카의 로스팅 단계별 당 변화 연구",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665445/",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-27",
       "page": "sources/foods-yunnan-arabica-roasting-sugars-2026.html"
     },
     {
@@ -11151,6 +12816,13 @@
       "url": "https://www.legislation.gov.uk/eudr/1999/4",
       "checkedOn": "2026-12-12",
       "page": "sources/eu-directive-1999-4-coffee-extracts.html"
+    },
+    {
+      "id": "proposed.efsa-furan-methylfurans-scientific-opinion-2017",
+      "title": "유럽식품안전청의 식품 속 퓨란과 메틸퓨란 평가",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.5005",
+      "checkedOn": "2026-12-27",
+      "page": "sources/efsa-furan-methylfurans-scientific-opinion-2017.html"
     },
     {
       "id": "proposed.ec-eudr-overview",
@@ -11181,6 +12853,13 @@
       "page": "sources/eu-2020-917-coffee-leaf-infusion.html"
     },
     {
+      "id": "proposed.co2-natural-coffee-fermentation",
+      "title": "이산화탄소를 채운 내추럴 커피 발효 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767571/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/co2-natural-coffee-fermentation.html"
+    },
+    {
       "id": "proposed.masaf-2022-espresso-candidacy",
       "title": "이탈리아 농업정책부의 에스프레소 유네스코 후보 발표",
       "url": "https://www.politicheagricole.it/Caffe_Espresso_italiano_Candidato_Patrimonio_Unesco",
@@ -11200,6 +12879,13 @@
       "url": "https://www.japan.travel/en/ph/story/coffee-culture-in-japan-kissaten/",
       "checkedOn": "2026-12-12",
       "page": "sources/jnto-kissaten.html"
+    },
+    {
+      "id": "proposed.steam-injected-milk-foam-2015",
+      "title": "증기로 만든 우유 거품 연구",
+      "url": "https://centaur.reading.ac.uk/43510/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/steam-injected-milk-foam-2015.html"
     },
     {
       "id": "proposed.vacuum-packed-roasted-coffee-storage",
@@ -11300,15 +12986,29 @@
       "page": "sources/coffee-grinding-static-2024.html"
     },
     {
+      "id": "proposed.coffee-science-guji-amaro-altitude",
+      "title": "커피 사이언스 서구지와 아마로 산지 비교",
+      "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/download/2618/2617/19206",
+      "checkedOn": "2026-12-27",
+      "page": "sources/coffee-science-guji-amaro-altitude.html"
+    },
+    {
+      "id": "proposed.coffee-science-cafe-del-huila-2021",
+      "title": "커피 사이언스 우일라 원산지 명칭 연구",
+      "url": "https://coffeescience.ufla.br/index.php/Coffeescience/article/download/1827/2308",
+      "checkedOn": "2026-12-27",
+      "page": "sources/coffee-science-cafe-del-huila-2021.html"
+    },
+    {
       "id": "proposed.coffee-wilt-genomics-2021",
-      "title": "커피 시듦병 병원균의 유전체 연구",
+      "title": "커피 시들음병 병원균의 유전체 연구",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8176585/",
       "checkedOn": "2026-12-12",
       "page": "sources/coffee-wilt-genomics-2021.html"
     },
     {
       "id": "proposed.coffee-wilt-temperature-2023",
-      "title": "커피 시듦병과 기온 연구",
+      "title": "커피 시들음병과 기온 연구",
       "url": "https://www.nature.com/articles/s41598-023-36474-w",
       "checkedOn": "2026-12-12",
       "page": "sources/coffee-wilt-temperature-2023.html"
@@ -11326,6 +13026,13 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6385237",
       "checkedOn": "2026-12-12",
       "page": "sources/coffee-berry-disease-architecture-study.html"
+    },
+    {
+      "id": "proposed.barista-plant-based-milk-review-2025",
+      "title": "커피용 식물성 음료 문헌 검토",
+      "url": "https://www.mdpi.com/2306-5710/11/1/24",
+      "checkedOn": "2026-12-27",
+      "page": "sources/barista-plant-based-milk-review-2025.html"
     },
     {
       "id": "proposed.foods-self-induced-anaerobic-coffee-fermentation-2022",
@@ -11349,11 +13056,39 @@
       "page": "sources/moroney-extraction-uniformity-2019.html"
     },
     {
+      "id": "proposed.cup-of-excellence-rules",
+      "title": "컵 오브 엑설런스 규칙과 심사 절차",
+      "url": "https://cupofexcellence.org/rules-protocols/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/cup-of-excellence-rules.html"
+    },
+    {
       "id": "proposed.beverages-2026-kenyan-coffee-reroasting",
       "title": "케냐 아라비카 재로스팅의 물성 및 감각 연구",
       "url": "https://www.mdpi.com/2306-5710/12/12/147",
       "checkedOn": "2026-12-13",
       "page": "sources/beverages-2026-kenyan-coffee-reroasting.html"
+    },
+    {
+      "id": "proposed.conilon-carbonic-maceration-2022",
+      "title": "코닐론의 카보닉 매서레이션 연구",
+      "url": "https://www.mdpi.com/2073-4395/12/10/2265",
+      "checkedOn": "2026-12-27",
+      "page": "sources/conilon-carbonic-maceration-2022.html"
+    },
+    {
+      "id": "proposed.costa-rica-pgr-tarrazu-appellation",
+      "title": "코스타리카 법무당국의 카페 따라주 등록과 홍보 명칭 검토",
+      "url": "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22496&param2=",
+      "checkedOn": "2026-12-27",
+      "page": "sources/costa-rica-pgr-tarrazu-appellation.html"
+    },
+    {
+      "id": "proposed.icafe-valle-occidental",
+      "title": "코스타리카 커피연구소 웨스트 밸리 산지 자료",
+      "url": "http://www.icafe.cr/nuestro-cafe/regiones-cafetaleras/valle-occidental/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/icafe-valle-occidental.html"
     },
     {
       "id": "proposed.civ-agricultural-statistical-yearbook-2022-2023",
@@ -11368,6 +13103,20 @@
       "url": "https://www.nature.com/articles/s41598-018-34392-w",
       "checkedOn": "2026-12-23",
       "page": "sources/rao-fuller-2018-cold-brew.html"
+    },
+    {
+      "id": "proposed.cenicafe-progenies-ripening-2026",
+      "title": "콜롬비아 육종 계통의 성숙 주기 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13407264/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/cenicafe-progenies-ripening-2026.html"
+    },
+    {
+      "id": "proposed.cenicafe-progenies-leaf-size-2025",
+      "title": "콜롬비아 육종 계통의 잎 크기 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12526274/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/cenicafe-progenies-leaf-size-2025.html"
     },
     {
       "id": "proposed.coffee-bean-terahertz-characterization-2025",
@@ -11403,6 +13152,20 @@
       "url": "https://mida.gob.pa/wp-content/uploads/2025/07/cierre-agricola-2024-2025.pdf",
       "checkedOn": "2026-12-23",
       "page": "sources/mida-panama-dry-coffee-2024-25.html"
+    },
+    {
+      "id": "proposed.png-coffee-nutrition-review",
+      "title": "파푸아뉴기니 커피 재배와 영양 연구 검토",
+      "url": "https://journal.pngagriculture.net/index.php/pngjaff/article/download/1123/1038",
+      "checkedOn": "2026-12-27",
+      "page": "sources/png-coffee-nutrition-review.html"
+    },
+    {
+      "id": "proposed.png-cic-coffee-grades-tor",
+      "title": "파푸아뉴기니 커피산업공사의 생산과 가공 설명",
+      "url": "https://www.cic.org.pg/wp-content/uploads/2021/08/3-TOR_CIC-Evaluation-of-Coffee-Grades-and-Standards.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/png-cic-coffee-grades-tor.html"
     },
     {
       "id": "proposed.pour-over-coffee-water-jet-2025",
@@ -11459,6 +13222,27 @@
       "url": "https://www.mdpi.com/2306-5710/9/4/87",
       "checkedOn": "2026-12-13",
       "page": "sources/beverages-2023-nmr-roasting.html"
+    },
+    {
+      "id": "proposed.meana-batch-fluidized-bed-roaster-2019",
+      "title": "회분식 유동층 커피 로스터의 설계와 시험 연구",
+      "url": "https://journals.bsu.edu.ph/mjsir/article/view/184",
+      "checkedOn": "2026-12-27",
+      "page": "sources/meana-batch-fluidized-bed-roaster-2019.html"
+    },
+    {
+      "id": "proposed.al-shemmeri-coffee-rotating-drum-pept-2023",
+      "title": "회전 드럼 안의 커피 원두 움직임 연구",
+      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/185158647/1_s2.0_S0963996922013114_main.pdf",
+      "checkedOn": "2026-12-27",
+      "page": "sources/al-shemmeri-coffee-rotating-drum-pept-2023.html"
+    },
+    {
+      "id": "proposed.starter-yeast-wet-fermentation",
+      "title": "효모를 넣은 습식 발효 커피 연구",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11719620/",
+      "checkedOn": "2026-12-27",
+      "page": "sources/starter-yeast-wet-fermentation.html"
     }
   ],
   "relations": [
@@ -11519,6 +13303,22 @@
       ]
     },
     {
+      "s": "proposed.anaerobic-coffee-fermentation",
+      "p": "includes",
+      "o": "proposed.carbonic-maceration-of-coffee",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.conilon-carbonic-maceration-2022",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.co2-natural-coffee-fermentation",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
       "s": "proposed.arabica",
       "p": "includes",
       "o": "proposed.batian",
@@ -11557,6 +13357,22 @@
     {
       "s": "proposed.arabica",
       "p": "includes",
+      "o": "proposed.ethiopian-cbd-resistant-varieties",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.ethiopia-wild-arabica-introgression-2013",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.ethiopia-genotypes-drought-2024",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.arabica",
+      "p": "includes",
       "o": "proposed.java",
       "status": "proposed",
       "evidence": [
@@ -11581,12 +13397,36 @@
     {
       "s": "proposed.arabica",
       "p": "includes",
+      "o": "proposed.kent-variety",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wcr-kp423",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.arabica",
+      "p": "includes",
       "o": "proposed.panama-geisha",
       "status": "proposed",
       "evidence": [
         {
           "sourceId": "proposed.wcr-geisha-panama",
           "checkedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "s": "proposed.arabica",
+      "p": "includes",
+      "o": "proposed.s795-variety",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wcr-s795",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -11723,6 +13563,18 @@
         {
           "sourceId": "proposed.wcr-t8667",
           "checkedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "s": "proposed.catimor",
+      "p": "has-derived-variety",
+      "o": "proposed.kartika-variety",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wcr-kartika-1",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -12332,6 +14184,18 @@
     },
     {
       "s": "proposed.coffee-beverages",
+      "p": "includes",
+      "o": "proposed.plant-based-milk-for-coffee",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.barista-plant-based-milk-review-2025",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-beverages",
       "p": "reading-branch",
       "o": "proposed.coffee-beverage-types",
       "status": "proposed",
@@ -12455,6 +14319,18 @@
         {
           "sourceId": "proposed.espresso-fines-2024",
           "checkedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-brewing",
+      "p": "includes",
+      "o": "proposed.dialing-in-coffee",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.sca-dialing-in",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -12665,6 +14541,22 @@
     {
       "s": "proposed.coffee-brewing-metrics",
       "p": "includes",
+      "o": "proposed.espresso-brew-ratio",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.sca-espresso-survey-2017",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.espresso-extraction-kinetics-2023",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-brewing-metrics",
+      "p": "includes",
       "o": "proposed.extraction-yield",
       "status": "proposed",
       "evidence": [
@@ -12711,6 +14603,50 @@
         {
           "sourceId": "proposed.scaa-water-standard-21nov2009a",
           "checkedOn": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-brewing-water",
+      "p": "includes",
+      "o": "proposed.reverse-osmosis-for-coffee-brewing-water",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.sca-water-quality-tds-meter",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.epa-drinking-water-treatment-technologies",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-brewing-water",
+      "p": "includes",
+      "o": "proposed.total-dissolved-solids-of-coffee-brewing-water",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.scaa-water-standard-21nov2009a",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-brewing-water",
+      "p": "includes",
+      "o": "proposed.water-softening-for-coffee-brewing",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.scaa-water-standard-21nov2009a",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.epa-watersense-cation-exchange-softeners",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -13267,6 +15203,30 @@
       ]
     },
     {
+      "s": "proposed.coffee-grind-size",
+      "p": "includes",
+      "o": "proposed.ground-coffee-particle-size-distribution",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.uman-2016-coffee-grinding",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-grinder",
+      "p": "includes",
+      "o": "proposed.coffee-grinder-burrs",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.griffiths-coffee-grinder-burr-wear-2018",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
       "s": "proposed.coffee-grinder",
       "p": "includes",
       "o": "proposed.electrostatic-charging-during-coffee-grinding",
@@ -13789,6 +15749,18 @@
     {
       "s": "proposed.coffee-producing-countries",
       "p": "includes",
+      "o": "proposed.coffee-production-in-guatemala",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.usda-gain-gt2026-0003",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-producing-countries",
+      "p": "includes",
       "o": "proposed.coffee-production-in-honduras",
       "status": "proposed",
       "evidence": [
@@ -13887,6 +15859,18 @@
         {
           "sourceId": "proposed.mida-panama-dry-coffee-2024-25",
           "checkedOn": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-producing-countries",
+      "p": "includes",
+      "o": "proposed.coffee-production-in-papua-new-guinea",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.png-cic-coffee-grades-tor",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -14047,6 +16031,154 @@
         {
           "sourceId": "proposed.ico-ica-2022",
           "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-brazil",
+      "p": "includes",
+      "o": "proposed.cerrado-mineiro-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.inpi-cerrado-mineiro-ig201011",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-colombia",
+      "p": "includes",
+      "o": "proposed.huila-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.andean-community-cafe-del-huila-017989",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-costa-rica",
+      "p": "includes",
+      "o": "proposed.costa-rica-west-valley-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.icafe-valle-occidental",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-costa-rica",
+      "p": "includes",
+      "o": "proposed.tarrazu-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wipo-lisbon-ao-1151-tarrazu",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-ethiopia",
+      "p": "includes",
+      "o": "proposed.ethiopian-landrace-coffee",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.awada-landrace-coffee-2018",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.ethiopia-wild-arabica-introgression-2013",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-ethiopia",
+      "p": "includes",
+      "o": "proposed.guji-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.coffee-science-guji-amaro-altitude",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-ethiopia",
+      "p": "includes",
+      "o": "proposed.sidama-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.ethiopia-southern-coffee-study-sites-2025",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-ethiopia",
+      "p": "includes",
+      "o": "proposed.yirgacheffe-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.ethiopia-southern-coffee-study-sites-2025",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-honduras",
+      "p": "includes",
+      "o": "proposed.el-paraiso-honduras-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.conacafe-honduras-el-paraiso-region",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-honduras",
+      "p": "includes",
+      "o": "proposed.marcala-honduras-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.adopcam-marcala-appellation-case",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-nicaragua",
+      "p": "includes",
+      "o": "proposed.nueva-segovia-coffee-origin",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.el-higo-nicaragua-coffee-zoning-2012",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-production-in-yemen",
+      "p": "includes",
+      "o": "proposed.yemeni-vernacular-coffee-names",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.yemen-vernacular-names-2022",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -14271,6 +16403,30 @@
       ]
     },
     {
+      "s": "proposed.coffee-roaster-machine",
+      "p": "includes",
+      "o": "proposed.fluidized-bed-coffee-roaster",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.meana-batch-fluidized-bed-roaster-2019",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-roaster-machine",
+      "p": "includes",
+      "o": "proposed.rotating-drum-coffee-roaster",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.al-shemmeri-coffee-rotating-drum-pept-2023",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
       "s": "proposed.coffee-roasting",
       "p": "includes",
       "o": "proposed.acrylamide-in-coffee",
@@ -14373,6 +16529,18 @@
     {
       "s": "proposed.coffee-roasting",
       "p": "includes",
+      "o": "proposed.furan-in-coffee",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.efsa-furan-methylfurans-scientific-opinion-2017",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-roasting",
+      "p": "includes",
       "o": "proposed.maillard-reaction-in-coffee-roasting",
       "status": "proposed",
       "evidence": [
@@ -14451,6 +16619,18 @@
         {
           "sourceId": "proposed.roasting-digital-twin-2026",
           "checkedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "s": "proposed.coffee-roasting",
+      "p": "includes",
+      "o": "proposed.sucrose-in-green-coffee-beans",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.foods-yunnan-arabica-roasting-sugars-2026",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15141,6 +17321,18 @@
     {
       "s": "proposed.drip-brewing",
       "p": "includes",
+      "o": "proposed.drip-coffee-basket-geometry",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.frost-drip-basket-geometry-2019",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.drip-brewing",
+      "p": "includes",
       "o": "proposed.pour-over-coffee-brewing",
       "status": "proposed",
       "evidence": [
@@ -15175,6 +17367,26 @@
         {
           "sourceId": "proposed.cameron-espresso-matter-2020",
           "checkedOn": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "s": "proposed.espresso",
+      "p": "includes",
+      "o": "proposed.espresso-dosing",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.sca-espresso-survey-2017",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.wbc-rules-2026",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.sca-dialing-in",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15267,6 +17479,22 @@
         {
           "sourceId": "proposed.blaszkiewicz-2023-green-coffee-storage-conditions",
           "checkedOn": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "s": "proposed.green-coffee-storage",
+      "p": "includes",
+      "o": "proposed.lipid-oxidation-of-green-coffee-beans",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.arabica-green-bean-lipid-oxidation-packaging-2022",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.robusta-green-bean-lipid-oxidation-2020",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15431,6 +17659,50 @@
       ]
     },
     {
+      "s": "proposed.milk-coffee-beverages",
+      "p": "includes",
+      "o": "proposed.espresso-macchiato",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wlac-rules-2026",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.milk-coffee-beverages",
+      "p": "includes",
+      "o": "proposed.latte-art",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.wlac-rules-2026",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.barista-plant-based-milk-review-2025",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.milk-coffee-beverages",
+      "p": "includes",
+      "o": "proposed.milk-steaming",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.steam-injected-milk-foam-2015",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.wbc-rules-2026",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
       "s": "proposed.mundo-novo",
       "p": "has-derived-variety",
       "o": "proposed.acaia",
@@ -15467,6 +17739,22 @@
         {
           "sourceId": "proposed.wcr-pacamara",
           "checkedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "s": "proposed.post-harvest-coffee-processing",
+      "p": "includes",
+      "o": "proposed.adding-ingredients-during-coffee-processing",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.sca-shifting-identity-standards",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.sca-green-coffee-identity-2025",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15557,12 +17845,36 @@
     {
       "s": "proposed.post-harvest-coffee-processing",
       "p": "includes",
+      "o": "proposed.wet-hulling",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.fao-mandheling-wet-hulling",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.post-harvest-coffee-processing",
+      "p": "includes",
       "o": "proposed.whole-cherry-dry-processing",
       "status": "proposed",
       "evidence": [
         {
           "sourceId": "proposed.ico-quality-glossary",
           "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "s": "proposed.post-harvest-coffee-processing",
+      "p": "includes",
+      "o": "proposed.yeast-inoculated-coffee-fermentation",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.starter-yeast-wet-fermentation",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15607,6 +17919,18 @@
         {
           "sourceId": "proposed.coffee-storage-temperature-2024",
           "checkedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "s": "proposed.roasted-coffee",
+      "p": "includes",
+      "o": "proposed.roasted-coffee-aroma-compounds",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.santanatoglia-arabica-volatiles-2023",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -15823,6 +18147,18 @@
       ]
     },
     {
+      "s": "proposed.specialty-coffee",
+      "p": "includes",
+      "o": "proposed.cup-of-excellence",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.cup-of-excellence-rules",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
       "s": "proposed.t8667",
       "p": "has-derived-variety",
       "o": "proposed.catisic",
@@ -15841,12 +18177,40 @@
     {
       "s": "proposed.timor-hybrid",
       "p": "has-derived-variety",
+      "o": "proposed.castillo-variety",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.cenicafe-progenies-ripening-2026",
+          "checkedOn": "2026-12-27"
+        },
+        {
+          "sourceId": "proposed.cenicafe-progenies-leaf-size-2025",
+          "checkedOn": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "s": "proposed.timor-hybrid",
+      "p": "has-derived-variety",
       "o": "proposed.catimor",
       "status": "proposed",
       "evidence": [
         {
           "sourceId": "proposed.wcr-t8667",
           "checkedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "s": "proposed.timor-hybrid",
+      "p": "has-derived-variety",
+      "o": "proposed.colombia-variety",
+      "status": "proposed",
+      "evidence": [
+        {
+          "sourceId": "proposed.cenicafe-progenies-ripening-2026",
+          "checkedOn": "2026-12-27"
         }
       ]
     },
@@ -16115,5 +18479,5 @@
       ]
     }
   ],
-  "buildVersion": "cd852f61c2ec"
+  "buildVersion": "d63fe6830f42"
 }

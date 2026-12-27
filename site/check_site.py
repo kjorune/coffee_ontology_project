@@ -155,7 +155,8 @@ def main():
                 bad.append(f"{rel}: {u[:80]}")
             elif s.fragment and target.suffix == ".html":
                 t = target.resolve().relative_to(docs.resolve()).as_posix()
-                if unquote(s.fragment) not in pages[t].ids and "=" not in s.fragment:
+                # 지구본은 화면을 스크립트가 그려서 자리가 HTML에 없다. 아래에서 지구본 자료와 따로 맞춰 본다
+                if t != "globe.html" and unquote(s.fragment) not in pages[t].ids and "=" not in s.fragment:
                     bad.append(f"{rel}: {u[:80]} (자리 없음)")
     check("내부 링크와 자리 표시가 모두 열린다", bad, f"HTML {len(pages)}, 외부 링크 {ext}")
     check("태그 짝이 맞는다", [f"{r}: {e}" for r, p in pages.items() for e in p.errors[:2]])
@@ -220,6 +221,9 @@ def main():
     g = json.loads(m[1])
     regions = {c["id"]: {r["id"] for r in c["regions"]} for c in g["countries"]}
     bad = [f'{c["name"]}: {c["url"]}' for c in g["countries"] if not (docs / c["url"]).is_file()]
+    noted = [(c, r) for c in g["countries"] for r in c["regions"] if "url" in r]
+    bad += [f'{r["name"]}: 위키 노트와 서로 이어지지 않음 ({r["url"]})' for c, r in noted
+            if titles.get(r["note"]) != r["url"] or f'../globe.html#{c["id"]}/{r["id"]}' not in pages[r["url"]].links]
     bad += [f'{i["t"]}: 나라나 지역이 없음' for i in g["items"] if i["c"] not in regions or (i["r"] and i["r"] not in regions[i["c"]])]
     bad += [f'{s["id"]}: 나라나 지역이 없음' for s in g["stories"] if s["region"] not in regions.get(s["country"], ())]
     outside = [i["u"] for i in g["items"]] + [r[3] for s in g["stories"] for r in s["rec"]] + [a[3] for a in g["apart"] if a[3]]
@@ -233,7 +237,57 @@ def main():
     pictures = {n["art"] for s in drawn for n in s["nodes"]} | {n["s"] for s in drawn for n in s["nodes"]} | {n["leg"]["load"][0] for s in drawn for n in s["nodes"][1:]} | {"ground", "truck", "pickup", "ship", "plane"}
     bad += [f"그림 {x}이 없음" for x in sorted(pictures) if not (docs / f"globe/art/{x}.webp").is_file()]
     bad += [f"{u[:80]} (https가 아님)" for u in outside if not u.startswith("https://")]
-    check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}')
+    check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 노트가 있는 지역 {len(noted)}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}')
+    listed = json.loads((docs / "data/globe.json").read_text(encoding="utf-8"))["entries"]
+    routes = {s["id"] for s in g["stories"] + g["ways"]}
+    bad = []
+    for e in listed:
+        page_name, _, spot = e["url"].partition("#")
+        first, second, number = (spot.split("/") + ["", "", ""])[:3]
+        if number:
+            item = g["items"][int(number)]
+            opens = (item["t"], item["c"], item["r"] or "-") == (e["name"], first, second)
+        else:
+            opens = spot in ("", "routes") or (second in routes if first == "route" else first in regions and (not second or second in regions[first]))
+        if page_name != "globe.html" or not opens:
+            bad.append(f'{e["name"]}: {e["url"]}')
+    want = 2 + len(g["countries"]) + sum(len(r) for r in regions.values()) + len(routes) + len(g["items"])
+    bad += [] if len({e["url"] for e in listed}) == len(listed) == want else [f"목록 {len(listed)}개, 지구본 {want}개"]
+    known = {c["name"] for c in g["countries"]} | {r["name"] for c in g["countries"] for r in c["regions"]}
+    words = json.loads((SITE / "search_words.json").read_text(encoding="utf-8"))
+    bad += [f"{w}: 가리키는 곳이 없음 ({n})" for w, ns in words["globe"].items() for n in ns if n not in known]
+    bad += [f"{w}: 가리키는 개념이 없음 ({n})" for w, ns in words["words"].items() for n in ns if n not in concepts]
+    check("검색에 나오는 지구본 목록이 지구본과 같다", bad, f"{len(listed)}개")
+    text = raw["journey.html"]
+    steps, links = re.findall(r'<section id="(\w+)" class="step">', text), re.findall(r'<li><a href="#(\w+)">', text)
+    bad = [] if steps and steps == links == re.findall(r'data-for="(\w+)"', text) else [f"단계 {steps}, 막대 {links}"]
+    boxes = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>.*?<a class=\"read\" href=\"(.*?)\"", text)
+    for name, said, url in boxes:
+        name = html.unescape(name)
+        plain = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]|\*\*", r"\1", part(concepts[name][1], "처음 읽는 사람용")) if name in concepts else ""
+        if titles.get(name) != url or " ".join(html.unescape(said).split()) != " ".join(plain.split()):
+            bad.append(f"{name}: 위키와 설명이나 주소가 다름")
+    shown = set(re.findall(r'src="journey/([\w-]+)\.webp"', text))
+    bad += [f"그림 {x}이 한쪽에만 있음" for x in sorted(shown ^ {f.stem for f in (docs / "journey").glob("*")})]
+    bad += [f"{rel}: {u} (지구본에 없는 자리)" for rel, p in pages.items() for u in p.links
+            if u.partition("globe.html#")[1] and u.partition("globe.html#")[2] not in {f"route/{x}" for x in routes} | {f"{c}/{r}" for c in regions for r in regions[c]}]
+    check("한 잔까지의 단계, 그림, 위키 설명이 이어진다", bad, f"단계 {len(steps)}, 개념 {len(boxes)}")
+    asked = dict((text, url) for url, text in re.findall(r'<li><a href="(concepts/[^"]+)">(.*?)</a>', raw["questions.html"]))
+    doors = re.findall(r'<h3><a href="(readers/[^"]+)">(.*?)</a></h3>', home)
+    bad = [] if {u for u, _ in doors} == {r for r in raw if r.startswith("readers/")} else [f"홈의 입구 {doors}"]
+    for rel in ["index.html", *(u for u, _ in doors)]:
+        up = "../" if "/" in rel else ""
+        lists = re.findall(r'<ul class="link-list" role="list">(.*?)</ul>', raw.get(rel, ""), re.S)
+        listed = [x for part_ in lists for x in re.findall(r'<li><a href="([^"]+)">(.*?)</a>', part_)]
+        bad += [f"{rel}: {text} (질문 목록과 다름)" for url, text in listed if url != up + asked.get(text, "없음")]
+        bad += [f"{rel}: {text} (두 번 나옴)" for text in {t for _, t in listed} if [t for _, t in listed].count(text) > 1]
+        bad += [] if listed else [f"{rel}: 질문이 없음"]
+    makers = ("progress.html", "db.html", "candidates.html", "references.html")
+    for rel, p in pages.items():
+        up = "../" * rel.count("/")
+        lost = [m_ for m_ in makers[:1 if rel == "globe.html" else 4] if up + m_ not in p.links]
+        bad += [f"{rel}: {lost}로 가는 길이 없음"] if lost else []
+    check("독자별 입구의 질문과 만드는 과정 메뉴가 이어진다", bad, f"입구 {len(doors)}")
     check("지구본 라이브러리가 처음 받은 파일 그대로다",
           [n for n, h in LIBRARIES.items() if hashlib.sha256((docs / n).read_bytes()).hexdigest() != h])
 

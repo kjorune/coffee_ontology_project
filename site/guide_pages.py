@@ -5,7 +5,6 @@ from collections import Counter
 
 QUICK = re.compile(r"^## 빠른 탐색\n(.*?)(?=^## |\Z)", re.S | re.M)
 QUESTION = re.compile(r"^\|\s*(.+?)\s*\|\s*\[\[(.+?)\]\]\s*\|\s*$", re.M)
-HOME_QUESTIONS = 6
 HOME_RECENT = 8
 
 
@@ -27,16 +26,6 @@ def branch_domains(wiki):
     roots = {domain["rootId"]: domain["id"] for domain in wiki["domains"]}
     return {concept["id"]: next((roots[i] for i in concept["path"] if i in roots), None)
             for concept in wiki["concepts"]}
-
-
-def pick_questions(questions, home_of):
-    seen, picked = set(), []
-    for question in questions:
-        domain = home_of[question["concept"]["id"]]
-        if domain and domain not in seen:
-            seen.add(domain)
-            picked.append(question)
-    return picked[:HOME_QUESTIONS]
 
 
 def link(concept, prefix="", label=None):
@@ -136,19 +125,22 @@ class DomainPages:
                 + self.rows())
 
     def render_questions(self):
-        blocks = []
-        for domain in self.wiki["domains"]:
-            found = [q for q in self.questions if self.home_of[q["concept"]["id"]] == domain["id"]]
+        blocks, jumps = [], []
+
+        def add(key, name, found):
             if found:
-                blocks.append(f'<h2>{html.escape(domain["name"])}</h2>{question_list(found)}')
-        rest = [q for q in self.questions if not self.home_of[q["concept"]["id"]]]
-        if rest:
-            blocks.append(f"<h2>커피 전체</h2>{question_list(rest)}")
+                jumps.append(f'<li><a href="#{key}">{html.escape(name)}</a><span class="entry-count">{len(found)}개</span></li>')
+                blocks.append(f'<h2 id="{key}">{html.escape(name)}</h2>{question_list(found)}')
+
+        for domain in self.wiki["domains"]:
+            add(domain["id"], domain["name"], [q for q in self.questions if self.home_of[q["concept"]["id"]] == domain["id"]])
+        add("coffee", "커피 전체", [q for q in self.questions if not self.home_of[q["concept"]["id"]]])
         return (f'<h1>질문</h1><p class="lead">위키에 답을 정리해 둔 질문 {len(self.questions)}개입니다. '
-                '질문을 고르면 먼저 읽을 개념이 열립니다.</p>' + "".join(blocks))
+                '질문을 고르면 먼저 읽을 개념이 열립니다.</p>'
+                f'<nav aria-label="분야로 바로 가기"><ul class="jumps" role="list">{"".join(jumps)}</ul></nav>' + "".join(blocks))
 
 
-def render_home(pages, created, rounds, db, cand):
+def render_home(pages, doors, created, rounds, db, cand):
     wiki = pages.wiki
     concepts = wiki["concepts"]
     applied = sum(1 for concept in concepts if concept["status"] == "applied")
@@ -163,10 +155,10 @@ def render_home(pages, created, rounds, db, cand):
         in_db = f'DB에는 개념 {rows["concept"]}개와 관계 {rows.get("claim_revision", 0)}개가 있습니다. '
     return f"""<div class="home"><h1>커피 온톨로지 위키</h1>
 <p class="lead">커피나무와 품종부터 한 잔의 음료, 무역과 문화까지 뜻과 관계를 출처와 함께 정리한 개인 위키입니다.</p>
-<form class="home-search" action="search.html" role="search" aria-label="개념 검색">
-<label for="home-q">개념 검색</label><div><input type="search" id="home-q" name="q" autocomplete="off" placeholder="예: 게이샤, 워시드, ㅇㄹㅂㅋ"><button type="submit">검색</button></div></form>
+<form class="home-search" action="search.html" role="search" aria-label="위키와 지구본 검색">
+<label for="home-q">위키와 지구본 검색</label><div><input type="search" id="home-q" name="q" autocomplete="off" placeholder="예: 게이샤, 워시드, ㅇㄹㅂㅋ"><button type="submit">검색</button></div></form>
 <p class="review-notice">개념 {len(concepts)}개 가운데 {len(concepts) - applied}개는 AI가 공식 출처를 열어 쓴 제안입니다. 사람이 검수해 DB에 넣은 개념은 {applied}개입니다.</p>
-<h2>질문으로 시작하기</h2>{question_list(pick_questions(pages.questions, pages.home_of))}
+<h2>어디서 시작할까요?</h2>{doors}
 <p><a class="more-link" href="questions.html">질문 {len(pages.questions)}개 모두 보기</a></p>
 <h2>분야</h2>{pages.rows()}
 <h2>최근 더한 개념</h2><ul class="entry-list" role="list">{recent_items}</ul>

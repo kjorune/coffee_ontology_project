@@ -20,9 +20,11 @@ from urllib.parse import unquote
 
 import yaml
 from concept_pages import article, authorship_history, branch_label, public_url, seed_status, status_badge
-from globe_page import BODY as GLOBE_BODY, HEAD as GLOBE_HEAD, broken_wiki_links, copy_globe, is_library, is_picture, library_unchanged
-from guide_pages import DomainPages, read_questions, render_home
+from globe_page import BODY as GLOBE_BODY, HEAD as GLOBE_HEAD, broken_wiki_links, copy_globe, is_library, is_picture, library_unchanged, read_globe, region_spots, search_list
+from guide_pages import DomainPages, question_list, read_questions, render_home
+from journey_page import HEAD as JOURNEY_HEAD, copy_journey, render_journey
 from offline_app import OFFLINE_BODY, PNG_HEAD, head_tags, is_icon, write_app_files
+from reader_pages import READERS, ReaderPages, address
 from wiki_data import build_wiki_data
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,18 +39,20 @@ KIND = {"topic": "주제", "variety": "품종", "species": "종", "taxon": "분�
         "product_type": "제품 유형", "metric": "지표", "tradition": "전통", "equipment": "장비",
         "processing_step": "가공 단계", "standard": "표준", "processing_method": "가공법", "certification": "인증",
         "harvest_method": "수확법", "plant_disease": "병", "brewing_method": "추출법", "cultivation_method": "재배법",
-        "event": "발표", "organization": "기구", "packaging_type": "포장", "regulation": "규정",
-        "cultivation_system": "재배 체계", "pest": "해충", "cultural_landscape": "문화경관"}
+        "event": "행사·발표", "organization": "기구", "packaging_type": "포장", "regulation": "규정",
+        "cultivation_system": "재배 체계", "pest": "해충", "cultural_landscape": "문화경관", "place": "산지"}
 DOMAIN = {"biology": "식물·품종·재배환경", "farming": "농업·생산자·산지 가공", "trade": "무역·물류·금융",
           "manufacturing": "로스팅·식품 제조·포장", "brewing": "추출·음료·장비", "assessment": "품질·감각·평가",
           "retail": "브랜드·유통·외식", "culture": "소비·역사·문화", "sustainability": "환경·노동·제도"}
 # 본문 글꼴 Pretendard와 큰 제목 글꼴 고운바탕. 둘 다 공식 배포 파일을 고치지 않고 쓴다.
 # 글자 조각으로 나뉘어 있어 브라우저는 페이지에 나온 글자의 조각만 받는다.
 FONT_CSS = ("fonts/pretendard-1.3.9/pretendardvariable-dynamic-subset.css", "fonts/gowun-batang/gowun-batang-bold.css")
-NAV = [("index.html", "홈"), ("search.html", "검색"), ("domains.html", "분야"), ("graph.html", "관계도"), ("globe.html", "지구본"),
-       ("tree.html", "개념 트리"), ("glossary.html", "용어장"), ("questions.html", "질문"),
-       ("progress.html", "발전 기록"), ("db.html", "DB 구조"), ("candidates.html", "DB 반영 후보"),
-       ("references.html", "참고 프로젝트")]
+NAV = [("index.html", "홈"), ("search.html", "검색"), ("questions.html", "질문"), ("domains.html", "분야"),
+       ("journey.html", "한 잔까지"), ("globe.html", "지구본"), ("graph.html", "관계도"), ("glossary.html", "용어장"),
+       ("tree.html", "개념 트리")]
+# 위키를 만드는 사람에게 필요한 페이지. 위쪽 메뉴에서는 '만드는 과정' 하나로 묶는다.
+MAKING = [("progress.html", "발전 기록"), ("db.html", "DB 구조"), ("candidates.html", "DB 반영 후보"),
+          ("references.html", "참고 프로젝트")]
 SPECIAL = {"DB 반영 후보": "candidates.html", "커피 용어장": "glossary.html", "커피 온톨로지 위키": "index.html"}
 LOCAL_PATH = re.compile(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s|)>\]`]*")  # 앞 글자 조건: https:// 의 s:/ 는 경로가 아니다
 
@@ -247,15 +251,20 @@ def md(body: str, prefix: str, drop_h1: bool = True, *, glossary=False) -> str:
 
 
 # ---------- 틀 ----------
-def page(title: str, body: str, prefix: str = "", active: str = "", head: str = "", *, concept=False, globe=False) -> str:
-    current = "page" if not prefix else "location"
-    active_attr = f' class="on" aria-current="{current}"'
-    nav = "".join(f'<a href="{prefix}{h}"{active_attr if h == active else ""}>{t}</a>' for h, t in NAV)
-    body_attr = ' class="concept-page"' if concept else ' class="globe-page"' if globe else ""
-    more = (f'<nav class="footer-links" aria-label="더 둘러보기">'
-            f'{"".join(f'<a href="{prefix}{href}">{label}</a>' for href, label in NAV)}</nav>')
+def page(title: str, body: str, prefix: str = "", active: str = "", head: str = "", *, kind: str = "") -> str:
+    def menu(entries, on=active):
+        here = f' class="on" aria-current="{"page" if on == active and not prefix else "location"}"'
+        return "".join(f'<a href="{prefix}{href}"{here if href == on else ""}>{label}</a>' for href, label in entries)
+
+    making = active in dict(MAKING)
+    nav = menu([*NAV, (MAKING[0][0], "만드는 과정")], MAKING[0][0] if making else active)
+    if making:
+        body = f'<nav class="making" aria-label="만드는 과정">{menu(MAKING)}</nav>{body}'
+    body_attr = f' class="{kind}-page"' if kind else ""
+    more = (f'<nav class="footer-links" aria-label="더 둘러보기">{menu(NAV, "")}</nav>'
+            f'<nav class="footer-links" aria-label="만드는 과정"><b>만드는 과정</b>{menu(MAKING, "")}</nav>')
     # 지구본은 화면 높이를 모두 쓰므로 바닥글을 두지 않는다. 작성 방식과 출처는 지구본 안에 적는다.
-    footer = "" if globe else f"""
+    footer = "" if kind == "globe" else f"""
 <footer>{more}<p>노트는 AI(Claude Code, Codex)가 공식 출처를 열어 작성하고 사용자가 검토하는 중입니다. {status_badge(False)}</p>
 <p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 {TODAY}.</p></footer>"""
     return f"""<!DOCTYPE html>
@@ -301,7 +310,7 @@ def verify_concept_output(stage, private_paths):
         if is_picture(file.relative_to(stage)):
             head = file.read_bytes()[:12]
             if head[:4] != b"RIFF" or head[8:] != b"WEBP":
-                raise ValueError(f"지구본 그림 파일 형식을 확인해 주세요. {file.name}")
+                raise ValueError(f"그림 파일 형식을 확인해 주세요. {file.name}")
             continue
         if is_library(file.relative_to(stage)):
             if not library_unchanged(file):
@@ -318,22 +327,27 @@ def load_seed_status():
     return seed_status((ROOT / "db" / "seed.sql").read_text(encoding="utf-8"))
 
 
+GLOBE_SPOTS = region_spots(read_globe(SITE))
+
+
 def render_concept(note, *, wiki_concepts, wiki_sources, predicates, relations, relation_section):
     body = article(note, concepts=concepts, sources=sources, domains=DOMAIN, kinds=KIND,
                    wiki_concepts=wiki_concepts, wiki_sources=wiki_sources, predicates=predicates,
                    relations=relations, relation_section=relation_section, md=md,
+                   globe_spot=GLOBE_SPOTS.get(wiki_concepts[note["fm"]["concept_id"]]["url"]),
                    inline=lambda text, prefix: inline(scrub(text), prefix))
     head = '<link rel="stylesheet" href="../concept.css">'
-    return page(note["stem"], body, "../", "tree.html", head, concept=True)
+    return page(note["stem"], body, "../", "tree.html", head, kind="concept")
 
 
 def copy_theme(target):
     for name in ("style.css", "concept.css", "graph.css", "table-scroll.js", "search.js",
-                 "wiki-search.js", "graph.js", "graph-layout.js", "app.js"):
+                 "wiki-search.js", "near-words.js", "graph.js", "graph-layout.js", "app.js", "journey.css", "journey.js"):
         shutil.copyfile(SITE / name, target / name)
     for css in FONT_CSS:
         shutil.copytree((SITE / css).parent, (target / css).parent, dirs_exist_ok=True)
     copy_globe(SITE, target)
+    copy_journey(SITE, target)
 
 
 def remove_stale_files(stage, destination):
@@ -518,9 +532,9 @@ def render_search():
 <h1>검색</h1>
 <noscript><p>개념 트리에서 이름을 찾아볼 수 있습니다. <a href="tree.html">개념 트리 보기</a></p></noscript>
 <div id="search-app" hidden>
-  <form id="search-form" role="search" aria-label="개념 검색" hidden>
-    <label for="search-q">개념 검색</label>
-    <input type="search" id="search-q" name="q" autocomplete="off" placeholder="이름이나 설명을 입력하세요">
+  <form id="search-form" role="search" aria-label="위키와 지구본 검색" hidden>
+    <label for="search-q">위키와 지구본 검색</label>
+    <input type="search" id="search-q" name="q" autocomplete="off" placeholder="개념, 상품, 농장 이름">
     <details id="search-filter-panel" open>
       <summary>거르기<span id="search-filter-count"></span></summary>
       <div class="search-filters">
@@ -543,8 +557,17 @@ def render_search():
   <div id="search-empty" class="search-actions" hidden>
     <button id="search-clear" type="button">검색 조건 지우기</button>
     <a href="tree.html">개념 트리 보기</a>
+    <a href="globe.html">지구본 보기</a>
   </div>
-  <ul id="search-results" role="list" aria-label="검색 결과"></ul>
+  <button id="search-globe-jump" type="button" hidden></button>
+  <h2 id="search-concepts-title" hidden>위키 개념</h2>
+  <ul id="search-results" role="list" aria-label="위키 개념 검색 결과"></ul>
+  <section id="search-globe" aria-labelledby="search-globe-title" hidden>
+    <h2 id="search-globe-title" tabindex="-1">지구본</h2>
+    <p class="search-globe-note">국내에서 파는 생두와 산지, 커피가 거치는 곳입니다. 누르면 지구본 화면이 열립니다.</p>
+    <ul id="search-globe-results" role="list" aria-label="지구본 검색 결과"></ul>
+    <button id="search-globe-more" type="button" hidden></button>
+  </section>
 </div>
 </div>"""
     return page("검색", body, "", "search.html", '<script src="search.js" type="module"></script>')
@@ -645,7 +668,8 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
     db = db_counts(use_db and not site_only)
     cand, cand_body = candidate_counts(vault)
     _, gbody = split_front((vault / HUB_REL / "커피 용어장.md").read_text(encoding="utf-8"))
-    search_words = json.loads((SITE / "search_words.json").read_text(encoding="utf-8"))["words"]
+    all_words = json.loads((SITE / "search_words.json").read_text(encoding="utf-8"))
+    search_words = all_words["words"]
     wiki, relation_sections = build_wiki_data(
         concepts, sources, DOMAIN, KIND, seed, gbody, cand_body, search_words, cells=cells, inline=inline, md=md)
     wiki_concepts = {entry["id"]: entry for entry in wiki["concepts"]}
@@ -696,7 +720,10 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
     last_db = next((x for x in reversed(snaps) if x.get("db_concepts") is not None), {})
     home_db = db if db.get("rows") else {"rows": {"concept": last_db.get("db_concepts"),
                                                  "claim_revision": last_db.get("db_relations") or 0}}
-    write("index.html", page("홈", render_home(domain_pages, created, rounds, home_db, cand), "", "index.html"))
+    reader_pages = ReaderPages(questions, by_name, question_list, inline)
+    write("index.html", page("홈", render_home(domain_pages, reader_pages.render_doors(), created, rounds, home_db, cand), "", "index.html"))
+    for reader in READERS:
+        write(address(reader), page(reader["name"], reader_pages.render(reader), "../", "index.html"))
     write("domains.html", page("분야", domain_pages.render_index(), "", "domains.html"))
     write("questions.html", page("질문", domain_pages.render_questions(), "", "questions.html"))
     for domain in wiki["domains"]:
@@ -704,10 +731,12 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
     write("tree.html", render_tree(root, wiki_concepts))
     write("search.html", render_search())
     write("graph.html", render_graph())
-    write("globe.html", page("지구본", GLOBE_BODY, "", "globe.html", GLOBE_HEAD, globe=True))
+    write("globe.html", page("지구본", GLOBE_BODY, "", "globe.html", GLOBE_HEAD, kind="globe"))
+    write("journey.html", page("묘목에서 한 잔까지", render_journey(wiki), "", "journey.html", JOURNEY_HEAD, kind="journey"))
     if broken := broken_wiki_links(OUT):
         raise ValueError(f"지구본이 가리키는 위키 페이지가 없습니다. {broken}")
     write("data/wiki.json", json.dumps(wiki, ensure_ascii=False, indent=2) + "\n")
+    write("data/globe.json", json.dumps({"entries": search_list(read_globe(OUT), all_words["globe"])}, ensure_ascii=False, indent=1) + "\n")
     write("progress.html", render_progress(rounds, snaps, checks))
 
     # DB 구조
@@ -806,8 +835,8 @@ def build_staged(vault, log, use_db, private_paths, *, site_only=False):
         finally:
             OUT = destination
         if site_only:
-            # 글꼴과 지구본 폴더는 통째로 복사하므로 여기서도 안 쓰는 파일을 지운다
-            for name in ("fonts", "globe"):
+            # 글꼴, 지구본, 한 잔까지 폴더는 통째로 복사하므로 여기서도 안 쓰는 파일을 지운다
+            for name in ("fonts", "globe", "journey"):
                 remove_stale_files(stage / name, destination / name)
         else:
             remove_stale_files(stage, destination)

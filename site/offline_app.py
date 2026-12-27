@@ -39,9 +39,9 @@ def write_app_files(site, out):
     (out / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
                                               encoding="utf-8", newline="\n")
     template = (site / "sw.template.js").read_text(encoding="utf-8")
-    files = [*CORE_PAGES, "data/wiki.json", "manifest.webmanifest",
+    files = [*CORE_PAGES, "data/wiki.json", "data/globe.json", "manifest.webmanifest",
              *(f"icons/{name}" for name in ICONS),
-             *sorted(f"domains/{file.name}" for file in (out / "domains").glob("*.html")),
+             *sorted(f"{folder}/{file.name}" for folder in ("domains", "readers") for file in (out / folder).glob("*.html")),
              *sorted(file.name for pattern in ("*.css", "*.js") for file in out.glob(pattern) if file.name != "sw.js"),
              # 글꼴은 목록만 미리 받는다. 글자 조각은 화면에 쓰일 때 받아 저장한다
              *sorted(file.relative_to(out).as_posix() for file in (out / "fonts").glob("*/*.css"))]

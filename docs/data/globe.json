@@ -1,0 +1,5818 @@
+{
+ "entries": [
+  {
+   "group": "화면",
+   "label": "지구본 화면",
+   "name": "커피 지구본",
+   "url": "globe.html",
+   "about": "국내에서 파는 생두가 어느 나라, 어느 지역, 어느 농장에서 왔는지 따라가 봅니다.",
+   "words": []
+  },
+  {
+   "group": "화면",
+   "label": "지구본 화면",
+   "name": "커피가 들어온 길",
+   "url": "globe.html#routes",
+   "about": "나라마다 다른 생산 방식과, 산지에서 확인된 길을 그림으로 따라갑니다.",
+   "words": [
+    "이동 경로"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "에티오피아",
+   "url": "globe.html#ET",
+   "about": "국내에서 파는 상품 48개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "시다마",
+   "url": "globe.html#ET/sidama",
+   "about": "벤사, 아르베고나, 치레처럼 더 작은 지역 이름으로도 팔립니다. · 상품 10개",
+   "words": [
+    "에티오피아",
+    "sidama"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "예가체프",
+   "url": "globe.html#ET/yirgacheffe",
+   "about": "코체레, 게뎁, 할로 베리티 같은 이름이 함께 붙습니다. · 상품 17개",
+   "words": [
+    "에티오피아",
+    "yirgacheffe",
+    "이르가체페"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "구지",
+   "url": "globe.html#ET/guji",
+   "about": "우라가, 함벨라, 겔라나, 샤키소가 이 지역에 있습니다. 예전에는 시다모 커피로 묶어 불렀습니다. · 상품 10개",
+   "words": [
+    "에티오피아",
+    "guji"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "웨스트 아르시 (넨세보)",
+   "url": "globe.html#ET/westarsi",
+   "about": "시다마 동쪽에 맞닿은 오로미아주의 산지입니다. · 상품 1개",
+   "words": [
+    "에티오피아",
+    "westarsi"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "짐마·리무",
+   "url": "globe.html#ET/jimma",
+   "about": "서남부 산지입니다. 리무라는 이름으로도 팔립니다. · 상품 4개",
+   "words": [
+    "에티오피아",
+    "jimma"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "카파",
+   "url": "globe.html#ET/kaffa",
+   "about": "서남부의 숲이 많은 산지입니다. · 상품 1개",
+   "words": [
+    "에티오피아",
+    "kaffa"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "벤치 마지",
+   "url": "globe.html#ET/benchmaji",
+   "about": "게샤 품종 이름과 같은 지명이 있는 서남부 산지입니다. · 상품 2개",
+   "words": [
+    "에티오피아",
+    "benchmaji"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "에티오피아의 지역",
+   "name": "레켐티 (네켐테)",
+   "url": "globe.html#ET/lekempti",
+   "about": "서부의 도시 네켐테 둘레에서 나는 커피를 이 이름으로 팝니다. · 상품 2개",
+   "words": [
+    "에티오피아",
+    "lekempti"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "코스타리카",
+   "url": "globe.html#CR",
+   "about": "국내에서 파는 상품 27개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "로스산토스 (따라주)",
+   "url": "globe.html#CR/lossantos",
+   "about": "2025년 개편 때 산지 이름이 따라주에서 로스산토스로 바뀌었습니다. 커피 이름으로는 따라주를 계속 씁니다. · 상품 14개",
+   "words": [
+    "코스타리카",
+    "lossantos"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "바예 옥시덴탈 (웨스트 밸리)",
+   "url": "globe.html#CR/occidental",
+   "about": "나랑호와 사르치가 여기에 있습니다. · 상품 10개",
+   "words": [
+    "코스타리카",
+    "occidental"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "페레스 셀레돈 (치리포)",
+   "url": "globe.html#CR/perezzeledon",
+   "about": "예전 브룬카 산지가 둘로 나뉘며 생긴 이름입니다. · 상품 1개",
+   "words": [
+    "코스타리카",
+    "perezzeledon"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "코토 브루스",
+   "url": "globe.html#CR/cotobrus",
+   "about": "예전 브룬카 산지의 다른 한쪽입니다. 파나마 국경 가까이에 있습니다.",
+   "words": [
+    "코스타리카",
+    "cotobrus"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "바예 센트랄",
+   "url": "globe.html#CR/central",
+   "about": "2025년 개편 때 트레스 리오스가 이곳에 합쳐졌습니다.",
+   "words": [
+    "코스타리카",
+    "central"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "투리알바",
+   "url": "globe.html#CR/turrialba",
+   "about": "2025년 개편 때 오로시가 이곳에 합쳐졌습니다.",
+   "words": [
+    "코스타리카",
+    "turrialba"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코스타리카의 지역",
+   "name": "소나 노르테",
+   "url": "globe.html#CR/norte",
+   "about": "2025년 개편 때 과나카스테가 이곳에 합쳐졌습니다.",
+   "words": [
+    "코스타리카",
+    "norte"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "파나마",
+   "url": "globe.html#PA",
+   "about": "국내에서 파는 상품 10개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "파나마의 지역",
+   "name": "보케테",
+   "url": "globe.html#PA/boquete",
+   "about": "치리키주에 있습니다. 라 에스메랄다와 엘리다 농장이 여기에 있습니다. · 상품 6개",
+   "words": [
+    "파나마",
+    "boquete"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "파나마의 지역",
+   "name": "볼칸",
+   "url": "globe.html#PA/volcan",
+   "about": "치리키주의 바루 화산 서쪽 산지입니다. · 상품 2개",
+   "words": [
+    "파나마",
+    "volcan"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "파나마의 지역",
+   "name": "레나시미엔토",
+   "url": "globe.html#PA/renacimiento",
+   "about": "치리키주 서쪽 끝, 코스타리카 국경 가까이에 있습니다. · 상품 2개",
+   "words": [
+    "파나마",
+    "renacimiento"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "파나마의 지역",
+   "name": "코클레",
+   "url": "globe.html#PA/cocle",
+   "about": "2024/25년도 전국 건조 커피의 약 21%가 나왔습니다.",
+   "words": [
+    "파나마",
+    "cocle"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "케냐",
+   "url": "globe.html#KE",
+   "about": "국내에서 파는 상품 11개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "케냐의 지역",
+   "name": "키리냐가",
+   "url": "globe.html#KE/kirinyaga",
+   "about": "농민 협동조합의 가공소 이름으로 많이 팔립니다. · 상품 3개",
+   "words": [
+    "케냐",
+    "kirinyaga"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "케냐의 지역",
+   "name": "니에리 (오타야)",
+   "url": "globe.html#KE/nyeri",
+   "about": "오타야가 이 지역에 있습니다. · 상품 2개",
+   "words": [
+    "케냐",
+    "nyeri"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "케냐의 지역",
+   "name": "키암부",
+   "url": "globe.html#KE/kiambu",
+   "about": "나이로비 바로 북쪽 산지입니다. · 상품 2개",
+   "words": [
+    "케냐",
+    "kiambu"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "콜롬비아",
+   "url": "globe.html#CO",
+   "about": "국내에서 파는 상품 36개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "콜롬비아의 지역",
+   "name": "우일라",
+   "url": "globe.html#CO/huila",
+   "about": "산 아구스틴, 오포라파 같은 지명이 함께 붙습니다. · 상품 8개",
+   "words": [
+    "콜롬비아",
+    "huila"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "콜롬비아의 지역",
+   "name": "카우카",
+   "url": "globe.html#CO/cauca",
+   "about": "포파얀과 엘 탐보가 이 지역에 있습니다. · 상품 4개",
+   "words": [
+    "콜롬비아",
+    "cauca"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "콜롬비아의 지역",
+   "name": "나리뇨",
+   "url": "globe.html#CO/narino",
+   "about": "에콰도르와 맞닿은 남쪽 산지입니다. · 상품 2개",
+   "words": [
+    "콜롬비아",
+    "narino"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "콜롬비아의 지역",
+   "name": "킨디오",
+   "url": "globe.html#CO/quindio",
+   "about": "무산소 발효처럼 가공을 새로 시도한 커피가 많이 들어옵니다. · 상품 12개",
+   "words": [
+    "콜롬비아",
+    "quindio"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "콜롬비아의 지역",
+   "name": "안티오키아",
+   "url": "globe.html#CO/antioquia",
+   "about": "메델린이 이 지역의 중심 도시입니다. · 상품 1개",
+   "words": [
+    "콜롬비아",
+    "antioquia"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "온두라스",
+   "url": "globe.html#HN",
+   "about": "국내에서 파는 상품 32개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "엘파라이소",
+   "url": "globe.html#HN/elparaiso",
+   "about": "파라이네마 품종이 많이 들어옵니다. 단리와 트로헤스가 여기에 있습니다. · 상품 16개",
+   "words": [
+    "온두라스",
+    "elparaiso"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "인티부카",
+   "url": "globe.html#HN/intibuca",
+   "about": "마사구아라의 농장들이 게이샤를 보냅니다. · 상품 5개",
+   "words": [
+    "온두라스",
+    "intibuca"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "라파스 (마르칼라)",
+   "url": "globe.html#HN/lapaz",
+   "about": "마르칼라가 이 지역에 있습니다. · 상품 8개",
+   "words": [
+    "온두라스",
+    "lapaz"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "코마야구아",
+   "url": "globe.html#HN/comayagua",
+   "about": "미국 농무부 보고서가 주요 산지로 꼽았습니다. · 상품 2개",
+   "words": [
+    "온두라스",
+    "comayagua"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "렘피라",
+   "url": "globe.html#HN/lempira",
+   "about": "서부 산지입니다. · 상품 1개",
+   "words": [
+    "온두라스",
+    "lempira"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "온두라스의 지역",
+   "name": "코판",
+   "url": "globe.html#HN/copan",
+   "about": "미국 농무부 보고서가 주요 산지로 꼽았습니다.",
+   "words": [
+    "온두라스",
+    "copan"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "니카라과",
+   "url": "globe.html#NI",
+   "about": "국내에서 파는 상품 24개",
+   "words": [
+    "니카라구아"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "니카라과의 지역",
+   "name": "누에바 세고비아",
+   "url": "globe.html#NI/segovia",
+   "about": "디필토, 모손테, 할라파가 여기에 있습니다. 콩이 큰 파카마라와 마라카투라가 많이 들어옵니다. · 상품 23개",
+   "words": [
+    "니카라과",
+    "segovia"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "니카라과의 지역",
+   "name": "히노테가",
+   "url": "globe.html#NI/jinotega",
+   "about": "북부 고지대 산지입니다. · 상품 1개",
+   "words": [
+    "니카라과",
+    "jinotega"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "엘살바도르",
+   "url": "globe.html#SV",
+   "about": "국내에서 파는 상품 6개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "엘살바도르의 지역",
+   "name": "찰라테낭고",
+   "url": "globe.html#SV/chalatenango",
+   "about": "온두라스와 맞닿은 북쪽 산지입니다. · 상품 2개",
+   "words": [
+    "엘살바도르",
+    "chalatenango"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "엘살바도르의 지역",
+   "name": "라리베르타드",
+   "url": "globe.html#SV/lalibertad",
+   "about": "중부 산지입니다. · 상품 3개",
+   "words": [
+    "엘살바도르",
+    "lalibertad"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "엘살바도르의 지역",
+   "name": "아파네카·일라마테펙",
+   "url": "globe.html#SV/apaneca",
+   "about": "서부의 화산 산지입니다. · 상품 1개",
+   "words": [
+    "엘살바도르",
+    "apaneca"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "멕시코",
+   "url": "globe.html#MX",
+   "about": "국내에서 파는 상품 1개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "멕시코의 지역",
+   "name": "치아파스",
+   "url": "globe.html#MX/chiapas",
+   "about": "멕시코에서 커피가 가장 많이 나는 주입니다. · 상품 1개",
+   "words": [
+    "멕시코",
+    "chiapas"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "멕시코의 지역",
+   "name": "베라크루스",
+   "url": "globe.html#MX/veracruz",
+   "about": "치아파스, 푸에블라와 함께 멕시코 커피의 80% 넘게 생산합니다.",
+   "words": [
+    "멕시코",
+    "veracruz"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "멕시코의 지역",
+   "name": "푸에블라",
+   "url": "globe.html#MX/puebla",
+   "about": "치아파스, 베라크루스와 함께 멕시코 커피의 80% 넘게 생산합니다.",
+   "words": [
+    "멕시코",
+    "puebla"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "페루",
+   "url": "globe.html#PE",
+   "about": "국내에서 파는 상품 5개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "페루의 지역",
+   "name": "카하마르카 (하엔)",
+   "url": "globe.html#PE/cajamarca",
+   "about": "전국 생산량의 22%가 나옵니다. 하엔이 여기에 있습니다. · 상품 4개",
+   "words": [
+    "페루",
+    "cajamarca"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "페루의 지역",
+   "name": "피우라 (우안카밤바)",
+   "url": "globe.html#PE/piura",
+   "about": "에콰도르와 맞닿은 북쪽 산지입니다. · 상품 1개",
+   "words": [
+    "페루",
+    "piura"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "페루의 지역",
+   "name": "산마르틴",
+   "url": "globe.html#PE/sanmartin",
+   "about": "전국 생산량의 20%가 나옵니다.",
+   "words": [
+    "페루",
+    "sanmartin"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "페루의 지역",
+   "name": "후닌",
+   "url": "globe.html#PE/junin",
+   "about": "전국 생산량의 19%가 나옵니다.",
+   "words": [
+    "페루",
+    "junin"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "페루의 지역",
+   "name": "아마소나스",
+   "url": "globe.html#PE/amazonas",
+   "about": "전국 생산량의 15%가 나옵니다.",
+   "words": [
+    "페루",
+    "amazonas"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "브라질",
+   "url": "globe.html#BR",
+   "about": "국내에서 파는 상품 25개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "세하도 미네이루",
+   "url": "globe.html#BR/cerrado",
+   "about": "미나스제라이스주 서쪽의 고원 산지입니다. · 상품 12개",
+   "words": [
+    "브라질",
+    "cerrado"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "술 데 미나스",
+   "url": "globe.html#BR/sulminas",
+   "about": "미나스제라이스주 남쪽 산지입니다. · 상품 1개",
+   "words": [
+    "브라질",
+    "sulminas"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "만치케이라",
+   "url": "globe.html#BR/mantiqueira",
+   "about": "미나스제라이스주 남쪽의 산악 산지입니다. · 상품 1개",
+   "words": [
+    "브라질",
+    "mantiqueira"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "마타스 지 미나스",
+   "url": "globe.html#BR/matas",
+   "about": "미나스제라이스주 동쪽 산지입니다. · 상품 4개",
+   "words": [
+    "브라질",
+    "matas"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "모지아나",
+   "url": "globe.html#BR/mogiana",
+   "about": "상파울루주와 미나스제라이스주에 걸쳐 있습니다. · 상품 2개",
+   "words": [
+    "브라질",
+    "mogiana"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "브라질의 지역",
+   "name": "이스피리투산투",
+   "url": "globe.html#BR/espirito",
+   "about": "브라질 로부스타의 주산지입니다.",
+   "words": [
+    "브라질",
+    "espirito"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "르완다",
+   "url": "globe.html#RW",
+   "about": "국내에서 파는 상품 7개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "르완다의 지역",
+   "name": "카모니 (무지나)",
+   "url": "globe.html#RW/kamonyi",
+   "about": "무지나 워싱스테이션 이름으로 팔립니다. · 상품 2개",
+   "words": [
+    "르완다",
+    "kamonyi"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "르완다의 지역",
+   "name": "냐루구루 (부산제)",
+   "url": "globe.html#RW/nyaruguru",
+   "about": "부산제 워싱스테이션 이름으로 팔립니다. · 상품 3개",
+   "words": [
+    "르완다",
+    "nyaruguru"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "르완다의 지역",
+   "name": "가치보 (기토키)",
+   "url": "globe.html#RW/gatsibo",
+   "about": "기토키 워싱스테이션 이름으로 팔립니다. · 상품 1개",
+   "words": [
+    "르완다",
+    "gatsibo"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "부룬디",
+   "url": "globe.html#BI",
+   "about": "국내에서 파는 상품 1개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "부룬디의 지역",
+   "name": "은고지",
+   "url": "globe.html#BI/ngozi",
+   "about": "북부 산지입니다. · 상품 1개",
+   "words": [
+    "부룬디",
+    "ngozi"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "탄자니아",
+   "url": "globe.html#TZ",
+   "about": "국내에서 파는 상품 3개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "탄자니아의 지역",
+   "name": "킬리만자로 (모시)",
+   "url": "globe.html#TZ/kilimanjaro",
+   "about": "북부 고지대에서 아라비카를 기릅니다. · 상품 2개",
+   "words": [
+    "탄자니아",
+    "kilimanjaro"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "탄자니아의 지역",
+   "name": "루부마 (송게아)",
+   "url": "globe.html#TZ/ruvuma",
+   "about": "남부 고지대에서 아라비카를 기릅니다. · 상품 1개",
+   "words": [
+    "탄자니아",
+    "ruvuma"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "탄자니아의 지역",
+   "name": "카게라",
+   "url": "globe.html#TZ/kagera",
+   "about": "빅토리아호 옆의 로부스타 산지입니다.",
+   "words": [
+    "탄자니아",
+    "kagera"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "우간다",
+   "url": "globe.html#UG",
+   "about": "국내에서 파는 상품 2개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "우간다의 지역",
+   "name": "부기수 (엘곤산)",
+   "url": "globe.html#UG/bugisu",
+   "about": "동부의 높은 지대입니다. · 상품 2개",
+   "words": [
+    "우간다",
+    "bugisu"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "우간다의 지역",
+   "name": "중부",
+   "url": "globe.html#UG/central",
+   "about": "로부스타의 주산지입니다.",
+   "words": [
+    "우간다",
+    "central"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "예멘",
+   "url": "globe.html#YE",
+   "about": "국내에서 파는 상품 9개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "예멘의 지역",
+   "name": "하라즈",
+   "url": "globe.html#YE/haraz",
+   "about": "비탈에 계단밭을 만들어 커피를 심습니다. · 상품 7개",
+   "words": [
+    "예멘",
+    "haraz"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "예멘의 지역",
+   "name": "하이마 다킬리야",
+   "url": "globe.html#YE/haymah",
+   "about": "사나 서쪽 산지입니다. · 상품 1개",
+   "words": [
+    "예멘",
+    "haymah"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "예멘의 지역",
+   "name": "바니 마타르",
+   "url": "globe.html#YE/mattar",
+   "about": "모카 마타리라는 이름이 여기서 왔습니다. · 상품 1개",
+   "words": [
+    "예멘",
+    "mattar"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "인도",
+   "url": "globe.html#IN",
+   "about": "국내에서 파는 상품 9개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "인도의 지역",
+   "name": "치크마갈루르",
+   "url": "globe.html#IN/chikmagalur",
+   "about": "카르나타카주에 있습니다. · 상품 4개",
+   "words": [
+    "인도",
+    "chikmagalur"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "인도의 지역",
+   "name": "쿠르그 (코다구)",
+   "url": "globe.html#IN/coorg",
+   "about": "카르나타카주에 있습니다. 로부스타가 많이 들어옵니다. · 상품 5개",
+   "words": [
+    "인도",
+    "coorg"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "인도네시아",
+   "url": "globe.html#ID",
+   "about": "국내에서 파는 상품 4개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "인도네시아의 지역",
+   "name": "수마트라 아체",
+   "url": "globe.html#ID/aceh",
+   "about": "아라비카가 몰려 있는 곳입니다. · 상품 1개",
+   "words": [
+    "인도네시아",
+    "aceh"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "인도네시아의 지역",
+   "name": "람풍",
+   "url": "globe.html#ID/lampung",
+   "about": "남수마트라, 벵쿨루와 함께 로부스타의 80~90%를 생산합니다. · 상품 1개",
+   "words": [
+    "인도네시아",
+    "lampung"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "인도네시아의 지역",
+   "name": "발리 킨타마니",
+   "url": "globe.html#ID/bali",
+   "about": "발리섬의 화산 산지입니다. · 상품 2개",
+   "words": [
+    "인도네시아",
+    "bali"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "베트남",
+   "url": "globe.html#VN",
+   "about": "국내에서 파는 상품 13개",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "베트남의 지역",
+   "name": "럼동 (달랏)",
+   "url": "globe.html#VN/lamdong",
+   "about": "중부 고원에 있습니다. · 상품 6개",
+   "words": [
+    "베트남",
+    "lamdong"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "베트남의 지역",
+   "name": "닥락",
+   "url": "globe.html#VN/daklak",
+   "about": "중부 고원의 주산지입니다.",
+   "words": [
+    "베트남",
+    "daklak"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "베트남의 지역",
+   "name": "꽝찌 (흐엉풍)",
+   "url": "globe.html#VN/quangtri",
+   "about": "엑셀사를 특별한 방식으로 가공해 보냅니다. · 상품 6개",
+   "words": [
+    "베트남",
+    "quangtri"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "중국",
+   "url": "globe.html#CN",
+   "about": "확인한 국내 상품이 없습니다.",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "중국의 지역",
+   "name": "푸얼",
+   "url": "globe.html#CN/puer",
+   "about": "윈난성의 재배지입니다.",
+   "words": [
+    "중국",
+    "puer"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "중국의 지역",
+   "name": "바오산",
+   "url": "globe.html#CN/baoshan",
+   "about": "윈난성의 재배지입니다.",
+   "words": [
+    "중국",
+    "baoshan"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "중국의 지역",
+   "name": "더훙",
+   "url": "globe.html#CN/dehong",
+   "about": "윈난성의 재배지입니다.",
+   "words": [
+    "중국",
+    "dehong"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "중국의 지역",
+   "name": "린창",
+   "url": "globe.html#CN/lincang",
+   "about": "윈난성의 재배지입니다.",
+   "words": [
+    "중국",
+    "lincang"
+   ]
+  },
+  {
+   "group": "나라",
+   "label": "나라",
+   "name": "코트디부아르",
+   "url": "globe.html#CI",
+   "about": "확인한 국내 상품이 없습니다.",
+   "words": []
+  },
+  {
+   "group": "지역",
+   "label": "코트디부아르의 지역",
+   "name": "통크피",
+   "url": "globe.html#CI/tonkpi",
+   "about": "농업 통계 연감이 생산량을 따로 싣는 지역입니다.",
+   "words": [
+    "코트디부아르",
+    "tonkpi"
+   ]
+  },
+  {
+   "group": "지역",
+   "label": "코트디부아르의 지역",
+   "name": "오사산드라",
+   "url": "globe.html#CI/sassandra",
+   "about": "농업 통계 연감이 생산량을 따로 싣는 지역입니다.",
+   "words": [
+    "코트디부아르",
+    "sassandra"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "에티오피아 시다마 · 타페세",
+   "url": "globe.html#route/tafese",
+   "about": "산지에서 드라이밀까지 마치는 커피",
+   "words": [
+    "산지에서 드라이밀까지 마치는 커피",
+    "농장",
+    "타페세의 농장 (호라 엘라 마을)",
+    "드라이밀",
+    "치리 지역의 드라이밀",
+    "수출 도시",
+    "아디스아바바",
+    "에티오피아 시다모 치리 호라 엘라 타페세 내추럴 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "에티오피아 구지 · 펠레케 젬베루 워싱스테이션",
+   "url": "globe.html#route/peleke",
+   "about": "여러 농가가 한 곳에 모이는 커피",
+   "words": [
+    "여러 농가가 한 곳에 모이는 커피",
+    "농가",
+    "우라가의 작은 농가 약 250명",
+    "워싱스테이션",
+    "펠레케 젬베루 (2010년 설립)",
+    "에티오피아 구지 우라가 펠레케 젬베루 내추럴 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "니카라과 누에바 세고비아 · 카페토스 데 세고비아",
+   "url": "globe.html#route/albir",
+   "about": "농장은 달라도 드라이밀은 하나인 커피",
+   "words": [
+    "농장은 달라도 드라이밀은 하나인 커피",
+    "농장",
+    "베타니아, 라스 오르텐시아스, 엘 시프레스",
+    "드라이밀",
+    "카페토스 데 세고비아",
+    "베타니아",
+    "라스 오르텐시아스",
+    "엘 시프레스",
+    "니카라과 라스 오르텐시아스 마르세예사 내추럴 2026",
+    "니카라과 베타니아 마라카투라 2026",
+    "니카라과 베타니아 자바 내추럴 2026",
+    "니카라과 엘 시프레스 파라이네마 내추럴 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "니카라과 모손테 · 운 레갈로 데 디오스",
+   "url": "globe.html#route/regalo",
+   "about": "농장에서 씻고 도시로 내려보내는 커피",
+   "words": [
+    "농장에서 씻고 도시로 내려보내는 커피",
+    "농장",
+    "운 레갈로 데 디오스 (모손테, 키술리 아리바)",
+    "웨트밀",
+    "농장 안 웨트밀",
+    "드라이밀",
+    "베네피시오 라스 세고비아스 (오코탈)",
+    "니카라과 운 레갈로 데 디오스 2026",
+    "니카라과 운 레갈로 데 디오스 파카마라 내추럴 2026",
+    "니카라과 운 레갈로 데 디오스 허니 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 로스산토스 · 로스 히라솔레스",
+   "url": "globe.html#route/girasoles",
+   "about": "가족이 농장과 가공소를 함께 꾸리는 커피",
+   "words": [
+    "가족이 농장과 가공소를 함께 꾸리는 커피",
+    "농장",
+    "로스 히라솔레스 (해발 약 1,900m)",
+    "마이크로밀",
+    "로스 앙헬레스 마이크로밀",
+    "코스타리카 로스 앙헬레스 엘 벤다발 2026",
+    "코스타리카 로스 앙헬레스 로스 히라솔레스 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 로스산토스 · 농장 일곱 곳",
+   "url": "globe.html#route/dota",
+   "about": "농장마다 가공소를 따로 세운 커피",
+   "words": [
+    "농장마다 가공소를 따로 세운 커피",
+    "농장",
+    "가족 농장 일곱 곳",
+    "마이크로밀",
+    "농장마다 하나씩 둔 가공소",
+    "오르티스 1900",
+    "핀카 마초",
+    "산타 테레사의 베토 구획",
+    "파라미",
+    "바라 블랑카",
+    "아르모니",
+    "라 몬타냐",
+    "코스타리카 그라니토스 데 알투라 오르티스 1900 게이샤 레드 허니 2026",
+    "코스타리카 베르데 알토 라 몬타냐 2026",
+    "코스타리카 산타 로사 1900 핀카 마초 2026",
+    "코스타리카 산타 테레사 2000 베토 SL28 2026",
+    "코스타리카 아르모니 레드 허니 2026",
+    "코스타리카 에르마노스 발소 바라 블랑카 2026",
+    "코스타리카 파라미 티피카 레드 허니 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 웨스트 밸리 · 농장 네 곳",
+   "url": "globe.html#route/naranjo",
+   "about": "이웃한 가족들이 저마다 가공소를 둔 커피",
+   "words": [
+    "이웃한 가족들이 저마다 가공소를 둔 커피",
+    "농장",
+    "리초, 로레나, 라 라데라 엠마, 돈 호엘",
+    "마이크로밀",
+    "가족마다 다른 가공소",
+    "리초",
+    "로레나",
+    "라 라데라 엠마",
+    "돈 호엘",
+    "코스타리카 돈 호엘 SL28 2026",
+    "코스타리카 수마바 데 루르데스 라 라데라 엠마 SL28 2026",
+    "코스타리카 에르마노스 아길레라 리초 SL28 옐로우 허니 2026",
+    "코스타리카 에르마노스 아길레라 리초 산 로케 내추럴 2026",
+    "코스타리카 에르바수 로레나 티피카 옐로우 허니 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 나랑호 · 엘사르 데 사르세로",
+   "url": "globe.html#route/helsar",
+   "about": "가공소 하나가 이웃 농장까지 맡는 커피",
+   "words": [
+    "가공소 하나가 이웃 농장까지 맡는 커피",
+    "농장",
+    "산타 루시아와 이웃 농장들",
+    "마이크로밀",
+    "엘사르 데 사르세로",
+    "산타 루시아",
+    "엘 시프레스",
+    "도냐 일레아나",
+    "코스타리카 엘사르 데 사르세로 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 사르치 · 라 루이사",
+   "url": "globe.html#route/luisa",
+   "about": "가공소가 농장을 사들인 커피",
+   "words": [
+    "가공소가 농장을 사들인 커피",
+    "농장",
+    "라 루이사 (해발 1,450~1,800m)",
+    "가공소",
+    "라 에바",
+    "코스타리카 라 에바 라 루이사 산 로케 2026",
+    "코스타리카 라 에바 라 루이사 산 로케 레드 허니 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "코스타리카 치리포 · 미세파 라 프라데라",
+   "url": "globe.html#route/micefa",
+   "about": "농가들이 함께 세운 가공소의 커피",
+   "words": [
+    "농가들이 함께 세운 가공소의 커피",
+    "농장",
+    "라 프라데라 (해발 1,400~1,700m)",
+    "마이크로밀",
+    "미세파 (정식 이름은 세로 파라과스)",
+    "코스타리카 미세파 라 프라데라 비야로보스 내추럴 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "온두라스 인티부카 · 엘 사포테",
+   "url": "globe.html#route/zapote",
+   "about": "산 회사까지 기록된 커피",
+   "words": [
+    "산 회사까지 기록된 커피",
+    "농장",
+    "엘 사포테 (마사구아라, 포소 네그로)",
+    "온두라스 엘 사포테 게이샤 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "르완다 냐루구루 · 부산제 워싱스테이션",
+   "url": "globe.html#route/busanze",
+   "about": "가공소가 없던 곳에 스테이션이 생긴 커피",
+   "words": [
+    "가공소가 없던 곳에 스테이션이 생긴 커피",
+    "농가",
+    "부산제 둘레의 농가 약 1,830명",
+    "워싱스테이션",
+    "부산제 (2018년 설립)",
+    "르완다 부산제 2026",
+    "르완다 부산제 내추럴 2026"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "커피의 이동 경로",
+   "name": "파나마 보케테 · 라 에스메랄다",
+   "url": "globe.html#route/estate",
+   "about": "큰 농장 안을 잘게 나누는 커피",
+   "words": [
+    "큰 농장 안을 잘게 나누는 커피",
+    "회사",
+    "아시엔다 라 에스메랄다",
+    "농장",
+    "엘 벨로 (50ha, 1,650~1,900m)",
+    "로트",
+    "구역과 품종별 마이크로로트",
+    "파나마 보케테 '라 에스메랄다' 게이샤 100% 프라이빗 컬렉션 내츄럴",
+    "파나마 보케테 '라 에스메랄다' 게이샤 100% 프라이빗 컬렉션 워시드"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "에티오피아 커피가 움직이는 방식",
+   "url": "globe.html#route/way-ET",
+   "about": "상품거래소에서 주인을 만나는 커피",
+   "words": [
+    "상품거래소에서 주인을 만나는 커피",
+    "에티오피아",
+    "농가",
+    "커피 산지의 농가",
+    "거래소 창고",
+    "산지의 거래소 창고",
+    "거래소",
+    "에티오피아 상품거래소 (아디스아바바)"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "콜롬비아 커피가 움직이는 방식",
+   "url": "globe.html#route/way-CO",
+   "about": "농장에서 말려 탈곡소로 보내는 커피",
+   "words": [
+    "농장에서 말려 탈곡소로 보내는 커피",
+    "콜롬비아",
+    "농장",
+    "산비탈의 농장",
+    "농장 안 가공",
+    "과육을 벗기고 씻어 말리기",
+    "탈곡소",
+    "등록된 탈곡소"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "온두라스 커피가 움직이는 방식",
+   "url": "globe.html#route/way-HN",
+   "about": "상인이 파치먼트를 모으는 커피",
+   "words": [
+    "상인이 파치먼트를 모으는 커피",
+    "온두라스",
+    "농가",
+    "과육을 벗기고 씻는 농가",
+    "드라이밀",
+    "껍질을 벗기고 고르는 곳"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "브라질 커피가 움직이는 방식",
+   "url": "globe.html#route/way-BR",
+   "about": "기계로 따서 마당에 말리는 커피",
+   "words": [
+    "기계로 따서 마당에 말리는 커피",
+    "브라질",
+    "큰 농장",
+    "기계로 수확하는 농장",
+    "건조 마당",
+    "햇볕 아래 넓은 마당"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "베트남 닥락 커피가 움직이는 방식",
+   "url": "globe.html#route/way-VN",
+   "about": "체리째 말려 창고에서 고르는 커피",
+   "words": [
+    "체리째 말려 창고에서 고르는 커피",
+    "베트남",
+    "농가",
+    "체리째 펴 말리는 농가",
+    "무역회사 창고",
+    "고르고 크기를 나누는 창고"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "케냐 커피가 움직이는 방식",
+   "url": "globe.html#route/way-KE",
+   "about": "매주 열리는 경매에서 팔리는 커피",
+   "words": [
+    "매주 열리는 경매에서 팔리는 커피",
+    "케냐",
+    "농가",
+    "협동조합에 든 작은 농가",
+    "웨트밀",
+    "협동조합의 웨트밀",
+    "드라이밀",
+    "예: 티카의 드라이밀",
+    "경매소",
+    "나이로비 커피 거래소"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "파나마 농장 경매 커피가 움직이는 방식",
+   "url": "globe.html#route/way-PA",
+   "about": "경매로 팔고 비행기로 많이 보내는 커피",
+   "words": [
+    "경매로 팔고 비행기로 많이 보내는 커피",
+    "파나마",
+    "농장",
+    "아시엔다 라 에스메랄다",
+    "포장",
+    "1kg씩 진공 포장"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "인도 커피가 움직이는 방식",
+   "url": "globe.html#route/way-IN",
+   "about": "그늘에서 길러 큐어링 시설로 보내는 커피",
+   "words": [
+    "그늘에서 길러 큐어링 시설로 보내는 커피",
+    "인도",
+    "그늘 농장",
+    "나무 그늘 아래의 농장",
+    "큐어링 시설",
+    "껍질을 벗기고 고르는 곳"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "예멘 커피가 움직이는 방식",
+   "url": "globe.html#route/way-YE",
+   "about": "집 지붕에서 체리째 말리는 커피",
+   "words": [
+    "집 지붕에서 체리째 말리는 커피",
+    "예멘",
+    "농가",
+    "산지의 농가",
+    "껍질 벗기는 곳",
+    "상인이나 스페셜티 업체"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "르완다 커피가 움직이는 방식",
+   "url": "globe.html#route/way-RW",
+   "about": "이웃 나라 항구까지 트럭으로 가는 커피",
+   "words": [
+    "이웃 나라 항구까지 트럭으로 가는 커피",
+    "르완다",
+    "농가",
+    "워싱스테이션 둘레의 농가",
+    "워싱스테이션",
+    "과육을 벗기고 말리는 곳",
+    "드라이밀",
+    "키갈리 둘레의 드라이밀"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "페루 커피가 움직이는 방식",
+   "url": "globe.html#route/way-PE",
+   "about": "농가가 씻고 조합이 마무리하는 커피",
+   "words": [
+    "농가가 씻고 조합이 마무리하는 커피",
+    "페루",
+    "농가",
+    "씻고 말리는 농가",
+    "조합과 드라이밀",
+    "협동조합의 창고와 드라이밀"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "인도네시아 수마트라 커피가 움직이는 방식",
+   "url": "globe.html#route/way-ID",
+   "about": "덜 마른 채로 껍질을 벗기는 커피",
+   "words": [
+    "덜 마른 채로 껍질을 벗기는 커피",
+    "인도네시아",
+    "농가",
+    "작은 기계로 과육을 벗기는 농가",
+    "웻 헐링 시설",
+    "덜 마른 껍질을 벗기는 곳"
+   ]
+  },
+  {
+   "group": "경로",
+   "label": "나라에서 흔한 방식",
+   "name": "부룬디 커피가 움직이는 방식",
+   "url": "globe.html#route/way-BI",
+   "about": "워싱스테이션에서 말려 드라이밀로 보내는 커피",
+   "words": [
+    "워싱스테이션에서 말려 드라이밀로 보내는 커피",
+    "부룬디",
+    "농가",
+    "작은 농가",
+    "워싱스테이션",
+    "과육을 벗기고 말리는 곳",
+    "드라이밀",
+    "껍질을 벗기고 고르는 곳"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 슈가케인 디카페인",
+   "url": "globe.html#CO/huila/0",
+   "about": "Caturra / Colombia / Castillo · Washed · 위트러스트에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "San Agustin, Huila",
+    "Caturra / Colombia / Castillo",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 잔슨 게이샤 워시드(라바도)",
+   "url": "globe.html#PA/volcan/1",
+   "about": "농장 Janson Coffee (2019 BOP 2위) · Geisha · Lavado (washed) · 위트러스트에서 판매",
+   "words": [
+    "파나마",
+    "볼칸",
+    "Janson Coffee (2019 BOP 2위)",
+    "Janson Family",
+    "Volcán",
+    "Geisha",
+    "Lavado (washed)",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 잔슨 게이샤 내추럴",
+   "url": "globe.html#PA/volcan/2",
+   "about": "농장 Janson Coffee (2019 BOP 2위) · Geisha · Natural · 위트러스트에서 판매",
+   "words": [
+    "파나마",
+    "볼칸",
+    "Janson Coffee (2019 BOP 2위)",
+    "Janson Family",
+    "Volcán",
+    "Geisha",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 마라게이샤 워시드",
+   "url": "globe.html#CO/huila/3",
+   "about": "농장 Finca Quebraditas · Marageisha · Washed · 위트러스트에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Finca Quebraditas",
+    "Edinson Argote",
+    "Santa Rosa, Oporapa, Huila",
+    "Marageisha",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 슈가케인 디카페인",
+   "url": "globe.html#CO/huila/4",
+   "about": "Caturra / Colombia / Castillo · Washed · 위트러스트에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "San Agustin, Huila",
+    "Caturra / Colombia / Castillo",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 마라게이샤 워시드",
+   "url": "globe.html#CO/huila/5",
+   "about": "농장 Finca Quebraditas · Marageisha · Washed · 위트러스트에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Finca Quebraditas",
+    "Edinson Argote",
+    "Santa Rosa, Oporapa, Huila",
+    "Marageisha",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베리 초코 (내추럴)",
+   "url": "globe.html#BR/matas/6",
+   "about": "농장 Fazenda Jacaranda · Catuai, Red Mundo Novo · Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "마타스 지 미나스",
+    "Fazenda Jacaranda",
+    "Vicente Faria",
+    "Manhuacu Dom Correa, Matas de Minas",
+    "Catuai, Red Mundo Novo",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베리 초코 (내추럴)",
+   "url": "globe.html#BR/matas/7",
+   "about": "농장 Fazenda Jacaranda · Catuai, Red Mundo Novo · Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "마타스 지 미나스",
+    "Fazenda Jacaranda",
+    "Vicente Faria",
+    "Manhuacu Dom Correa, Matas de Minas",
+    "Catuai, Red Mundo Novo",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베리 초코 (내추럴)",
+   "url": "globe.html#BR/matas/8",
+   "about": "농장 Fazenda Jacaranda · Catuai, Red Mundo Novo · Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "마타스 지 미나스",
+    "Fazenda Jacaranda",
+    "Vicente Faria",
+    "Manhuacu Dom Correa, Matas de Minas",
+    "Catuai, Red Mundo Novo",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "후루타 초코 포르치 (이스트 퍼먼테이션)",
+   "url": "globe.html#BR/cerrado/9",
+   "about": "농장 Fazenda Dona Nenem · Red Bourbon · Natural (Yeast Fermentation) · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Dona Nenem",
+    "Eduardo P. Campos",
+    "Cerrado, Minas Gerais",
+    "Red Bourbon",
+    "Natural (Yeast Fermentation)",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "후루타 초코 포르치 (이스트 퍼먼테이션)",
+   "url": "globe.html#BR/cerrado/10",
+   "about": "농장 Fazenda Dona Nenem · Red Bourbon · Natural (Yeast Fermentation) · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Dona Nenem",
+    "Eduardo P. Campos",
+    "Cerrado, Minas Gerais",
+    "Red Bourbon",
+    "Natural (Yeast Fermentation)",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "퍼펙트 내추럴 (드라이 온 트리)",
+   "url": "globe.html#BR/cerrado/11",
+   "about": "농장 Fazenda Serra Negra · Catuai, Mundo Novo · Natural / Dry on Tree · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Serra Negra",
+    "Antonio Jos de Castro",
+    "Cerrado Mineiro, Minas Gerais",
+    "Catuai, Mundo Novo",
+    "Natural / Dry on Tree",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "로얄 허니 (펄프드내추럴)",
+   "url": "globe.html#BR/cerrado/12",
+   "about": "농장 Fazenda Dona Nenem · Amarelo Bourbon · Pulped-Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Dona Nenem",
+    "Eduardo P. Campos",
+    "Cerrado, Minas Gerais",
+    "Amarelo Bourbon",
+    "Pulped-Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "카라멜라도 (워시드/ 펄프드내추럴)",
+   "url": "globe.html#BR/matas/13",
+   "about": "농장 Fazenda Jacaranda · Catuai, Red Mundo Novo · Pulped Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "마타스 지 미나스",
+    "Fazenda Jacaranda",
+    "Vicente Faria",
+    "Manhuacu Dom Correa, Matas de Minas",
+    "Catuai, Red Mundo Novo",
+    "Pulped Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 퍼펙트 내추럴 (드라이 온 트리)",
+   "url": "globe.html#BR/cerrado/14",
+   "about": "농장 Fazenda Serra Negra · Catuai, Mundo Novo · Natural / Dry on Tree · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Serra Negra",
+    "Antonio Jos de Castro",
+    "Cerrado Mineiro, Minas Gerais",
+    "Catuai, Mundo Novo",
+    "Natural / Dry on Tree",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 로얄 허니 (내추럴)",
+   "url": "globe.html#BR/cerrado/15",
+   "about": "농장 Fazenda Dona Nenem · Amarelo Bourbon · Natural · 위트러스트에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Fazenda Dona Nenem",
+    "Eduardo P. Campos",
+    "Cerrado, Minas Gerais",
+    "Amarelo Bourbon",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 기게사 워시드",
+   "url": "globe.html#ET/guji/16",
+   "about": "가공소 Tabu Burka · 74110, 74112 · Washed · 위트러스트에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "Tabu Burka",
+    "Gigesa, East Guji, Oromia",
+    "74110, 74112",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 훈쿠테 워시드",
+   "url": "globe.html#ET/sidama/17",
+   "about": "가공소 Hunkute Farmers Cooperative 농민수ㅣ 1,734 · Heirloom 74110, 74112 · Washed · 위트러스트에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "Hunkute Farmers Cooperative 농민수ㅣ 1,734",
+    "Hunkute, Sidamo B",
+    "Heirloom 74110, 74112",
+    "Washed",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "[베트남] 달랏 애너로빅",
+   "url": "globe.html#VN/lamdong/18",
+   "about": "농장 Zanya Coffee Farm · Typica, Bourbon, Catimor · Anaerobic(Oxygen-free) Fermentation · 위트러스트에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Zanya Coffee Farm",
+    "Marián Takáč",
+    "Da Lat, Lam Dong",
+    "Typica, Bourbon, Catimor",
+    "Anaerobic(Oxygen-free) Fermentation",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "[베트남] 달랏 애너로빅",
+   "url": "globe.html#VN/lamdong/19",
+   "about": "농장 Zanya Coffee Farm · Typica, Bourbon, Catimor · Anaerobic(Oxygen-free) Fermentation · 위트러스트에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Zanya Coffee Farm",
+    "Marián Takáč",
+    "Da Lat, Lam Dong",
+    "Typica, Bourbon, Catimor",
+    "Anaerobic(Oxygen-free) Fermentation",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "[베트남] 랑비앙 내추럴",
+   "url": "globe.html#VN/lamdong/20",
+   "about": "농장 Zanya Coffee Farm · Typica, Bourbon, Catimor · Natural · 위트러스트에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Zanya Coffee Farm",
+    "Marián Takáč",
+    "Langbiang, Lam Dong",
+    "Typica, Bourbon, Catimor",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "[베트남] 랑비앙 내추럴",
+   "url": "globe.html#VN/lamdong/21",
+   "about": "농장 Zanya Coffee Farm · Typica, Bourbon, Catimor · Natural · 위트러스트에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Zanya Coffee Farm",
+    "Marián Takáč",
+    "Langbiang, Lam Dong",
+    "Typica, Bourbon, Catimor",
+    "Natural",
+    "위트러스트"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 라 벤디시온 파카마라 2026",
+   "url": "globe.html#NI/segovia/22",
+   "about": "농장 라 벤디시온 La Bendicion · 파카마라 Pacamara · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라 벤디시온 La Bendicion",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 할라파 Jalapa, Nueva Segovia",
+    "파카마라 Pacamara",
+    "워시드 Washed 수상경력 : 2022년 CoE 13위, 2018년 CoE 1위, 2015년 CoE 25위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 라 벤디시온 파카마라 내추럴 2026",
+   "url": "globe.html#NI/segovia/23",
+   "about": "농장 라 벤디시온 La Bendicion · 파카마라 Pacamara · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라 벤디시온 La Bendicion",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 할라파 Jalapa, Nueva Segovia",
+    "파카마라 Pacamara",
+    "내추럴 Natural 수상경력 : 2022년 CoE 13위, 2018년 CoE 1위, 2015년 CoE 25위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 라스 마리아스 라스 골론드리나스 2026",
+   "url": "globe.html#NI/segovia/24",
+   "about": "농장 라스 마리아스 Las Marias · 카투라, 카투아이 Caturra, Catuai · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라스 마리아스 Las Marias",
+    "하이로 안토니오 리베라 Jairo Antonio Rivera",
+    "누에바 세고비아, 모손테, 엘 피나베테 El Pinabete, Mozonte, Nueva Segovia",
+    "카투라, 카투아이 Caturra, Catuai",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 라스 오르텐시아스 마르세예사 내추럴 2026",
+   "url": "globe.html#NI/segovia/25",
+   "about": "농장 라스 오르텐시아스 Las Hortensias · 마르세예사 Marselleza · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라스 오르텐시아스 Las Hortensias",
+    "마르타 루시아 알비르 소토마요르 Martha Lucia Albir Sotomayor",
+    "누에바 세고비아, 디필토, 라스 마노스 Las Manos, Dipilto, Nueva Segovia",
+    "마르세예사 Marselleza",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베스트 오브 마라고스 13위 라 벤디시온 내추럴",
+   "url": "globe.html#NI/segovia/26",
+   "about": "농장 라 벤디시온 La Bendicion · 파카마라 Pacamara · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라 벤디시온 La Bendicion",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 할라파 Jalapa, Nueva Segovia",
+    "파카마라 Pacamara",
+    "내추럴 Natural 수상경력 : 2022년 CoE 13위, 2018년 CoE 1위, 2015년 CoE 25위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베스트 오브 마라고스 17위 산타 프리스카 허니 2026",
+   "url": "globe.html#NI/segovia/27",
+   "about": "농장 산타 프리스카 Santa Prizca · 마라고지페 Maragogype · 허니 Honey · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "산타 프리스카 Santa Prizca",
+    "레오넬 데 헤수스 로드리게스 발라다레스 Leonel de Jesús Rodríguez",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "마라고지페 Maragogype",
+    "허니 Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베스트 오브 마라고스 3위 라 에스페란사 2026",
+   "url": "globe.html#NI/segovia/28",
+   "about": "농장 라 에스페란사 La Esperanza · 마라카투라 Maracaturra · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라 에스페란사 La Esperanza",
+    "올가 마리나 곤잘레스 Olga Marina Gonzalez",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "마라카투라 Maracaturra",
+    "워시드 Washed 수상경력 : 2025 CoE Wahsed 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베스트 오브 마라고스 9위 라 카스티사 허니 2026",
+   "url": "globe.html#NI/segovia/29",
+   "about": "농장 라 카스티사 La Castiza · 파카마라 Pacamara · 허니 Honey · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "라 카스티사 La Castiza",
+    "로드리고 카스텔라노스 Rodrigo Castellanos",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "파카마라 Pacamara",
+    "허니 Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베타니아 마라카투라 2026",
+   "url": "globe.html#NI/segovia/30",
+   "about": "농장 베타니아 Bethania · 마라카투라 Maracaturra · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "베타니아 Bethania",
+    "아나 마리아 알비르 소토마요르 Ana Maria Albir Sotomayor",
+    "누에바 세고비아, 마쿠엘리소, 엘 수야탈 El Suyatal, Macuelizo, Nueva Segovia",
+    "마라카투라 Maracaturra",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 베타니아 자바 내추럴 2026",
+   "url": "globe.html#NI/segovia/31",
+   "about": "농장 베타니아 Bethania · 자바 Java · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "베타니아 Bethania",
+    "아나 마리아 알비르 소토마요르 Ana Maria Albir Sotomayor",
+    "누에바 세고비아, 마쿠엘리소, 엘 수야탈 El Suyatal, Macuelizo, Nueva Segovia",
+    "자바 Java",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 부에나 비스타 파카마라 2026",
+   "url": "globe.html#NI/segovia/32",
+   "about": "농장 부에나 비스타 Buena Vista · 파카마라 Pacamara · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "부에나 비스타 Buena Vista",
+    "하미르 호세 가르시아 아귀랄 Jamir Josue Garcia Aguilar",
+    "누에바 세고비아, 산 페르난도 San Fernando, Nueva Segovia",
+    "파카마라 Pacamara",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 부에나 비스타 파카마라 내추럴 2026",
+   "url": "globe.html#NI/segovia/33",
+   "about": "농장 부에나 비스타 Buena Vista · 파카마라 Pacamara · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "부에나 비스타 Buena Vista",
+    "하미르 호세 가르시아 아귀랄 Jamir Josue Garcia Aguilar",
+    "누에바 세고비아, 산 페르난도 San Fernando, Nueva Segovia",
+    "파카마라 Pacamara",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 엘 시프레스 파라이네마 내추럴 2026",
+   "url": "globe.html#NI/segovia/34",
+   "about": "농장 엘 시프레스 El Cipres · 파라이네마 Parainema · 내추럴Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "엘 시프레스 El Cipres",
+    "이사시오 하비에르 알비르 빌체스 Isacio Javier Albir Vilchez",
+    "누에바 세고비아, 디필토, 라스 마노스 Las Manos, Dipilto, Nueva Segovia",
+    "파라이네마 Parainema",
+    "내추럴Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 엘 캄발라체 마라카투라 2026",
+   "url": "globe.html#NI/segovia/35",
+   "about": "농장 엘 캄발라체 El Cambalache · 마라카투라 Maracaturra · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "엘 캄발라체 El Cambalache",
+    "아브네르 사무엘 사발라 곤살레스 Abner Samuel Zavala González",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "마라카투라 Maracaturra",
+    "워시드 Washed 수상경력 : 2026 CoE Washed 부문 1위, 2024 CoE 5위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 엘 캄발라체 마라카투라 내추럴 2026",
+   "url": "globe.html#NI/segovia/36",
+   "about": "농장 엘 캄발라체 El Cambalache · 마라카투라 Maracaturra · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "엘 캄발라체 El Cambalache",
+    "아브네르 사무엘 사발라 곤살레스 Abner Samuel Zavala González",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "마라카투라 Maracaturra",
+    "내추럴 Natural 수상경력 : 2026 CoE Washed 부문 1위, 2024 CoE 5위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 엘 캄발라체 마라카투라 허니 2026",
+   "url": "globe.html#NI/segovia/37",
+   "about": "농장 엘 캄발라체 El Cambalache · 마라카투라 Maracaturra · 허니 Honey · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "엘 캄발라체 El Cambalache",
+    "아브네르 사무엘 사발라 곤살레스 Abner Samuel Zavala González",
+    "누에바 세고비아, 디필토 Dipilto, Nueva Segovia",
+    "마라카투라 Maracaturra",
+    "허니 Honey 수상경력 : 2026 CoE Washed 부문 1위, 2024 CoE 5위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 운 레갈로 데 디오스 2026",
+   "url": "globe.html#NI/segovia/38",
+   "about": "농장 운 레갈로 데 디오스 Un Regalo de Dios · 카투아이 Catuai · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "운 레갈로 데 디오스 Un Regalo de Dios",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "카투아이 Catuai",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 운 레갈로 데 디오스 파카마라 내추럴 2026",
+   "url": "globe.html#NI/segovia/39",
+   "about": "농장 운 레갈로 데 디오스 Un Regalo de Dios · 파카마라 Pacamara · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "운 레갈로 데 디오스 Un Regalo de Dios",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "파카마라 Pacamara",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 운 레갈로 데 디오스 허니 2026",
+   "url": "globe.html#NI/segovia/40",
+   "about": "농장 운 레갈로 데 디오스 Un Regalo de Dios · 카투아이 Catuai · 허니 Honey · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "운 레갈로 데 디오스 Un Regalo de Dios",
+    "루이스 알베르토 바야다레스 몬카다 Luis Alberto Balladares Moncada",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "카투아이 Catuai",
+    "허니 Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 핀카 리브레 SL28 내추럴 2026",
+   "url": "globe.html#NI/segovia/41",
+   "about": "농장 핀카 리브레 Finca Libre · SL28 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "핀카 리브레 Finca Libre",
+    "서필훈 Pil Hoon Seu",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "SL28",
+    "내추럴 Natural 수상경력 : 2026년 니카라과 CoE 워시드 부문 2위 & 내추럴 부문 14위, 2024년 니카라과 CoE 3위 & 9위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 핀카 리브레 레드 카투아이 허니 2026",
+   "url": "globe.html#NI/segovia/42",
+   "about": "농장 핀카 리브레 Finca Libre · 레드 카투아이 Red Catuai · 허니 Honey · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "핀카 리브레 Finca Libre",
+    "서필훈 Pil Hoon Seu",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "레드 카투아이 Red Catuai",
+    "허니 Honey 수상경력 : 2026년 니카라과 CoE 워시드 부문 2위 & 내추럴 부문 14위, 2024년 니카라과 CoE 3위 & 9위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 핀카 리브레 핑크 부르봉 내추럴 2026",
+   "url": "globe.html#NI/segovia/43",
+   "about": "농장 핀카 리브레 Finca Libre · 핑크 부르봉 Pink Bourbon · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "핀카 리브레 Finca Libre",
+    "서필훈 Pil Hoon Seu",
+    "누에바 세고비아, 모손테 Mozonte, Nueva Segovia",
+    "핑크 부르봉 Pink Bourbon",
+    "내추럴 Natural 수상경력 : 2026년 니카라과 CoE 워시드 부문 2위 & 내추럴 부문 14위, 2024년 니카라과 CoE 3위 & 9위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "디카페인 에티오피아 시다모 벤사 두바",
+   "url": "globe.html#ET/sidama/44",
+   "about": "가공소 두바 워싱 스테이션 Duba Washing Station · 74110, 74112 · 워시드 & 마운틴워터 디카페인 Washed & Mountain Water Decaf · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "벤사 지역 소농들 Besna Smallholders",
+    "두바 워싱 스테이션 Duba Washing Station",
+    "시다모, 벤사 Bensa, Sidamo",
+    "74110, 74112",
+    "워시드 & 마운틴워터 디카페인 Washed & Mountain Water Decaf",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "디카페인 에티오피아 시다모 벤사 스몰 프로듀서 내추럴",
+   "url": "globe.html#ET/sidama/45",
+   "about": "74110, 74112 · 내추럴 & 마운틴워터 디카페인 Natural & Mountain Water Decaf · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "베켈레 벨라이초, 타데세 욘카, 니구세 나레 등 Bekele Belaycho, Tadesse Yonka, Nigusse Nare",
+    "시다모, 벤사 Bensa, Sidamo",
+    "74110, 74112",
+    "내추럴 & 마운틴워터 디카페인 Natural & Mountain Water Decaf",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "디카페인 콜롬비아 나리뇨 엘 타블론",
+   "url": "globe.html#CO/narino/46",
+   "about": "카투라, 카스티요 Caturra, Castillo · 워시드 & 워터EA 디카페인 Washed & Water-EA Decaf · 커피리브레에서 판매",
+   "words": [
+    "콜롬비아",
+    "나리뇨",
+    "엘 타블론 데 고메스 지역 소농 Small Holders of El Tablon de Gomez",
+    "나리뇨, 엘 타블론 데 고메스 El Tablon de Gomez, Narino",
+    "카투라, 카스티요 Caturra, Castillo",
+    "워시드 & 워터EA 디카페인 Washed & Water-EA Decaf",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 무지나 2026",
+   "url": "globe.html#RW/kamonyi/47",
+   "about": "가공소 무지나 Mugina · 부르봉 Bourbon · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "르완다",
+    "카모니 (무지나)",
+    "무지나 지역 소농들 Mugina Smallholders",
+    "무지나 Mugina",
+    "무지나, 카모니 Kamonyi, Mugina",
+    "부르봉 Bourbon",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 부산제 2026",
+   "url": "globe.html#RW/nyaruguru/48",
+   "about": "가공소 부산제 Busanze · 부르봉 Bourbon · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "르완다",
+    "냐루구루 (부산제)",
+    "부산제 Busanze",
+    "부산제, 냐루구루 Nyaruguru, Busanze",
+    "부르봉 Bourbon",
+    "워시드 Washed 수상경력 : 2018년 CoE 7위 2018 CoE 7th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 부산제 내추럴 2026",
+   "url": "globe.html#RW/nyaruguru/49",
+   "about": "가공소 부산제 Busanze · 부르봉 Bourbon · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "르완다",
+    "냐루구루 (부산제)",
+    "부산제 Busanze",
+    "부산제, 냐루구루 Nyaruguru, Busanze",
+    "부르봉 Bourbon",
+    "내추럴 Natural 수상경력 : 2018년 CoE 7위 2018 CoE 7th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 따꼰 엑셀사 무산소 내추럴",
+   "url": "globe.html#VN/quangtri/50",
+   "about": "엑셀사 Excelsa · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "따꼰 Takon",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 본 프엉 엑셀사 무산소 내추럴",
+   "url": "globe.html#VN/quangtri/51",
+   "about": "엑셀사 Excelsa · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "본 프엉 협동 조합 HTX Bon Phuong",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 응우옌 반 꾸에 엑셀사 무산소 허니",
+   "url": "globe.html#VN/quangtri/52",
+   "about": "엑셀사 Excelsa · 무산소 허니 Anaerobic Honey · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "응우옌 반 꾸에 Nguyên Văn Quê",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 허니 Anaerobic Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 캄 모 CLC 엑셀사 무산소 내추럴",
+   "url": "globe.html#VN/quangtri/53",
+   "about": "농장 캄모 Khâm Mơ · 엑셀사 Excelsa · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "캄모 Khâm Mơ",
+    "레 티 머 Lê Thị Mơ",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 캄 모 엑셀사 무산소 내추럴",
+   "url": "globe.html#VN/quangtri/54",
+   "about": "농장 캄모 Khâm Mơ · 엑셀사 Excelsa · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "캄모 Khâm Mơ",
+    "레 티 머 Lê Thị Mơ",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 푼 엑셀사 무산소 내추럴",
+   "url": "globe.html#VN/quangtri/55",
+   "about": "엑셀사 Excelsa · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "베트남",
+    "꽝찌 (흐엉풍)",
+    "푼 Pun",
+    "꽝찌, 흐엉풍 Hướng Phùng, Quảng Trị",
+    "엑셀사 Excelsa",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 세하도 내추럴 리브레 셀렉션",
+   "url": "globe.html#BR/cerrado/56",
+   "about": "문도 노보, 카투아이 Mundo Novo, Catuai · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "세하도 지역 소농들 Cerrado Smallholders",
+    "세하도 미네이루 Cerrado Mineiro",
+    "문도 노보, 카투아이 Mundo Novo, Catuai",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 술 데 미나스 내추럴 리브레 셀렉션",
+   "url": "globe.html#BR/sulminas/57",
+   "about": "문도 노보, 카투아이 Mundo Novo, Catuai · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "브라질",
+    "술 데 미나스",
+    "미나스 지역 소농들 Minas Smallholders",
+    "사우스 오브 미나스 South of Minas",
+    "문도 노보, 카투아이 Mundo Novo, Catuai",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 우라가 펠레케 젬베루 내추럴 2026",
+   "url": "globe.html#ET/guji/58",
+   "about": "가공소 펠레케 젬베루 Feleke Jemberu · 에티오피아 토착종 Ethiopian Heirloom · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "지역 소농 250명 250 Smallholder Producers",
+    "펠레케 젬베루 Feleke Jemberu",
+    "구지, 우라가 Uraga, Guji",
+    "에티오피아 토착종 Ethiopian Heirloom",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 넨세보 타데세 데기페 내추럴 2026",
+   "url": "globe.html#ET/westarsi/59",
+   "about": "가공소 타데세 데기페 Tadesse Degife · 에티오피아 토착종, 74110, 74112 Ethiopian Landraces, 74110, 74112 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "웨스트 아르시 (넨세보)",
+    "지역 소농 284명 284 Smallholders",
+    "타데세 데기페 Tadesse Degife",
+    "오로미아, 웨스트 아르시, 넨세보 Nensebo, West Arsi, Oromia",
+    "에티오피아 토착종, 74110, 74112 Ethiopian Landraces, 74110, 74112",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 리무 보토 레사드 아바불구 내추럴 2026",
+   "url": "globe.html#ET/jimma/60",
+   "about": "74110, 74112 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "짐마·리무",
+    "레사드 아바불구 Reshad Ababulgu",
+    "리무, 곰마, 보토 Boto, Gomma, Limu",
+    "74110, 74112",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 리무 보토 압두레흐만 내추럴 2026",
+   "url": "globe.html#ET/jimma/61",
+   "about": "74110, 74112, 74165 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "짐마·리무",
+    "압두레흐만 Abdurehaman",
+    "리무, 곰마, 보토 Boto, Gomma, Limu",
+    "74110, 74112, 74165",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 리무 순투 내추럴 리브레 셀렉션 2026",
+   "url": "globe.html#ET/jimma/62",
+   "about": "74110, 74165 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "짐마·리무",
+    "데레제 아페워르크 Dereje Afewerk",
+    "짐마, 리무, 순투 Suntu, Limu, Jimma",
+    "74110, 74165",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 리무 아보 후세인 내추럴 2026",
+   "url": "globe.html#ET/jimma/63",
+   "about": "74110, 에티오피아 재래종 Ethiopian Heirloom · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "짐마·리무",
+    "아보 후세인 Farm Abo Hussein",
+    "짐마, 고마, 베데이 Bedeyi, Gomma, Jimma",
+    "74110, 에티오피아 재래종 Ethiopian Heirloom",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 벤치 마지 게샤 2026",
+   "url": "globe.html#ET/benchmaji/64",
+   "about": "게샤 Gesha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "벤치 마지",
+    "벤치마지 지역 소농들 Smallholder farmers in the Bench Maji region",
+    "게샤, 벤치 마지, SNNPR SNNPR, Bench Maji, Gesha",
+    "게샤 Gesha",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 벤사 무라고 베켈레 카차라 내추럴 2026",
+   "url": "globe.html#ET/sidama/65",
+   "about": "74158, 74112, 74110 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "베켈레 카차라 Bekele Kachara",
+    "시다모, 벤사, 무라고 Murago, Bensa, Sidamo",
+    "74158, 74112, 74110",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 벤사 샨타 멜레세 내추럴 2026",
+   "url": "globe.html#ET/sidama/66",
+   "about": "74158, 74110 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "멜레세 월데 Melese Wolde",
+    "시다모, 벤사, 샨타 Shanta, Bensa, Sidama",
+    "74158, 74110",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 벤사 아르베고나 타데세 욘카 내추럴 2026",
+   "url": "globe.html#ET/sidama/67",
+   "about": "74158, 74119 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "타데세 욘카 Tadesse Yonka",
+    "시다모, 벤사, 아르베고나, 게메초 Gemecho, Arbegona, Bensa, Sidamo",
+    "74158, 74119",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 치리 호라 엘라 타페세 내추럴 2026",
+   "url": "globe.html#ET/sidama/68",
+   "about": "74110, 74112 · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "타페세 Tafese",
+    "시다마, 치리, 호라 엘라 Hora Ela, Chiri, Sidama",
+    "74110, 74112",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 코체레 다니초 2026",
+   "url": "globe.html#ET/yirgacheffe/69",
+   "about": "에티오피아 토착종, 74110, 74112, 74158 Heirloom Ethiopian, 74110, 74112, 74158 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "다니초 무케레 Danicho Mukere",
+    "예가체프, 코체레, 하마 Hama, Kochere, Yirgacheffe",
+    "에티오피아 토착종, 74110, 74112, 74158 Heirloom Ethiopian, 74110, 74112, 74158",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 할로 베리티 키다네 내추럴 2026",
+   "url": "globe.html#ET/yirgacheffe/70",
+   "about": "74110, 쿠루메 74110, Kurume · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "아디수 키다네 Addisu Kidane",
+    "예가체프, 할로 베리티 Halo Beriti, Yirgacheffe",
+    "74110, 쿠루메 74110, Kurume",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 카파 비타 2026",
+   "url": "globe.html#ET/kaffa/71",
+   "about": "농장 비타 Bita · 74110, 74165 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "에티오피아",
+    "카파",
+    "비타 Bita",
+    "카파 지역 소농들 Smallholder farmers in Kaffa",
+    "SWPR, 카파 Kaffa, SWPR",
+    "74110, 74165",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 산타 로사 파카마라 2026",
+   "url": "globe.html#SV/chalatenango/72",
+   "about": "농장 산타 로사 Santa Rosa · 파카마라 Pacamara · 커피리브레에서 판매",
+   "words": [
+    "엘살바도르",
+    "찰라테낭고",
+    "산타 로사 Santa Rosa",
+    "호르헤 라울 리베라 Jorge Raul Rivera",
+    "찰라테낭고, 산 이그나시오 San Ignacio, Chalatenango",
+    "파카마라 Pacamara",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 산타 로사 파카마라 무산소 허니 2026",
+   "url": "globe.html#SV/chalatenango/73",
+   "about": "농장 산타 로사 Santa Rosa · 파카마라 Pacamara · 커피리브레에서 판매",
+   "words": [
+    "엘살바도르",
+    "찰라테낭고",
+    "산타 로사 Santa Rosa",
+    "호르헤 라울 리베라 Jorge Raul Rivera",
+    "찰라테낭고, 산 이그나시오 San Ignacio, Chalatenango",
+    "파카마라 Pacamara",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 둘세 놈브레 데 헤수스 마리사벨 시그니처 무산소 워시드 2026",
+   "url": "globe.html#HN/lapaz/74",
+   "about": "카투아이 Catuai · 무산소 워시드 Anaerobic Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "마리사벨 까바예로 가르시아 Marysabel Caballero Garcia",
+    "라 파스, 치나클라 Chinacla, La Paz",
+    "카투아이 Catuai",
+    "무산소 워시드 Anaerobic Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 디아만테 게이샤 2026",
+   "url": "globe.html#HN/intibuca/75",
+   "about": "농장 디아만테 Diamante · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "인티부카",
+    "디아만테 Diamante",
+    "프란시스코 알바라도 Francisco Alvarado",
+    "인티부카, 마사구아라, 포소 네그로 Pozo Negro, Masaguara, Intibuca",
+    "게이샤 Geisha",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 라 라데라 게이샤 2026",
+   "url": "globe.html#HN/intibuca/76",
+   "about": "농장 라 라데라 La Ladera · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "인티부카",
+    "라 라데라 La Ladera",
+    "에르난 고메스 이스라엘 라미레스 Hernan Gomez Israel Ramirez",
+    "인티부카, 마사구아라, 포소 네그로 Pozo Negro, Masaguara, Intibuca",
+    "게이샤 Geisha",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 라 빅토리아 게이샤 2026",
+   "url": "globe.html#HN/comayagua/77",
+   "about": "농장 라 빅토리아 La Victoria · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "코마야구아",
+    "라 빅토리아 La Victoria",
+    "호세 안토니오 라미레스 Jose Antonio Ramirez",
+    "코마야구아, 셀과파, 산 미겔 San Miguel, Selguapa, Comayagua",
+    "게이샤 Geisha",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 레나시미엔토 파라이네마 2026",
+   "url": "globe.html#HN/elparaiso/78",
+   "about": "농장 레나시미엔토 Renacimiento · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "레나시미엔토 Renacimiento",
+    "마르티르 헤오바니 부스티요 바스케스 Martir Jeovany Bustillo Vasquez",
+    "엘 파라이소, 트로헤스, 플라네스 Planes, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 레예스 2026",
+   "url": "globe.html#HN/intibuca/79",
+   "about": "농장 레예스 Reyes · 카투아이 Catuai · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "인티부카",
+    "레예스 Reyes",
+    "안드레스 레예스 Andres Reyes",
+    "인티부카, 마사구아라, 포소 네그로 Pozo Negro, Masaguara, Intibuca",
+    "카투아이 Catuai",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 마리사벨 블렌드 2026",
+   "url": "globe.html#HN/lapaz/80",
+   "about": "카투아이 Catuai · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "마리사벨 까바예로 가르시아 Marysabel Caballero Garcia",
+    "라 파스, 치나클라 Chinacla, La Paz",
+    "카투아이 Catuai",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 모나르카 2026",
+   "url": "globe.html#HN/lapaz/81",
+   "about": "농장 모나르카 Monarca · IH 90 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "모나르카 Monarca",
+    "호세 산토스 로페스 Jose Santos Lopez",
+    "라 파스, 산티아고 데 푸링글라, 차기테스 Chaguites, Santiago de Puringla, La Paz",
+    "IH 90",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 몬테시요스 2026",
+   "url": "globe.html#HN/intibuca/82",
+   "about": "농장 몬테시요스 Montecillos · 부르봉 Bourbon · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "인티부카",
+    "몬테시요스 Montecillos",
+    "윌머르 알렉시스 그라우 Wilmer Alexis Grau",
+    "인티부카, 마사구아라, 포소 네그로 Pozo Negro, Masaguara, Intibuca",
+    "부르봉 Bourbon",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 바냐데로스 게이샤 2026",
+   "url": "globe.html#HN/lapaz/83",
+   "about": "농장 바냐데로스 Bañaderos · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "바냐데로스 Bañaderos",
+    "오틸리오 에르난데스 Hotilio Hernandez",
+    "라 파스, 산티아고 데 푸링글라, 바냐데로스 Bañaderos, Santiago de Puringla, La Paz",
+    "게이샤 Geisha",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 10위 아로마 레알 2026",
+   "url": "globe.html#HN/elparaiso/84",
+   "about": "농장 아로마 레알 Aroma Real · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "아로마 레알 Aroma Real",
+    "빅토르 안드레스 바야다레스 마르티네스 Victor Andres Valladares Martinez",
+    "엘 파라이소, 기노페 Guinope, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 11위 엘 트리앙굴로 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/85",
+   "about": "농장 엘 트리앙굴로 El Triangulo · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 트리앙굴로 El Triangulo",
+    "산토스 피 레나 부스티요 라모스 Santos Fi Lena Bustillo Ramos",
+    "엘 파라이소, 트로헤스, 로스 플라네스 Los Planes, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 12위 라 벤디시온 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/86",
+   "about": "농장 라 벤디시온 La Bendicion · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "라 벤디시온 La Bendicion",
+    "센디 다비드 마타모로스 토레스 Zendy David Matamoros Torres",
+    "엘 파라이소, 모로셀리, 오야 그란데 Hoya Grande, Moroceli, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 13위 엘 로블레달 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/87",
+   "about": "농장 엘 로블레달 El Robledal · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 로블레달 El Robledal",
+    "로사 알비나 에스피날 바야다레스 Rosa Alvina Espinal Valladares",
+    "엘 파라이소, 기노페, 디키담바스 Diquidambas, Guinope, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 15위 엘 시루엘로 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/88",
+   "about": "농장 엘 시루엘로 El Ciruelo · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 시루엘로 El Ciruelo",
+    "페드로 호세 히메네스 마라디아가 Pedro Jose Jimenez Maradiaga",
+    "엘 파라이소, 트로헤스, 로스 플라네스 Los Planes, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 1위 라스 싱코 에르마나스 2026",
+   "url": "globe.html#HN/elparaiso/89",
+   "about": "농장 라스 싱코 에르마나스 Las 5 Hermanas · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "라스 싱코 에르마나스 Las 5 Hermanas",
+    "모이세스 멘도사 곤살레스 Moises Mendoza Gonzalez",
+    "엘 파라이소, 단리, 라 프리마베라 La Primavera, Danli, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 2위 엘 라우렐 2026",
+   "url": "globe.html#HN/elparaiso/90",
+   "about": "농장 엘 라우렐 El Laurel · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 라우렐 El Laurel",
+    "오스카르 다니엘 라미레스 차베스 Oscar Daniel Ramirez Chavez",
+    "엘 파라이소, 단리, 라스 델리시아스 Las Delicias, Danli, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed 수상경력 : 2026년 CoE 파라이네마 부문 6위, 2025년 CoE 파라이네마 부문 2위&6위 2026 CoE Parainema Category 6th, 2025 CoE Parainema Category 2nd&6th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 3위 엘 피냘 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/91",
+   "about": "농장 엘 피냘 El Piñal · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 피냘 El Piñal",
+    "글렌다 카리나 에르난데스 Glenda Karina Hernandez",
+    "엘 파라이소, 트로헤스, 로스 플라네스 Los Planes, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 4위 라 몬타니타 2026",
+   "url": "globe.html#HN/elparaiso/92",
+   "about": "농장 라 몬타니타 La Montañita · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "라 몬타니타 La Montañita",
+    "올만 노에 아마도르 곤살레스 Olman Noe Amador Gonzales",
+    "엘 파라이소, 단리, 비야 리카 Villa Rica, Danli, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 6위 라 푸엔테 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/93",
+   "about": "농장 라 푸엔테 La Fuente · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "라 푸엔테 La Fuente",
+    "델비스 다마리스 에르난데스 바스케스 Delvis Damaris Hernandez Vasquez",
+    "엘 파라이소, 트로헤스, 로스 플라네스 Los Planes, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 7위 산타 엘리사 내추럴 2026",
+   "url": "globe.html#HN/elparaiso/94",
+   "about": "농장 산타 엘리사 Santa Elisa · 파라이네마 Parainema · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "산타 엘리사 Santa Elisa",
+    "예세니아 야밀레트 마타모로스 파디야 Yesenia Yamilet Matamoros Padilla",
+    "엘 파라이소, 모로셀리, 오야 그란데 Hoya Grande, Moroceli, El Paraiso",
+    "파라이네마 Parainema",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 베스트 파라이네마 8위 파밀리아 세리토스 2026",
+   "url": "globe.html#HN/elparaiso/95",
+   "about": "농장 파밀리아 세리토스 Familia Cerritos · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "파밀리아 세리토스 Familia Cerritos",
+    "넬손 오마르 세리토스 리라 Nelson Omar Cerritos Lira",
+    "엘 파라이소, 단리, 산 루이스 엘 아길라 San Luis El Aguila, Danli, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엔트레 카미노스 티피카 내추럴 2026",
+   "url": "globe.html#HN/lapaz/96",
+   "about": "농장 엔트레 카미노스 Entre Caminos · 티피카 Typica · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "엔트레 카미노스 Entre Caminos",
+    "페르난도 콘트레라스 Fernando Contreras",
+    "라 파스, 마르칼라, 과스쿠푸스카 Guascupuzca, Marcala, La Paz",
+    "티피카 Typica",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엘 리몬 2026",
+   "url": "globe.html#HN/lapaz/97",
+   "about": "농장 엘 리몬 El Limon · IH 90 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "엘 리몬 El Limon",
+    "칸디도 말도나도 Candido Maldonado",
+    "라 파스, 산티아고 데 푸링글라, 과스폴롤로 Guaspololo, Santiago de Puringla, La Paz",
+    "IH 90",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엘 사나테 2026",
+   "url": "globe.html#HN/lempira/98",
+   "about": "농장 엘 사나테 El Zanate · 파카스 Pacas · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "렘피라",
+    "엘 사나테 El Zanate",
+    "오스카르 고셀린 Oscar Gosselin",
+    "렘피라, 산 세바스티안, 아구아 프리아 Agua Fria, San Sebastian, Lempira",
+    "파카스 Pacas",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엘 사포테 게이샤 2026",
+   "url": "globe.html#HN/intibuca/99",
+   "about": "농장 엘 사포테 El Zapote · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "인티부카",
+    "엘 사포테 El Zapote",
+    "윌메르 그라우 Wilmer Grau",
+    "인티부카, 마사구아라, 포소 네그로 Pozo Negro, Masaguara, Intibuca",
+    "게이샤 Geisha",
+    "워시드 Washed 수상경력 : 2026년 CoE 엑소틱 부문 7위, 2024년 CoE 12위, 2023년 CoE 4위 2026 CoE Exotic 7th, 2024 CoE 12th, 2023 CoE 4th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엘 파이사헤 파카마라 2026",
+   "url": "globe.html#HN/comayagua/100",
+   "about": "농장 엘 파이사헤 El Paisaje · 파카마라 Pacamara · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "코마야구아",
+    "엘 파이사헤 El Paisaje",
+    "올린 로메로 Orlin Romero",
+    "코마야구아, 라스 보티하스 Las Botijas, Comayagua",
+    "파카마라 Pacamara",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 세하도 파인컵 NY2/3 Scr 14/16 내츄럴",
+   "url": "globe.html#BR/cerrado/101",
+   "about": "Mundo Novo, Bourbon, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Cerrado, Minas Gerais",
+    "Mundo Novo, Bourbon, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 모지아나 파인컵 NY2/3 Scr 14/16 내츄럴",
+   "url": "globe.html#BR/mogiana/102",
+   "about": "Mundo Novo, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "모지아나",
+    "Mogiana, Sao Paulo, Minas Gerais",
+    "Mundo Novo, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 산토스 파인컵 NY2 Scr 17/18 내츄럴",
+   "url": "globe.html#BR/-/103",
+   "about": "Mundo Novo, Icatu, Bourbon, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "Santos, Sao Paulo",
+    "Mundo Novo, Icatu, Bourbon, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 세하도 파인컵 NY2 Scr 17/18 내츄럴",
+   "url": "globe.html#BR/cerrado/104",
+   "about": "Mundo Novo, Bourbon, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Cerrado, Minas Gerais",
+    "Mundo Novo, Bourbon, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 모지아나 파인컵 NY2 Scr 17/18 내츄럴",
+   "url": "globe.html#BR/mogiana/105",
+   "about": "Mundo Novo, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "모지아나",
+    "Mogiana, Sao Paulo, Minas Gerais",
+    "Mundo Novo, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 SHG EP 워시드",
+   "url": "globe.html#HN/lapaz/106",
+   "about": "Caturra, Catuai, Bourbon, Pacas · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "La Paz, Marcala",
+    "Caturra, Catuai, Bourbon, Pacas",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 후일라 엑셀소 워시드",
+   "url": "globe.html#CO/huila/107",
+   "about": "Typica, Caturra, Colombian · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Huila",
+    "Typica, Caturra, Colombian",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 후일라 수프리모 워시드",
+   "url": "globe.html#CO/huila/108",
+   "about": "Typica, Caturra, Colombian · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Huila",
+    "Typica, Caturra, Colombian",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 메델린 수프리모 워시드",
+   "url": "globe.html#CO/antioquia/109",
+   "about": "Typica, Caturra, Colombian · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "안티오키아",
+    "Medellin, Antioquia",
+    "Typica, Caturra, Colombian",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 나리뇨 수프리모 워시드",
+   "url": "globe.html#CO/narino/110",
+   "about": "Typica, Caturra, Castillo · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "나리뇨",
+    "Narino",
+    "Typica, Caturra, Castillo",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 포파얀 수프리모 워시드",
+   "url": "globe.html#CO/cauca/111",
+   "about": "Castillo, Caturra, Colombian · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "카우카",
+    "Popayan, Cauca",
+    "Castillo, Caturra, Colombian",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 포파얀 라파엘 스페셜 리저브 워시드",
+   "url": "globe.html#CO/cauca/112",
+   "about": "Typica, Castillo, Caturra, Colombian · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "카우카",
+    "Popayan, Cauca",
+    "Typica, Castillo, Caturra, Colombian",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 '샤스타' SHG EP 워시드",
+   "url": "globe.html#SV/apaneca/113",
+   "about": "Bourbon, Pacas, Pacamara, Caturra & Catuai · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "엘살바도르",
+    "아파네카·일라마테펙",
+    "Apaneca-ilamatepec, Tecapa-chichontepec Cacahuatique",
+    "Bourbon, Pacas, Pacamara, Caturra & Catuai",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 따라쥬 파스토라 SHB EP 워시드",
+   "url": "globe.html#CR/lossantos/114",
+   "about": "Caturra, Catuai · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "Tarrazu",
+    "Caturra, Catuai",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 파젠다 산타 로사 옐로우 카투아이 펄프드 내츄럴",
+   "url": "globe.html#BR/mantiqueira/115",
+   "about": "Yellow Catuai · Pulped Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "만치케이라",
+    "Mantiqueira de Minas, Minas Gerais",
+    "Yellow Catuai",
+    "Pulped Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 옐로우 버번 스페셜 리저브 펄프드 내츄럴",
+   "url": "globe.html#BR/cerrado/116",
+   "about": "Yellow Bourbon · Pulped Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Cerrado, Sul de Minas",
+    "Yellow Bourbon",
+    "Pulped Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 내츄럴 EA ±99% 디카페인",
+   "url": "globe.html#BR/-/117",
+   "about": "Mundo Novo, Bourbon, Catuai · Natural EA Decaf · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "Bremen Germany",
+    "Mundo Novo, Bourbon, Catuai",
+    "Natural EA Decaf",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 '티라' 스페셜 리저브 허니 프로세스",
+   "url": "globe.html#CR/lossantos/118",
+   "about": "Caturra, Catuai · Honey · 소펙스코리아에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "Tirra, Tarrazu",
+    "Caturra, Catuai",
+    "Honey",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 엑셀소 워시드 슈가케인 EA ±99% 디카페인",
+   "url": "globe.html#CO/huila/119",
+   "about": "Typica, Caturra, Castillo, Colombian · Washed EA Sugarcane Decaf · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Huila",
+    "Typica, Caturra, Castillo, Colombian",
+    "Washed EA Sugarcane Decaf",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 '티라' 스페셜 리저브 내츄럴",
+   "url": "globe.html#CR/lossantos/120",
+   "about": "Caturra, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "Tirra, Tarrazu",
+    "Caturra, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 산타 모니카 카투라 무산소 내츄럴",
+   "url": "globe.html#CO/quindio/121",
+   "about": "Caturra · Anaerobic Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Santa Monica, Quindio",
+    "Caturra",
+    "Anaerobic Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 카사 네그라 치로소 무산소 내츄럴",
+   "url": "globe.html#CO/quindio/122",
+   "about": "Chiroso · Anaerobic Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Casa Negra, Quindio",
+    "Chiroso",
+    "Anaerobic Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 글로리에타 카스틸로 블랙베리 브라이트 워시드",
+   "url": "globe.html#CO/quindio/123",
+   "about": "Castillo · Blackberry Bright Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Glorieta, Quindio",
+    "Castillo",
+    "Blackberry Bright Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카우카 파티오 보니또 티피카 워시드",
+   "url": "globe.html#CO/cauca/124",
+   "about": "Typica · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "카우카",
+    "Patio Bonito, Cauca",
+    "Typica",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카우카 파티오 보니또 우시우시 무산소 워시드",
+   "url": "globe.html#CO/cauca/125",
+   "about": "Wush Wush · Anaerobic Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "카우카",
+    "Patio Bonito, Cauca",
+    "Wush Wush",
+    "Anaerobic Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 보케테 '라 에스메랄다' 게이샤 100% 프라이빗 컬렉션 내츄럴",
+   "url": "globe.html#PA/boquete/126",
+   "about": "Geisha · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "El Velo, Hacienda La Esmeralda, Boquete",
+    "Geisha",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 세하도 피베리 파인컵 Scr 10/11 내츄럴",
+   "url": "globe.html#BR/cerrado/127",
+   "about": "Mundo Novo, Bourbon, Catuai · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "Cerrado, Minas Gerais",
+    "Mundo Novo, Bourbon, Catuai",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 지노테가 SHG EP 워시드",
+   "url": "globe.html#NI/jinotega/128",
+   "about": "Typica, Bourbon, Caturra · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "니카라과",
+    "히노테가",
+    "Jinotega",
+    "Typica, Bourbon, Caturra",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 핀카 '엘 피나르 드 산티아고' 버번 100% SHG",
+   "url": "globe.html#SV/lalibertad/129",
+   "about": "Bourbon · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "엘살바도르",
+    "라리베르타드",
+    "El Pinar de Santiago, La Libertad",
+    "Bourbon",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 보케테 팔미라 SHB EP 워시드",
+   "url": "globe.html#PA/boquete/130",
+   "about": "Catuai · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "Palmyra, Boquete",
+    "Catuai",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "니카라과 세고비아 SHG EP 워시드",
+   "url": "globe.html#NI/segovia/131",
+   "about": "Typica, Bourbon, Caturra · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "니카라과",
+    "누에바 세고비아",
+    "Segovia",
+    "Typica, Bourbon, Caturra",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 핀카 '라 콘코르디아' 버번 100% SHG",
+   "url": "globe.html#SV/lalibertad/132",
+   "about": "Bourbon · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "엘살바도르",
+    "라리베르타드",
+    "La Concordia, La Libertad",
+    "Bourbon",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "멕시코 치아파스 SHG EP",
+   "url": "globe.html#MX/chiapas/133",
+   "about": "Caturra, Catuai, Bourbon, Typica · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "멕시코",
+    "치아파스",
+    "Soconusco Chiapas",
+    "Caturra, Catuai, Bourbon, Typica",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 카사 네그라 파파요 내츄럴",
+   "url": "globe.html#CO/quindio/134",
+   "about": "Papayo · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Casa Negra, Quindio",
+    "Papayo",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 빌라라조 핑크버번 EF2 워시드",
+   "url": "globe.html#CO/quindio/135",
+   "about": "Pink Bourbon · EF2 Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Villarazo, Quindio",
+    "Pink Bourbon",
+    "EF2 Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 글로리에타 카스틸로 패션후르츠 허니 프로세스",
+   "url": "globe.html#CO/quindio/136",
+   "about": "Castillo · Passion Fruit Honey · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Glorieta, Quindio",
+    "Castillo",
+    "Passion Fruit Honey",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 글로리에타 카스틸로 피치 워시드",
+   "url": "globe.html#CO/quindio/137",
+   "about": "Castillo · Peach Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Glorieta, Quindio",
+    "Castillo",
+    "Peach Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 빌라 베투리아 핑크버번 내츄럴",
+   "url": "globe.html#CO/quindio/138",
+   "about": "Pink Bourbon · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Villa Betulia, Quindio",
+    "Pink Bourbon",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 파라이소 카스틸로 럼에이즈드 내츄럴",
+   "url": "globe.html#CO/quindio/139",
+   "about": "Castillo · Rum Aged Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "Paraiso, Quindio",
+    "Castillo",
+    "Rum Aged Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 디비사 게샤 CM 내츄럴",
+   "url": "globe.html#CO/quindio/140",
+   "about": "Gesha · CM Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Divisa, Quindio",
+    "Gesha",
+    "CM Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 보케테 '라 에스메랄다' 게이샤 100% 프라이빗 컬렉션 워시드",
+   "url": "globe.html#PA/boquete/141",
+   "about": "Geisha · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "El Velo, Hacienda La Esmeralda, Boquete",
+    "Geisha",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 글로리에타 카스틸로 리치 워시드",
+   "url": "globe.html#CO/quindio/142",
+   "about": "Castillo · Lychee Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Glorieta, Quindio",
+    "Castillo",
+    "Lychee Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "엘살바도르 솔라 버번 100% SHG Plus 허니 프로세스",
+   "url": "globe.html#SV/lalibertad/143",
+   "about": "Bourbon · Honey · 소펙스코리아에서 판매",
+   "words": [
+    "엘살바도르",
+    "라리베르타드",
+    "La Libertad",
+    "Bourbon",
+    "Honey",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 퀸디오 라 글로리에타 카스틸로 스트로베리 워시드",
+   "url": "globe.html#CO/quindio/144",
+   "about": "Castillo · Strawberry Washed · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "킨디오",
+    "La Glorieta, Quindio",
+    "Castillo",
+    "Strawberry Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 후일라 세투스 시드라 EF2 내츄럴",
+   "url": "globe.html#CO/huila/145",
+   "about": "Sidra · EF2 Natural · 소펙스코리아에서 판매",
+   "words": [
+    "콜롬비아",
+    "우일라",
+    "Satus, Huila",
+    "Sidra",
+    "EF2 Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 레켐티 G5 내츄럴",
+   "url": "globe.html#ET/lekempti/146",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "레켐티 (네켐테)",
+    "Lekempti",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 레켐티 G4 내츄럴",
+   "url": "globe.html#ET/lekempti/147",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "레켐티 (네켐테)",
+    "Lekempti",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 G4 내츄럴",
+   "url": "globe.html#ET/sidama/148",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "Sidamo",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 G4 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/149",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 키암부 AA 워시드",
+   "url": "globe.html#KE/kiambu/150",
+   "about": "SL28, SL34, Ruiru11 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "케냐",
+    "키암부",
+    "Kiambu",
+    "SL28, SL34, Ruiru11",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '코체레' G3 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/151",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 G2 워시드",
+   "url": "globe.html#ET/yirgacheffe/152",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 내츄럴 EA ±99% 디카페인",
+   "url": "globe.html#ET/-/153",
+   "about": "Mixed Heirloom · Natural EA Decaf · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "Bremen Germany",
+    "Mixed Heirloom",
+    "Natural EA Decaf",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '콩가' G1 워시드",
+   "url": "globe.html#ET/yirgacheffe/154",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '게뎁' G1 워시드",
+   "url": "globe.html#ET/yirgacheffe/155",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeb Woreda, Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '첼바' G1 워시드",
+   "url": "globe.html#ET/yirgacheffe/156",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 '무바릭' G1 내츄럴",
+   "url": "globe.html#ET/guji/157",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "West Guji, Oromia",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 '무바릭' G1 워시드",
+   "url": "globe.html#ET/guji/158",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "West Guji, Oromia",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '아리차' G1 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/159",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 함벨라 딤투 G1 내츄럴",
+   "url": "globe.html#ET/guji/160",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "Hambela, West Guji, Oromia",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '코케' G1 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/161",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 G1 무산소 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/162",
+   "about": "Mixed Heirloom · Anaerobic Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Anaerobic Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 벤치 마지 게샤 G1 무산소 내츄럴",
+   "url": "globe.html#ET/benchmaji/163",
+   "about": "Gori Gesha, Gesha 1931 · Anaerobic Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "벤치 마지",
+    "Bench Maji, Omo",
+    "Gori Gesha, Gesha 1931",
+    "Anaerobic Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "우간다 로부스타 내츄럴",
+   "url": "globe.html#UG/bugisu/164",
+   "about": "Robusta · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "우간다",
+    "부기수 (엘곤산)",
+    "Bugisu",
+    "Robusta",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 인조부 버번 풀리 워시드",
+   "url": "globe.html#RW/-/165",
+   "about": "Bourbon, Typica · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "르완다",
+    "Kigali",
+    "Bourbon, Typica",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '코체레' G2 워시드",
+   "url": "globe.html#ET/yirgacheffe/166",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 시다모 G2 워시드",
+   "url": "globe.html#ET/sidama/167",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "Sidamo",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 키린야가 AA Plus 워시드",
+   "url": "globe.html#KE/kirinyaga/168",
+   "about": "SL28, SL34, Ruiru11 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "케냐",
+    "키리냐가",
+    "Kirinyaga",
+    "SL28, SL34, Ruiru11",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "우간다 부기수 AA 워시드",
+   "url": "globe.html#UG/bugisu/169",
+   "about": "Typica, Kent SL14, SL28 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "우간다",
+    "부기수 (엘곤산)",
+    "Bugisu",
+    "Typica, Kent SL14, SL28",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '아리차' G1 워시드",
+   "url": "globe.html#ET/yirgacheffe/170",
+   "about": "Mixed Heirloom · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 '기토키' 버번 무산소 내츄럴 100시간",
+   "url": "globe.html#RW/gatsibo/171",
+   "about": "Red Bourbon · Anaerobic Natural 100HRS · 소펙스코리아에서 판매",
+   "words": [
+    "르완다",
+    "가치보 (기토키)",
+    "Gatsibo, Gitoki CWS",
+    "Red Bourbon",
+    "Anaerobic Natural 100HRS",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '게뎁' G1 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/172",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeb Woreda, Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 겔레나 게샤 G1 내츄럴 스페셜 리저브",
+   "url": "globe.html#ET/guji/173",
+   "about": "Gesha, Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "Gelana Woreda, West Guji, Oromia",
+    "Gesha, Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 '첼바' G1 내츄럴",
+   "url": "globe.html#ET/yirgacheffe/174",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "Gedeo, Yirgacheffe",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "부룬디 '무잉가' 버번 무산소 내츄럴 100시간",
+   "url": "globe.html#BI/ngozi/175",
+   "about": "Red Bourbon · Anaerobic Natural 100HRS · 소펙스코리아에서 판매",
+   "words": [
+    "부룬디",
+    "은고지",
+    "Ngozi, Muyinga CWS",
+    "Red Bourbon",
+    "Anaerobic Natural 100HRS",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "탄자니아 모시 노스 피베리 FAQ",
+   "url": "globe.html#TZ/kilimanjaro/176",
+   "about": "Bourbon, Kent · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "탄자니아",
+    "킬리만자로 (모시)",
+    "Moshi",
+    "Bourbon, Kent",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "탄자니아 킬리만자로 클래식 AA",
+   "url": "globe.html#TZ/kilimanjaro/177",
+   "about": "Bourbon, Kent · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "탄자니아",
+    "킬리만자로 (모시)",
+    "Kilimanjaro",
+    "Bourbon, Kent",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 키암부 AB 워시드",
+   "url": "globe.html#KE/kiambu/178",
+   "about": "SL28, SL34, Ruiru11 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "케냐",
+    "키암부",
+    "Kiambu",
+    "SL28, SL34, Ruiru11",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 구지 우라가 G1 내츄럴",
+   "url": "globe.html#ET/guji/179",
+   "about": "Mixed Heirloom · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "Uraga Woreda, West Guji, Oromia",
+    "Mixed Heirloom",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 키린야가 AA Top 워시드",
+   "url": "globe.html#KE/kirinyaga/180",
+   "about": "SL28, SL34, Ruiru11 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "케냐",
+    "키리냐가",
+    "Kirinyaga",
+    "SL28, SL34, Ruiru11",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 마이소르 너겟 엑스트라 볼드 AA",
+   "url": "globe.html#IN/chikmagalur/181",
+   "about": "Kent, Selection 795 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "인도",
+    "치크마갈루르",
+    "Chickmagalur, Karnataka",
+    "Kent, Selection 795",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 코코넛밀크 핑크버번 내추럴 코퍼멘티드",
+   "url": "globe.html#CO/-/182",
+   "about": "PINK BOURBON · 내추럴(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "PINK BOURBON",
+    "내추럴(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 패션후르츠 핑크버번 내추럴 코퍼멘티드",
+   "url": "globe.html#CO/-/183",
+   "about": "PINK BOURBON · 내추럴(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "PINK BOURBON",
+    "내추럴(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 엘 클라벨 게이샤 워시드",
+   "url": "globe.html#CO/-/184",
+   "about": "GEISHA · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "GEISHA",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 오타야 PB TOP",
+   "url": "globe.html#KE/nyeri/185",
+   "about": "SL28 SL34 RUIRU11 · 풀리 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "니에리 (오타야)",
+    "SL28 SL34 RUIRU11",
+    "풀리 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 오타야 AA TOP",
+   "url": "globe.html#KE/nyeri/186",
+   "about": "SL28 SL34 RUIRU11 · 풀리 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "니에리 (오타야)",
+    "SL28 SL34 RUIRU11",
+    "풀리 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 마히가 PB TOP",
+   "url": "globe.html#KE/-/187",
+   "about": "SL28 SL34 · 풀리 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "SL28 SL34",
+    "풀리 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 가톰보야 PB TOP",
+   "url": "globe.html#KE/-/188",
+   "about": "SL28 SL34 RUIRU11 · 풀리 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "SL28 SL34 RUIRU11",
+    "풀리 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 가톰보야 AA TOP",
+   "url": "globe.html#KE/-/189",
+   "about": "SL28 SL34 RUIRU11 · 풀리 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "SL28 SL34 RUIRU11",
+    "풀리 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 모카베리 케라모 내추럴 시다모 G1",
+   "url": "globe.html#ET/sidama/190",
+   "about": "HEIRLOOM · 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "시다마",
+    "HEIRLOOM",
+    "내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카스틸로 워시드 피치",
+   "url": "globe.html#CO/-/191",
+   "about": "CASTILLO · 워시드(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "CASTILLO",
+    "워시드(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 티피카 내추럴 씨엠 트로피칼",
+   "url": "globe.html#CO/-/192",
+   "about": "TYPICA · 카보닉 마세라시옹 · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "TYPICA",
+    "카보닉 마세라시옹",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 쥬시그레이프 무산소 내추럴 구지 G1",
+   "url": "globe.html#ET/guji/193",
+   "about": "HEIRLOOM · 무산소 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "HEIRLOOM",
+    "무산소 내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카스틸로 워시드 옐로 후르츠",
+   "url": "globe.html#CO/-/194",
+   "about": "CASTILLO · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "CASTILLO",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카스틸로 워시드 망고 블룸",
+   "url": "globe.html#CO/-/195",
+   "about": "CASTILLO · 워시드(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "CASTILLO",
+    "워시드(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 예가체프 G2 할로 베리티",
+   "url": "globe.html#ET/yirgacheffe/196",
+   "about": "HEIRLOOM · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "HEIRLOOM",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 고고구 워시드 구지 G1",
+   "url": "globe.html#ET/guji/197",
+   "about": "HEIRLOOM · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "HEIRLOOM",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "★케냐 니에리 AA",
+   "url": "globe.html#KE/-/198",
+   "about": "SL28, SL34 · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "케냐",
+    "SL28, SL34",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "★에티오피아 예가체프 G2",
+   "url": "globe.html#ET/yirgacheffe/199",
+   "about": "HEIRLOOM · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "예가체프",
+    "HEIRLOOM",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카스틸로 워시드 스윗 체리",
+   "url": "globe.html#CO/-/200",
+   "about": "CASTILLO · 워시드(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "CASTILLO",
+    "워시드(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "콜롬비아 카스틸로 워시드 스파클링 그레이프",
+   "url": "globe.html#CO/-/201",
+   "about": "CASTILLO · 워시드(인퓨즈드/코퍼멘테이션) · 알마씨엘로에서 판매",
+   "words": [
+    "콜롬비아",
+    "CASTILLO",
+    "워시드(인퓨즈드/코퍼멘테이션)",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 플라카스 마롱 스윗 무산소 워시드",
+   "url": "globe.html#CR/-/202",
+   "about": "CATUAI · 무산소 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "코스타리카",
+    "CATUAI",
+    "무산소 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 플라카스 시나몬 무산소 워시드",
+   "url": "globe.html#CR/-/203",
+   "about": "CATUAI · 무산소 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "코스타리카",
+    "CATUAI",
+    "무산소 워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 세라도 NY2 FC 벌크로스터",
+   "url": "globe.html#BR/cerrado/204",
+   "about": "ACAIA · 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "브라질",
+    "세하도 미네이루",
+    "ACAIA",
+    "내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 토파지오 어텀 벨벳",
+   "url": "globe.html#BR/-/205",
+   "about": "TOPAZIO · 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "브라질",
+    "TOPAZIO",
+    "내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 아카이아 골든 허니",
+   "url": "globe.html#BR/-/206",
+   "about": "ACAIA · 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "브라질",
+    "ACAIA",
+    "내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "브라질 모카 아로마 피베리",
+   "url": "globe.html#BR/-/207",
+   "about": "CATUAI BOURBON · 내추럴 · 알마씨엘로에서 판매",
+   "words": [
+    "브라질",
+    "CATUAI BOURBON",
+    "내추럴",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "★베트남 로부스타 G1 (2025)",
+   "url": "globe.html#VN/-/208",
+   "about": "ROBUSTA · 웻 폴리싱 · 알마씨엘로에서 판매",
+   "words": [
+    "베트남",
+    "ROBUSTA",
+    "웻 폴리싱",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "에티오피아 모모라 워시드 구지 G2",
+   "url": "globe.html#ET/guji/209",
+   "about": "HEIRLOOM · 워시드 · 알마씨엘로에서 판매",
+   "words": [
+    "에티오피아",
+    "구지",
+    "HEIRLOOM",
+    "워시드",
+    "알마씨엘로"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 엘 피니토 파라이네마 2026",
+   "url": "globe.html#HN/elparaiso/210",
+   "about": "농장 엘 피니토 El Pinito · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 피니토 El Pinito",
+    "호세 나티비다드 곤살레스 Jose Natividad Gonzales",
+    "엘 파라이소, 단리, 라스 델리시아스 Las Delicias, Danli, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 치코 리라 파라이네마 2026",
+   "url": "globe.html#HN/elparaiso/211",
+   "about": "농장 치코 리라 Chico Lira · 파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "치코 리라 Chico Lira",
+    "호수에 프란시스코 리라 알바렝가 Josue Francisco Lira Alvarenga",
+    "엘 파라이소, 트로헤스, 산 아구스틴 San Agustin, Trojes, El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 파라이네마 리브레 셀렉션 2026",
+   "url": "globe.html#HN/elparaiso/212",
+   "about": "파라이네마 Parainema · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "엘파라이소",
+    "엘 파라이소 지역 소농들 El Paraiso Smallholders",
+    "엘 파라이소 El Paraiso",
+    "파라이네마 Parainema",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 바드라 아라비카 2026",
+   "url": "globe.html#IN/chikmagalur/213",
+   "about": "농장 바드라 Badra Estate · Sln.5B, 카우베리 외 Sln.5B, Cauvery, Etc. · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "치크마갈루르",
+    "바드라 Badra Estate",
+    "야콥 맘멘 Jacob Mammen",
+    "카르나타카, 치카마할루루 Chikkamagaluru, Karnataka",
+    "Sln.5B, 카우베리 외 Sln.5B, Cauvery, Etc.",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 바바부단 리브레 셀렉션",
+   "url": "globe.html#IN/chikmagalur/214",
+   "about": "S5B · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "치크마갈루르",
+    "카르나타카, 치카마할루루 Chikkamagaluru, Karanataka",
+    "S5B",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 아자드 힌드 CxR 2026",
+   "url": "globe.html#IN/coorg/215",
+   "about": "농장 아자드 힌드 Azad Hind Estate · CxR (로부스타 교배종) · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "쿠르그 (코다구)",
+    "아자드 힌드 Azad Hind Estate",
+    "키리트 우타파 Kirit Uthappa",
+    "카르나타카, 쿠르그 Coorg, Karnataka",
+    "CxR (로부스타 교배종)",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 아자드 힌드 로부스타 2026",
+   "url": "globe.html#IN/coorg/216",
+   "about": "농장 아자드 힌드 Azad Hind Estate · 로부스타 Robusta (Old Peredeniya) · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "쿠르그 (코다구)",
+    "아자드 힌드 Azad Hind Estate",
+    "키리트 우타파 Kirit Uthappa",
+    "카르나타카, 쿠르그 Coorg, Karnataka",
+    "로부스타 Robusta (Old Peredeniya)",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 아자드 힌드 로부스타 무산소 내추럴 2026",
+   "url": "globe.html#IN/coorg/217",
+   "about": "농장 아자드 힌드 Azad Hind Estate · 로부스타 Robusta (Old Peredeniya) · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "쿠르그 (코다구)",
+    "아자드 힌드 Azad Hind Estate",
+    "키리트 우타파 Kirit Uthappa",
+    "카르나타카, 쿠르그 Coorg, Karnataka",
+    "로부스타 Robusta (Old Peredeniya)",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 쿠르그 로부스타 리브레 셀렉션 2026",
+   "url": "globe.html#IN/coorg/218",
+   "about": "로부스타 Robusta · 커피리브레에서 판매",
+   "words": [
+    "인도",
+    "쿠르그 (코다구)",
+    "카르나타카, 쿠르그 Coorg, Karnataka",
+    "로부스타 Robusta",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "케냐 무가야 AA 2026",
+   "url": "globe.html#KE/kirinyaga/219",
+   "about": "가공소 무가야 Mugaya · S L28, SL34, 루이루11, 바티안 SL28, SL34, Ruiru11, Batian · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "케냐",
+    "키리냐가",
+    "무티라 농민 협동 조합 Mutira FCS (Farmers Cooperative Society)",
+    "무가야 Mugaya",
+    "키리냐가 Kirinyaga",
+    "S L28, SL34, 루이루11, 바티안 SL28, SL34, Ruiru11, Batian",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 앙헬레스 엘 벤다발 2026",
+   "url": "globe.html#CR/lossantos/220",
+   "about": "농장 엘 벤다발 El Vendaval · 가공소 로스 앙헬레스 Los Angeles · 카투아이 Catuai · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "엘 벤다발 El Vendaval",
+    "리까르도 깔데론 가족 Ricardo Calderon Family",
+    "로스 앙헬레스 Los Angeles",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "카투아이 Catuai",
+    "화이트 허니 White Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 그라니토스 데 알투라 오르티스 1900 게이샤 레드 허니 2026",
+   "url": "globe.html#CR/lossantos/221",
+   "about": "농장 오르티스 1900 Ortiz 1900 · 가공소 그라니토스 데 알투라 Granitos de Altura del Ortiz · 게이샤 Geisha · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "오르티스 1900 Ortiz 1900",
+    "오마르 칼데론 마드리갈 Omar Calderon Madrigal",
+    "그라니토스 데 알투라 Granitos de Altura del Ortiz",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "게이샤 Geisha",
+    "레드 허니 Red Honey 수상경력 : 2016년 CoE 14위, 2015년 CoE 10위, 2014년 CoE 12위 16' CoE 14th, 15' CoE 10th, 14' CoE 12th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 돈 호엘 SL28 2026",
+   "url": "globe.html#CR/occidental/222",
+   "about": "가공소 돈 호엘 Don Joel · SL28 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "알란 오비에도 Allan Oviedo",
+    "돈 호엘 Don Joel",
+    "웨스트 밸리 West Valley",
+    "SL28",
+    "워시드 Washed 수상경력 : 2025년 CoE Experimental 부문 4위, 2024년 CoE 3위 2025 CoE Experimental Category 4th, 2024 CoE 3th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 라 에바 라 루이사 산 로케 2026",
+   "url": "globe.html#CR/occidental/223",
+   "about": "농장 라 루이사 La Luisa · 가공소 라 에바 La Eva · 산 로케 San Roque · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "라 루이사 La Luisa",
+    "로드리고 바르가스 Rodrigo Vargas",
+    "라 에바 La Eva",
+    "웨스트 밸리, 사르치 Sarchi, West Valley",
+    "산 로케 San Roque",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 라 에바 라 루이사 산 로케 레드 허니 2026",
+   "url": "globe.html#CR/occidental/224",
+   "about": "농장 라 루이사 La Luisa · 가공소 라 에바 La Eva · 산 로케 San Roque · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "라 루이사 La Luisa",
+    "로드리고 바르가스 Rodrigo Vargas",
+    "라 에바 La Eva",
+    "웨스트 밸리, 사르치 Sarchi, West Valley",
+    "산 로케 San Roque",
+    "레드 허니 Red Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 수에뇨스 몬테스 데 오로 레드 허니 2026",
+   "url": "globe.html#CR/lossantos/225",
+   "about": "농장 몬테스 데 오로 Montes de Oro · 가공소 로스 수에뇨스 · 카투아이 Catuai · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "몬테스 데 오로 Montes de Oro",
+    "마이클 마타와 가족 Michael Mata & Family",
+    "로스 수에뇨스",
+    "산 파블로 데 레온 코르테스, 따라주 Tarrazu, San Pablo de Leon Cortes",
+    "카투아이 Catuai",
+    "레드 허니 Red Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 수에뇨스 몬테스 데 오로 무산소 내추럴 2026",
+   "url": "globe.html#CR/lossantos/226",
+   "about": "농장 몬테스 데 오로 Montes de Oro · 가공소 로스 수에뇨스 · 카투아이 Catuai · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "몬테스 데 오로 Montes de Oro",
+    "마이클 마타와 가족 Michael Mata & Family",
+    "로스 수에뇨스",
+    "산 파블로 데 레온 코르테스, 따라주 Tarrazu, San Pablo de Leon Cortes",
+    "카투아이 Catuai",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 시프레세스 산 로케 내추럴 2026",
+   "url": "globe.html#CR/occidental/227",
+   "about": "농장 로스 시프레세스 Los Cipreses · 산 로케 San Roque · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "로스 시프레세스 Los Cipreses",
+    "막스 살라사르 Max Salazar",
+    "웨스트 벨리, 나랑호 Naranjo, West Valley",
+    "산 로케 San Roque",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 시프레세스 산 로케 레드 허니 2026",
+   "url": "globe.html#CR/occidental/228",
+   "about": "농장 로스 시프레세스 Los Cipreses · 산 로케 San Roque · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "로스 시프레세스 Los Cipreses",
+    "막스 살라사르 Max Salazar",
+    "웨스트 벨리, 나랑호 Naranjo, West Valley",
+    "산 로케 San Roque",
+    "레드 허니 Red Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 로스 앙헬레스 로스 히라솔레스 2026",
+   "url": "globe.html#CR/lossantos/229",
+   "about": "농장 로스 히라솔레스 Los Girasoles · 가공소 로스 앙헬레스 Los Angeles · 카투아이 Catuai · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "로스 히라솔레스 Los Girasoles",
+    "리카르도 칼데론 가족 Ricardo Calderon Family",
+    "로스 앙헬레스 Los Angeles",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "카투아이 Catuai",
+    "화이트 허니 White Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 미세파 라 프라데라 비야로보스 내추럴 2026",
+   "url": "globe.html#CR/perezzeledon/230",
+   "about": "농장 라 프라데라 La Pradera · 가공소 미세파 Microbeneficio Cerro Paraguas · 비야로보스 Villalobos · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "페레스 셀레돈 (치리포)",
+    "라 프라데라 La Pradera",
+    "미세파 Microbeneficio Cerro Paraguas",
+    "치리포, 라 피에드라 · 부에나 비스타 데 리바스 La Piedra · Buena Vista de Rivas, Chirripo",
+    "비야로보스 Villalobos",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 베르데 알토 라 몬타냐 2026",
+   "url": "globe.html#CR/lossantos/231",
+   "about": "농장 라 몬타냐 La Montana · 가공소 베르데 알토 Verde Alto · 카투라 Caturra · 풀리 워시드 Fully Washed · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "라 몬타냐 La Montana",
+    "후아니 & 레오나르도 Juani Cordero & Leonardo Cordero",
+    "베르데 알토 Verde Alto",
+    "따라주, 레온 코르테스 Leon Cortes, Tarrazu",
+    "카투라 Caturra",
+    "풀리 워시드 Fully Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 산타 로사 1900 핀카 마초 2026",
+   "url": "globe.html#CR/lossantos/232",
+   "about": "농장 핀카 마초 Finca Macho · 가공소 산타 로사 1900 Santa Rosa 1900 · 카투아이 Catuai · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "핀카 마초 Finca Macho",
+    "에프라인 & 엘베르트 나랑호 Efrain & Helbert Naranjo",
+    "산타 로사 1900 Santa Rosa 1900",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "카투아이 Catuai",
+    "화이트 허니 White Honey 수상경력 : 2015년 CoE 9위, 2014년 CoE 14위, 2013년 CoE 11위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 산타 테레사 2000 베토 SL28 2026",
+   "url": "globe.html#CR/lossantos/233",
+   "about": "농장 베토 Beto · 가공소 산타 테레사 2000 Santa Teresa 2000 · SL28 · 풀리 워시드 Fully Washed · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "베토 Beto",
+    "로저 우레냐 이달고 Roger Urena Hidalgo",
+    "산타 테레사 2000 Santa Teresa 2000",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "SL28",
+    "풀리 워시드 Fully Washed 수상경력 : 2026년 CoE Washed 부문 6위, 2025년 CoE Washed 부문 7위, 2024년 CoE Washed 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 수마바 데 루르데스 라 라데라 엠마 SL28 2026",
+   "url": "globe.html#CR/occidental/234",
+   "about": "농장 라 라데라 엠마 La Ladera Emma · 가공소 수마바 데 루르데스 Sumava de Lourdes · SL28 · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "라 라데라 엠마 La Ladera Emma",
+    "헤니페르 카스트로 바르께로 Jennifer Castro Barquero",
+    "수마바 데 루르데스 Sumava de Lourdes",
+    "웨스트밸리, 나랑호 Naranjo, West Valley",
+    "SL28",
+    "화이트 허니 White Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 아르모니 레드 허니 2026",
+   "url": "globe.html#CR/lossantos/235",
+   "about": "가공소 아르모니 · 카투아이 Catuai · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "기예르모 아돌포 파야스 마타 Guillermo Adolfo Fallas Mata",
+    "아르모니",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "카투아이 Catuai",
+    "레드 허니 Red Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 에르마노스 발소 바라 블랑카 2026",
+   "url": "globe.html#CR/lossantos/236",
+   "about": "농장 바라 블랑카 Vara Blanca · 가공소 에르마노스 발소 · 카투아이 Catuai · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "바라 블랑카 Vara Blanca",
+    "에르네스토 Ernesto",
+    "에르마노스 발소",
+    "따라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "카투아이 Catuai",
+    "화이트 허니 White Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 에르마노스 아길레라 리초 SL28 옐로우 허니 2026",
+   "url": "globe.html#CR/occidental/237",
+   "about": "농장 리초 Licho · 가공소 에르마노스 아길레라 · SL28 · 옐로우 허니 Yellow Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "리초 Licho",
+    "아길레라 가족 Los Hermanos Aguilera",
+    "에르마노스 아길레라",
+    "웨스트 밸리, 나랑호 Naranjo, West Valley",
+    "SL28",
+    "옐로우 허니 Yellow Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 에르마노스 아길레라 리초 산 로케 내추럴 2026",
+   "url": "globe.html#CR/occidental/238",
+   "about": "농장 리초 Licho · 가공소 에르마노스 아길레라 · 산 로케 San Roque · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "리초 Licho",
+    "아길레라 가족 Los Hermanos Aguilera",
+    "에르마노스 아길레라",
+    "웨스트 밸리, 나랑호 Naranjo, West Valley",
+    "산 로케 San Roque",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 에르바수 로레나 티피카 옐로우 허니 2026",
+   "url": "globe.html#CR/occidental/239",
+   "about": "농장 로레나 Lorena · 가공소 에르바수 Herbazu · 티피카 Typica · 옐로우 허니 Yellow Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "로레나 Lorena",
+    "바란테스 수니가 가족 Familia Barrantes Zuniga",
+    "에르바수 Herbazu",
+    "웨스트 밸리, 알라후엘라, 나랑호 Naranjo, Alajuela, West Valley",
+    "티피카 Typica",
+    "옐로우 허니 Yellow Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 엘사르 데 사르세로 2026",
+   "url": "globe.html#CR/occidental/240",
+   "about": "가공소 엘사르 데 사르세로 Helsar de Zarcero · 카투라, 카투아이 Caturra, Catuai · 화이트 허니 White Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "바예 옥시덴탈 (웨스트 밸리)",
+    "리카르도 페레스 Ricardo Perez",
+    "엘사르 데 사르세로 Helsar de Zarcero",
+    "웨스트 벨리, 야노 보니또, 나랑호 Naranjo, Llano Bonito, West Valley",
+    "카투라, 카투아이 Caturra, Catuai",
+    "화이트 허니 White Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "코스타리카 파라미 티피카 레드 허니 2026",
+   "url": "globe.html#CR/lossantos/241",
+   "about": "가공소 파라미 Farami · 티피카 Typica · 레드 허니 Red Honey · 커피리브레에서 판매",
+   "words": [
+    "코스타리카",
+    "로스산토스 (따라주)",
+    "후안 루이스 파야스 마타, 마리아 에우헤니아 라미레스 발베르데 Juan Luis Fallas Mata, Maria Eugenia Ramirez Valverde",
+    "파라미 Farami",
+    "따 라주, 산타 마리아 데 도타 Santa Maria de Dota, Tarrazu",
+    "티피카 Typica",
+    "레드 허니 Red Honey",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "탄자니아 루부마 리브레 셀렉션",
+   "url": "globe.html#TZ/ruvuma/242",
+   "about": "N39, F6 · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "탄자니아",
+    "루부마 (송게아)",
+    "루부마지역 소농들 Ruvuma Smallholders",
+    "루부마, 송게아 Songea, Ruvuma",
+    "N39, F6",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 엘리다 엘 부로 게이샤 2026",
+   "url": "globe.html#PA/boquete/243",
+   "about": "농장 엘리다 Elida · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "엘리다 Elida",
+    "라마스터스 일가 Lamastus Family",
+    "보케테 Boquete",
+    "게이샤 Geisha",
+    "워시드 Washed 수상경력 : 2025년 Best of Panama Washed 부문 5위, 2024년 Best of Panama Natural 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 엘리다 토레 게이샤 DRD 워시드 2026",
+   "url": "globe.html#PA/boquete/244",
+   "about": "농장 엘리다 Elida · 게이샤 Geisha · DRD 워시드 DRD Washed (Dark Room Dry) · 커피리브레에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "엘리다 Elida",
+    "라마스터스 일가 Lamastus Family",
+    "보케테 Boquete",
+    "게이샤 Geisha",
+    "DRD 워시드 DRD Washed (Dark Room Dry) 수상경력 : 2025년 Best of Panama Washed 부문 5위, 2024년 Best of Panama Natural 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "페루 라 샤파 티피카",
+   "url": "globe.html#PE/cajamarca/245",
+   "about": "농장 라 샤파 La Shapa · 티피카 Typica · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "페루",
+    "카하마르카 (하엔)",
+    "라 샤파 La Shapa",
+    "엘세르 가르시아 Elzer Garcia",
+    "카하마르카, 하엔, 사야케, 라 우니온 La Union, Sallique, Jaen, Cajamarca",
+    "티피카 Typica",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "페루 라 카타라타",
+   "url": "globe.html#PE/cajamarca/246",
+   "about": "농장 라 카타라타 La Catarata · 카투라 Caturra · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "페루",
+    "카하마르카 (하엔)",
+    "라 카타라타 La Catarata",
+    "마르가리토 플로레스 Margarito Flores",
+    "카하마르카, 하엔, 산 펠리페 San Felipe, Jaen, Cajamarca",
+    "카투라 Caturra",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "페루 부에노스 아이레스",
+   "url": "globe.html#PE/cajamarca/247",
+   "about": "가공소 부에노스 아이레스 Buenos Aires · 카투라, 카투아이, 티피카 Caturra, Catuai, Typica · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "페루",
+    "카하마르카 (하엔)",
+    "지역 소농들 Smallholder Farmers",
+    "부에노스 아이레스 Buenos Aires",
+    "카하마르카, 사야케 Sallique, Cajamarca",
+    "카투라, 카투아이, 티피카 Caturra, Catuai, Typica",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "페루 엘 미라도르 데 산타 로사 게이샤 무산소 워시드",
+   "url": "globe.html#PE/cajamarca/248",
+   "about": "농장 엘 미라도르 데 산타 로사 El Mirador de Santa Rosa · 게이샤 Geisha · 무산소 워시드 Anaerobic Washed · 커피리브레에서 판매",
+   "words": [
+    "페루",
+    "카하마르카 (하엔)",
+    "엘 미라도르 데 산타 로사 El Mirador de Santa Rosa",
+    "조네르 비요슬라다 Jhoner Villoslada",
+    "카하마르카, 하엔, 산타 로사 Santa Rosa, Jaen, Cajamarca",
+    "게이샤 Geisha",
+    "무산소 워시드 Anaerobic Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "페루 툴루세",
+   "url": "globe.html#PE/piura/249",
+   "about": "가공소 툴루세 Tuluce · 카투라 Caturra · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "페루",
+    "피우라 (우안카밤바)",
+    "지역 소농들 Smallholder Farmers",
+    "툴루세 Tuluce",
+    "피우라, 우안카밤바, 손도르, 툴루세 Tuluce, Sondor, Huancabamba, Piura",
+    "카투라 Caturra",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 무지나",
+   "url": "globe.html#RW/kamonyi/250",
+   "about": "가공소 무지나 Mugina · 부르봉 Bourbon · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "르완다",
+    "카모니 (무지나)",
+    "무지나 지역 소농들 Mugina Smallholders",
+    "무지나 Mugina",
+    "무지나, 카모니 Kamonyi, Mugina",
+    "부르봉 Bourbon",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "르완다 부산제",
+   "url": "globe.html#RW/nyaruguru/251",
+   "about": "가공소 부산제 Busanze · 부르봉 Bourbon · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "르완다",
+    "냐루구루 (부산제)",
+    "부산제 Busanze",
+    "부산제, 냐루구루 Nyaruguru, Busanze",
+    "부르봉 Bourbon",
+    "워시드 Washed 수상경력 : 2018년 CoE 7위 2018 CoE 7th",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 베이트 야신 무산소 내추럴",
+   "url": "globe.html#YE/haymah/252",
+   "about": "농장 베이트 야신 Bait Yasin · 우다이니 Udaini · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하이마 다킬리야",
+    "베이트 야신 Bait Yasin",
+    "베이트 야신 조합 Bait Yasin Community",
+    "사나, 하이마 다킬리야 Hayma Dakhiliya, Sana’a",
+    "우다이니 Udaini",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 알무즈나아 내추럴 Lot.Z110",
+   "url": "globe.html#YE/haraz/253",
+   "about": "농장 알무즈나아 Almuzna'a · 자디 Ja'adi · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "알무즈나아 Almuzna'a",
+    "아레프 라자, 이브라힘과 소농들 Aref Rajah, Ibrahim &Smallholders",
+    "이스트 하라즈, 마자니야 Mazaniah, East Haraz",
+    "자디 Ja'adi",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 알무즈나아 내추럴 Lot.ZM",
+   "url": "globe.html#YE/haraz/254",
+   "about": "농장 알무즈나아 Almuzna'a · 자디 Ja'adi · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "알무즈나아 Almuzna'a",
+    "아레프 라자, 이브라힘과 소농들 Aref Rajah, Ibrahim &Smallholders",
+    "이스트 하라즈, 마자니야 Mazaniah, East Haraz",
+    "자디 Ja'adi",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 와디 알사일 무산소 내추럴 Lot.FW",
+   "url": "globe.html#YE/haraz/255",
+   "about": "농장 와디 알사일 Wadi Al-Sail · 투파히, 다와이리 Tuffahi, Dawairi · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "와디 알사일 Wadi Al-Sail",
+    "지역 소농들 Smallholder Producers",
+    "이스트 하라즈, 와디 알 사일 Wadi Al-Sail, East Haraz",
+    "투파히, 다와이리 Tuffahi, Dawairi",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 와디 알사일 무산소 내추럴 Lot.M",
+   "url": "globe.html#YE/haraz/256",
+   "about": "농장 와디 알사일 Wadi Al-Sail · 투파히, 다와이리 Tuffahi, Dawairi · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "와디 알사일 Wadi Al-Sail",
+    "지역 소농들 Smallholder Producers",
+    "이스트 하라즈, 와디 알 사일 Wadi Al-Sail, East Haraz",
+    "투파히, 다와이리 Tuffahi, Dawairi",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 탈레바 내추럴",
+   "url": "globe.html#YE/haraz/257",
+   "about": "농장 탈레바 Talebah · 자디 Jaadi · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "탈레바 Talebah",
+    "지역 소농들 Smallholder Producers",
+    "사나, 이스트 하라즈 East Haraaz, Sana’a",
+    "자디 Jaadi",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 하다린 무산소 내추럴",
+   "url": "globe.html#YE/haraz/258",
+   "about": "농장 하다린 Hadhareen · 자디 Jaadi · 무산소 내추럴 Anaerobic Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "하다린 Hadhareen",
+    "지역 소농들 Smallholder Producers",
+    "사나, 이스트 하라즈 East Haraaz, Sana’a",
+    "자디 Jaadi",
+    "무산소 내추럴 Anaerobic Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 하라즈 내추럴",
+   "url": "globe.html#YE/haraz/259",
+   "about": "농장 하라즈 Haraz · 자디 Ja'adi · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "예멘",
+    "하라즈",
+    "하라즈 Haraz",
+    "모하메드 알마밀 Mohammed Almameal",
+    "이스트 하라즈, 바니 미라 Bany Myrah, East Haraz",
+    "자디 Ja'adi",
+    "내추럴 Natural",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "온두라스 마리사벨 블렌드",
+   "url": "globe.html#HN/lapaz/260",
+   "about": "카투아이 Catuai · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "온두라스",
+    "라파스 (마르칼라)",
+    "마리사벨 까바예로 가르시아 Marysabel Caballero Garcia",
+    "라 파스, 치나클라 Chinacla, La Paz",
+    "카투아이 Catuai",
+    "워시드 Washed",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 엘리다 부엘타 게이샤 DRD 워시드",
+   "url": "globe.html#PA/boquete/261",
+   "about": "농장 엘리다 Elida · 게이샤 Geisha · DRD 워시드 DRD Washed (Dark Room Dry) · 커피리브레에서 판매",
+   "words": [
+    "파나마",
+    "보케테",
+    "엘리다 Elida",
+    "라마스터스 일가 Lamastus Family",
+    "보케테 Boquete",
+    "게이샤 Geisha",
+    "DRD 워시드 DRD Washed (Dark Room Dry) 수상경력 : 2025년 Best of Panama Washed 부문 5위, 2024년 Best of Panama Natural 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 핀카 하트만 게이샤",
+   "url": "globe.html#PA/renacimiento/262",
+   "about": "농장 핀카 하트만 Finca Hartmann · 게이샤 Geisha · 워시드 Washed · 커피리브레에서 판매",
+   "words": [
+    "파나마",
+    "레나시미엔토",
+    "핀카 하트만 Finca Hartmann",
+    "하트만 가족 Familia Hartmann",
+    "치리퀴, 레나시미엔토, 산타 클라라 Santa Clara, Renacimiento, Chiriqui",
+    "게이샤 Geisha",
+    "워시드 Washed 수상경력 : 2022년 Best of Panama Natural Geisha 부문 5위, 2020년 Best of Panama Washed Geisha 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "파나마 핀카 하트만 게이샤 내추럴",
+   "url": "globe.html#PA/renacimiento/263",
+   "about": "농장 핀카 하트만 Finca Hartmann · 게이샤 Geisha · 내추럴 Natural · 커피리브레에서 판매",
+   "words": [
+    "파나마",
+    "레나시미엔토",
+    "핀카 하트만 Finca Hartmann",
+    "하트만 가족 Familia Hartmann",
+    "치리퀴, 레나시미엔토, 산타 클라라 Santa Clara, Renacimiento, Chiriqui",
+    "게이샤 Geisha",
+    "내추럴 Natural 수상경력 : 2022년 Best of Panama Natural Geisha 부문 5위, 2020년 Best of Panama Washed Geisha 부문 1위",
+    "커피리브레"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 로부스타 '리버 사올라' G1 웻 폴리시드",
+   "url": "globe.html#VN/lamdong/264",
+   "about": "Robusta · Wet Polished · 소펙스코리아에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Da Lat, Lam Dong",
+    "Robusta",
+    "Wet Polished",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도네시아 로부스타 AP1 G1 웻 폴리시드",
+   "url": "globe.html#ID/lampung/265",
+   "about": "Robusta · Wet Polished · 소펙스코리아에서 판매",
+   "words": [
+    "인도네시아",
+    "람풍",
+    "Lampung",
+    "Robusta",
+    "Wet Polished",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 로부스타 카피로얄 Scr 17up",
+   "url": "globe.html#IN/coorg/266",
+   "about": "Robusta · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "인도",
+    "쿠르그 (코다구)",
+    "Coorg, Karnataka",
+    "Robusta",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "베트남 아라비카 하이랜드 달랏 G1 Scr 16up 워시드",
+   "url": "globe.html#VN/lamdong/267",
+   "about": "Typica, Bourbon, Catimor · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "베트남",
+    "럼동 (달랏)",
+    "Da Lat, Lam Dong",
+    "Typica, Bourbon, Catimor",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도네시아 발리 마두 G1 TP 스페셜 리저브 허니 프로세스",
+   "url": "globe.html#ID/bali/268",
+   "about": "S-795, USDA, Kartika · Honey Process · 소펙스코리아에서 판매",
+   "words": [
+    "인도네시아",
+    "발리 킨타마니",
+    "Desa Batu Kaang, Kintamani, Ubud, Bali",
+    "S-795, USDA, Kartika",
+    "Honey Process",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도네시아 수마트라 만델링 G1 DP 웻 헐드",
+   "url": "globe.html#ID/aceh/269",
+   "about": "Catimor, Bourbon, Typica · Wet Hulled · 소펙스코리아에서 판매",
+   "words": [
+    "인도네시아",
+    "수마트라 아체",
+    "Sumatra Aceh",
+    "Catimor, Bourbon, Typica",
+    "Wet Hulled",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도 몬순 말라바 AA",
+   "url": "globe.html#IN/chikmagalur/270",
+   "about": "Selection 795 · Washed · 소펙스코리아에서 판매",
+   "words": [
+    "인도",
+    "치크마갈루르",
+    "Chickmagalur, Karnataka",
+    "Selection 795",
+    "Washed",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "인도네시아 발리 킨타마니스 G1 TP 스페셜 리저브 내츄럴",
+   "url": "globe.html#ID/bali/271",
+   "about": "S-795, USDA, Kartika · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "인도네시아",
+    "발리 킨타마니",
+    "Desa Batu Kaang, Kintamani, Ubud, Bali",
+    "S-795, USDA, Kartika",
+    "Natural",
+    "소펙스코리아"
+   ]
+  },
+  {
+   "group": "상품",
+   "label": "상품",
+   "name": "예멘 '잠비야' 모카 마타리",
+   "url": "globe.html#YE/mattar/272",
+   "about": "Typica, Bourbon · Natural · 소펙스코리아에서 판매",
+   "words": [
+    "예멘",
+    "바니 마타르",
+    "Bany Mattar",
+    "Typica, Bourbon",
+    "Natural",
+    "소펙스코리아"
+   ]
+  }
+ ]
+}
