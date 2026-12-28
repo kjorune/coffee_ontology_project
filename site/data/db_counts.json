@@ -1,20 +1,24 @@
 {
-  "checked_on": "2026-12-15",
+  "checked_on": "2026-12-29",
   "rows": {
     "domain": 9,
-    "concept": 8,
-    "concept_domain": 8,
+    "concept": 366,
+    "concept_domain": 468,
     "concept_alias": 5,
-    "predicate": 7,
-    "claim": 8,
-    "claim_revision": 8,
-    "source_edition": 2,
+    "predicate": 30,
+    "claim": 362,
+    "claim_revision": 366,
+    "source_edition": 200,
     "article": 2,
     "paragraph": 9,
     "paragraph_evidence": 5,
-    "current_edges": 4
+    "current_edges": 358
   },
   "predicates": [
+    {
+      "id": "affected-by",
+      "name": "피해를 받는다"
+    },
     {
       "id": "announces-adoption",
       "name": "채택을 발표했다"
@@ -28,8 +32,80 @@
       "name": "평가한다"
     },
     {
+      "id": "computed-from",
+      "name": "계산에 사용한다"
+    },
+    {
+      "id": "discusses",
+      "name": "함께 다룬다"
+    },
+    {
       "id": "exports",
       "name": "수출한다"
+    },
+    {
+      "id": "has-case",
+      "name": "사례로 든다"
+    },
+    {
+      "id": "has-changing-component",
+      "name": "변하는 성분이 있다"
+    },
+    {
+      "id": "has-characteristic",
+      "name": "특성이 있다"
+    },
+    {
+      "id": "has-condition",
+      "name": "영향을 주는 조건이 있다"
+    },
+    {
+      "id": "has-country-topic",
+      "name": "나라별로 나눈다"
+    },
+    {
+      "id": "has-degradation-factor",
+      "name": "저하 요인이 있다"
+    },
+    {
+      "id": "has-derived-variety",
+      "name": "파생 품종이 있다"
+    },
+    {
+      "id": "has-growing-region",
+      "name": "산지가 있다"
+    },
+    {
+      "id": "has-kind",
+      "name": "종류가 있다"
+    },
+    {
+      "id": "has-part",
+      "name": "부분이 있다"
+    },
+    {
+      "id": "has-participant",
+      "name": "참여 주체가 있다"
+    },
+    {
+      "id": "has-phenomenon",
+      "name": "일어나는 현상이 있다"
+    },
+    {
+      "id": "has-probable-derived-variety",
+      "name": "파생 품종으로 추정한다"
+    },
+    {
+      "id": "has-reaction-product",
+      "name": "반응 생성물이 있다"
+    },
+    {
+      "id": "has-step",
+      "name": "단계나 작업이 있다"
+    },
+    {
+      "id": "has-variety",
+      "name": "품종이 있다"
     },
     {
       "id": "includes",
@@ -42,11 +118,27 @@
     {
       "id": "produces",
       "name": "제조한다"
+    },
+    {
+      "id": "uses-cultivation-method",
+      "name": "재배 방식으로 쓴다"
+    },
+    {
+      "id": "uses-document",
+      "name": "서류로 쓴다"
+    },
+    {
+      "id": "uses-equipment",
+      "name": "도구로 쓴다"
+    },
+    {
+      "id": "uses-metric",
+      "name": "측정 지표로 쓴다"
     }
   ],
   "due": [
     {
-      "date": "2026-12-29",
+      "date": "2027-01-27",
       "count": 4
     }
   ]

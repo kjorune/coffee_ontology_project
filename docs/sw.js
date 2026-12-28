@@ -1,5 +1,5 @@
 // 빌드가 버전과 파일 목록을 채운다. site/sw.template.js를 고친다.
-const version = "4df245ebdde4";
+const version = "b19f7a0d5837";
 const files = [
   "index.html",
   "search.html",

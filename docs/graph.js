@@ -121,7 +121,8 @@ function openConcept(id) {
 function showRoute() {
   const url = new URL(location.href);
   const id = url.searchParams.get("id");
-  current = concepts.get(id);
+  // DB에 들어간 개념은 ID에서 proposed.가 빠진다. 전에 공유한 주소도 열리게 한다.
+  current = concepts.get(id) || concepts.get(id?.replace(/^proposed\./, ""));
   status.textContent = id !== null && !current ? "이 개념을 찾지 못했습니다. 분야를 골라 주세요." : "";
   if (id !== null && !current) {
     url.searchParams.delete("id");

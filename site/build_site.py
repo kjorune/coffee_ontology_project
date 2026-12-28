@@ -143,6 +143,8 @@ def inline(text: str, prefix: str) -> str:
     ext = '<a href="{0}" target="_blank" rel="noopener">{1}</a>'
     text = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
                   lambda m: stash(ext.format(html.escape(m.group(2)), html.escape(m.group(1)))), text)
+    text = re.sub(r"\[\^(\d+)\]", lambda m: stash(
+        f'<sup><a class="footnote-ref" id="fnref-{m[1]}" href="#fn-{m[1]}" aria-label="각주 {m[1]}">각주 {m[1]}</a></sup>'), text)
     text = re.sub(r"<(https?://[^>\s]+)>", lambda m: stash(ext.format(html.escape(m.group(1)), html.escape(m.group(1)))), text)
     text = html.escape(text, quote=False)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
@@ -684,7 +686,7 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
     snaps = {s["date"]: s for s in load_json("snapshots.json", [])}
     if not site_only:
         snaps[TODAY] = {"date": TODAY, "concept_notes": len(concepts), "source_notes": len(sources), "concepts_in_db": in_db,
-                        "db_concepts": db.get("rows", {}).get("concept"), "db_relations": db.get("rows", {}).get("claim_revision"),
+                        "db_concepts": db.get("rows", {}).get("concept"), "db_relations": db.get("rows", {}).get("claim"),
                         "candidate_concepts": cand["concepts"], "candidate_relations": cand["relations"]}
     snaps = sorted(snaps.values(), key=lambda item: item["date"])
     if not site_only:
@@ -719,7 +721,7 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
     # DB를 읽지 않은 빌드는 마지막으로 읽은 값을 쓴다.
     last_db = next((x for x in reversed(snaps) if x.get("db_concepts") is not None), {})
     home_db = db if db.get("rows") else {"rows": {"concept": last_db.get("db_concepts"),
-                                                 "claim_revision": last_db.get("db_relations") or 0}}
+                                                 "claim": last_db.get("db_relations") or 0}}
     reader_pages = ReaderPages(questions, by_name, question_list, inline)
     write("index.html", page("홈", render_home(domain_pages, reader_pages.render_doors(), created, rounds, home_db, cand), "", "index.html"))
     for reader in READERS:
@@ -758,7 +760,8 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
 <h2>이 페이지의 기준</h2>
 <ul>
 <li><strong>운영 DB</strong> · 표와 행 수, 관계 유형은 {db.get("checked_on", "")}에 운영 DB를 조회한 결과입니다.</li>
-<li><strong>SCA 시드 예시</strong> · 지금 DB에 든 개념 8개와 관계 8개는 SCA 커핑 기준을 예로 넣은 초기 자료(<code>seed.sql</code>)입니다.{due_text}</li>
+<li><strong>SCA 시드 예시</strong> · 개념 8개와 관계 8개는 SCA 커핑 기준을 예로 처음 넣은 자료입니다.{due_text}</li>
+<li><strong>승인한 위키 관계</strong> · 나머지 개념 {rows.get("concept", 8) - 8}개와 관계 {rows.get("claim", 8) - 8}개는 위키의 제안을 사람이 검수해 승인한 뒤 넣었습니다. 관계마다 출처와 확인한 날짜가 붙어 있습니다.</li>
 <li><strong>로트 검수 설계</strong> · <code>schema.sql</code>에는 원두 로트의 관계 후보를 사람이 검수하는 표 3개(<code>lot_source</code>, <code>lot_candidate</code>, <code>lot_review</code>)가 있지만 운영 DB에는 아직 만들지 않았습니다. 아래 그림은 운영 DB에 있는 표만 그렸습니다.</li>
 </ul>
 <pre class="mermaid">{html.escape(erd)}</pre>

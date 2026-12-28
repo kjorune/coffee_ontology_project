@@ -10,6 +10,7 @@ from urllib.parse import urlencode, urlsplit
 WIKI_LINK = re.compile(r"(?<!!)\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]+)?\]\]")
 HEADING = re.compile(r"^##\s+(.+?)\s*$")
 READING_BRANCH_LABEL = "읽는 갈래로 둔다"
+FOOTNOTE = re.compile(r"^\[\^(\d+)\]:[ \t]*(.+?)[ \t]*$", re.M)
 
 
 def public_url(value):
@@ -364,39 +365,75 @@ def relation_groups(body, cells):
 def topic_with_particle(name, open_form, closed_form):
     last = ord(name[-1]) if name else 0
     if not 0xAC00 <= last <= 0xD7A3:
-        return f"‘{name}’{open_form}"
+        # 숫자는 읽는 소리의 받침을 따른다(영, 일, 삼, 육, 칠, 팔). 로마자 L, M, N, R도 받침으로 끝난다.
+        return f"‘{name}’{closed_form if name[-1:] in tuple('013678LMNR') else open_form}"
     return name + (closed_form if (last - 0xAC00) % 28 else open_form)
 
 
+# 관계 이름마다 (나가는 관계의 제목, 들어오는 관계의 제목). {이}, {을}, {과}는 개념 이름에 조사를 붙인 말이다.
 RELATION_HEADINGS = {
-    "포함한다": ("{subject} 포함하는 {kind}", "{object} 포함하는 개념"),
-    "대체를 발표했다": ("{subject} 대체를 발표한 대상", "{object} 대체한다고 발표한 개념"),
-    "채택을 발표했다": ("{subject} 채택을 발표한 대상", "{object} 채택한다고 발표한 개념"),
-    "계산에 사용한다": ("{subject} 계산에 사용하는 개념", "{object} 계산에 사용하는 개념"),
-    "파생 품종이 있다": ("{subject} 낳은 파생 품종", "{subject} 파생된 품종의 원형"),
-    READING_BRANCH_LABEL: ("{subject} 안내하는 읽기 갈래", "{object} 읽는 갈래로 안내하는 개념"),
-    "평가한다": ("{subject} 평가하는 대상", "{object} 평가하는 개념"),
-    "특성이 있다": ("{subject} 지닌 특성", "{object} 특성으로 지닌 개념"),
-    "측정 지표로 쓴다": ("{subject} 쓰는 측정 지표", "{object} 지표로 쓰는 개념"),
-    "사례로 든다": ("{subject} 사례로 드는 개념", "{object} 사례로 드는 개념"),
-    "참여 주체가 있다": ("{subject} 이루는 참여 주체", "{object} 참여 주체로 두는 개념"),
-    "도구로 쓴다": ("{subject} 도구로 쓰는 개념", "{object} 도구로 쓰는 개념"),
-    "피해를 받는다": ("{subject} 피해를 받는 원인", "{object} 피해 원인으로 둔 개념"),
-    "재배 방식으로 쓴다": ("{subject} 쓰는 재배 방식", "{object} 재배 방식으로 쓰는 개념"),
+    "포함한다": ("{이} 포함하는 개념", "{을} 포함하는 개념"),
+    "종류가 있다": ("{name}의 종류", "{을} 종류로 두는 개념"),
+    "품종이 있다": ("{name}에 드는 품종", "{이} 드는 종이나 품종 무리"),
+    "나라별로 나눈다": ("{을} 나라별로 나눈 개념", "{을} 나라별 항목으로 두는 개념"),
+    "산지가 있다": ("{이} 이루어지는 산지", "{을} 산지로 두는 개념"),
+    "단계나 작업이 있다": ("{name}에 들어가는 단계와 작업", "{을} 단계나 작업으로 두는 개념"),
+    "부분이 있다": ("{을} 이루는 부분", "{을} 부분으로 두는 개념"),
+    "일어나는 현상이 있다": ("{name}에서 일어나는 현상", "{이} 일어나는 과정이나 장비"),
+    "변하는 성분이 있다": ("{name}에서 변하는 성분", "{이} 변하는 과정"),
+    "영향을 주는 조건이 있다": ("{name}에 영향을 주는 조건", "{이} 영향을 주는 개념"),
+    "서류로 쓴다": ("{name}에 쓰는 서류", "{을} 서류로 쓰는 개념"),
+    "함께 다룬다": ("{과} 함께 다루는 개념", "{을} 함께 다루는 개념"),
+    "반응 생성물이 있다": ("{name}에서 생기는 물질", "{이} 생기는 과정"),
+    "저하 요인이 있다": ("{을} 떨어뜨리는 요인", "{이} 떨어뜨리는 품질"),
+    "대체를 발표했다": ("{이} 대체를 발표한 대상", "{을} 대체한다고 발표한 개념"),
+    "채택을 발표했다": ("{이} 채택을 발표한 대상", "{을} 채택한다고 발표한 개념"),
+    "계산에 사용한다": ("{이} 계산에 사용하는 개념", "{을} 계산에 사용하는 개념"),
+    "파생 품종이 있다": ("{name}에서 나온 품종", "{이} 나온 품종"),
+    "파생 품종으로 추정한다": ("{name}에서 나온 것으로 추정하는 품종", "{이} 나온 것으로 추정하는 품종"),
+    READING_BRANCH_LABEL: ("{이} 안내하는 읽기 갈래", "{을} 읽는 갈래로 안내하는 개념"),
+    "평가한다": ("{이} 평가하는 대상", "{을} 평가하는 개념"),
+    "특성이 있다": ("{이} 지닌 특성", "{을} 특성으로 지닌 개념"),
+    "측정 지표로 쓴다": ("{name}에 쓰는 측정 지표", "{을} 지표로 쓰는 개념"),
+    "사례로 든다": ("{이} 사례로 드는 개념", "{을} 사례로 드는 개념"),
+    "참여 주체가 있다": ("{name}에 참여하는 주체", "{을} 참여 주체로 두는 개념"),
+    "도구로 쓴다": ("{이} 도구로 쓰는 개념", "{을} 도구로 쓰는 개념"),
+    "피해를 받는다": ("{name}에 피해를 주는 병과 해충", "{을} 피해 원인으로 둔 개념"),
+    "재배 방식으로 쓴다": ("{이} 쓰는 재배 방식", "{을} 재배 방식으로 쓰는 개념"),
 }
 
 
+def original_names(concept):
+    """제목 아래에 보일 영문 이름. 제목과 같은 말과 단위는 뺀다."""
+    return [name for name in concept["englishNames"]
+            if name.casefold() != concept["name"].casefold() and name != "mg/L"]
+
+
 def relation_heading(name, label, incoming, targets):
-    varieties = all(target["kind"] == "variety" for target in targets)
-    if label == "파생 품종이 있다" and incoming:
-        return f"{name}의 원형이 된 품종"
     template = RELATION_HEADINGS.get(label)
     if not template:
         place = "연결되는" if incoming else "연결한"
         return f"{name}에 {place} 개념 ({label})"
-    return template[incoming].format(subject=topic_with_particle(name, "가", "이"),
-                                     object=topic_with_particle(name, "를", "을"),
-                                     kind="품종" if varieties else "개념")
+    text = template[incoming].format(name=name, 이=topic_with_particle(name, "가", "이"), 을=topic_with_particle(name, "를", "을"),
+                                     과=topic_with_particle(name, "와", "과"))
+    if incoming and label == "파생 품종이 있다" and any(target["kind"] == "species" for target in targets):
+        text = text.removesuffix("품종") + "종"
+    return text.replace("종류의 종류", "종류")
+
+
+def take_footnotes(body):
+    """각주 줄([^1]: ...)을 본문에서 떼어 번호와 내용으로 돌려준다."""
+    return FOOTNOTE.sub("", body), FOOTNOTE.findall(body)
+
+
+def footnote_section(notes, inline):
+    if not notes:
+        return ""
+    # 확인일이 줄 끝에서 끊기지 않게 묶는다
+    items = "".join(f'<li id="fn-{number}" value="{number}">'
+                    f'{re.sub(r"확인일 (\d{4}-\d\d-\d\d)", r"확인일 <time>\1</time>", inline(text, "../"))} <a class="footnote-back" href="#fnref-{number}">본문으로</a></li>'
+                    for number, text in notes)
+    return f'<section id="concept-footnotes"><h2>각주</h2><ol>{items}</ol></section>'
 
 
 def filter_link_list(body, omitted, summaries):
@@ -494,7 +531,8 @@ def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sour
     concept_id = note["fm"]["concept_id"]
     concept = wiki_concepts[concept_id]
     title = html.escape(note["stem"])
-    parts = sections(note["body"])
+    note_body, footnotes = take_footnotes(note["body"])
+    parts = sections(note_body)
     section_bodies = {name: "\n\n".join(raw.strip() for heading, raw in parts if heading == name)
                       for name, _ in parts}
     beginner = section_bodies.get("처음 읽는 사람용", "")
@@ -505,6 +543,10 @@ def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sour
         first_sentence, rest = beginner, ""
     sentence = " ".join(first_sentence.splitlines())
     lead = f'<p class="concept-lead">{inline(sentence, "../")}</p>' if sentence else ""
+    # 외래어 이름은 한글만 보면 헷갈린다. 용어장의 영문 이름을 제목 아래에 보여 준다
+    originals = original_names(concept)
+    original = ('<p class="concept-original">영문 표기 '
+                + ", ".join(f'<span lang="en">{html.escape(name)}</span>' for name in originals) + "</p>") if originals else ""
     domain_codes = concept["domainIds"]
     kind_label = kinds.get(concept["kind"], concept["kind"])
     chips = f'<span class="concept-chip">{html.escape(kind_label)}</span>' if kind_label else ""
@@ -572,10 +614,11 @@ def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sour
     if has_relations:
         relation_markup = relation_list(note["stem"], groups, prose, summaries, wiki_sources, md, inline)
         query = urlencode({"id": concept_id})
-        body.append(f'<section id="concept-relations"><h2>관계</h2>'
-                    f'<p><a class="concept-jump" href="../graph.html?{query}">관계도로 보기</a></p>{relation_markup}</section>')
+        graph_link = f'<p><a class="concept-jump" href="../graph.html?{query}">관계도로 보기</a></p>' if groups else ""
+        body.append(f'<section id="concept-relations"><h2>관계</h2>{graph_link}{relation_markup}</section>')
     if related:
         body.append(f'<section id="concept-related"><h2>관련 개념</h2>{md(related, "../")}</section>')
+    body.append(footnote_section(footnotes, inline))
     peers = [other for other in concepts.values() if other is not note and other["stem"] not in targets
              and set(domain_codes).intersection(other["fm"].get("domains") or [])]
     peers.sort(key=lambda other: (other["path"][:-1] != note["path"][:-1], other["stem"]))
@@ -587,14 +630,14 @@ def article(note, *, concepts, sources, domains, kinds, wiki_concepts, wiki_sour
                 f'{md(additional_evidence, "../")}</section>')
     body.append(authorship_line(note, section_bodies.get("작성 구분", "")))
     relation_jump = (f'<p><a href="#concept-relations" class="concept-jump">관계 {len(relations)}개 보기</a></p>'
-                     if has_relations else "")
+                     if groups else "")
     rail = ('<aside class="concept-rail" aria-label="개념 정보"><div class="concept-card">'
             f'<h2>출처와 확인일</h2><p>{summary}<br>{last_check}</p>'
             f'<a href="#concept-sources" class="concept-jump">출처 전체 보기</a></div>'
             f'{relation_jump}</aside>')
     globe = (f'<p><a class="concept-jump" href="../{html.escape(globe_spot[0])}">지구본에서 {html.escape(globe_spot[1])} 보기</a></p>'
              if globe_spot else "")
-    entry = (f'<article class="concept-entry"><header class="concept-heading"><h1>{title}</h1>'
+    entry = (f'<article class="concept-entry"><header class="concept-heading"><h1>{title}</h1>{original}'
              f'<div class="concept-tags">{chips}{badge}</div>{lead}{globe}'
              f'<a class="concept-mobile-source" href="#concept-sources">{summary} · {last_check}</a>'
              f'</header>{"".join(body)}</article>')

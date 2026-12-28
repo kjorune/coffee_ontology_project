@@ -28,5 +28,25 @@
     "db_relations": 8,
     "candidate_concepts": 326,
     "candidate_relations": 299
+  },
+  {
+    "date": "2026-12-28",
+    "concept_notes": 378,
+    "source_notes": 305,
+    "concepts_in_db": 59,
+    "db_concepts": 59,
+    "db_relations": 68,
+    "candidate_concepts": 319,
+    "candidate_relations": 298
+  },
+  {
+    "date": "2026-12-29",
+    "concept_notes": 378,
+    "source_notes": 305,
+    "concepts_in_db": 366,
+    "db_concepts": 366,
+    "db_relations": 362,
+    "candidate_concepts": 12,
+    "candidate_relations": 4
   }
 ]

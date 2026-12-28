@@ -27,6 +27,12 @@
   margin-block: 0 16px;
 }
 
+.concept-original {
+  margin-block: -8px 16px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
 .concept-tags {
   display: flex;
   flex-wrap: wrap;
@@ -106,6 +112,10 @@
 .relation-group li { border-top: 1px solid var(--line); padding-block: 8px }
 .relation-evidence { display: block; color: var(--muted); font-size: .8125rem }
 .relation-group .relation-summary { margin: 0 0 6px; font-size: .875rem }
+.footnote-ref, .footnote-back { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px }
+.footnote-ref { justify-content: center; font-size: .8125rem }
+#concept-footnotes ol { padding-left: 1.4em; font-size: .9375rem }
+#concept-footnotes time { white-space: nowrap }
 .relation-group li > a, .relation-evidence a { display: inline-flex; align-items: center; min-height: 44px; max-width: 100% }
 @media (max-width: 1023px) {
   .concept-layout { grid-template-columns: minmax(170px, 210px) minmax(0, 680px) }

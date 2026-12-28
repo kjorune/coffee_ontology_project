@@ -214,6 +214,10 @@ def main():
                 if not box or f'href="{Path(titles[other]).name}"' not in box[1]:
                     bad.append(f"{here} 페이지에 {other} 없음")
         check("관계가 양쪽 개념 페이지에 모두 보인다", bad)
+        notes = {name: re.findall(r"^\[\^(\d+)\]:", body, re.M) for name, (_, body) in concepts.items() if "[^" in body}
+        bad = [f"{name} 각주 {n}" for name, numbers in notes.items() for n in sorted(set(numbers) | set(re.findall(r"\[\^(\d+)\]", concepts[name][1])))
+               if raw[titles[name]].count(f'id="fn-{n}"') != 1 or raw[titles[name]].count(f'id="fnref-{n}"') != 1]
+        check("각주와 각주 번호가 서로 이어진다", bad, f"개념 {len(notes)}개")
     else:
         check("데이터 파일이 있다", ["data/wiki.json 없음"])
 
