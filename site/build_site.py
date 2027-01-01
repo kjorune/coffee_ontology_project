@@ -267,7 +267,7 @@ def page(title: str, body: str, prefix: str = "", active: str = "", head: str = 
             f'<nav class="footer-links" aria-label="만드는 과정"><b>만드는 과정</b>{menu(MAKING, "")}</nav>')
     # 지구본은 화면 높이를 모두 쓰므로 바닥글을 두지 않는다. 작성 방식과 출처는 지구본 안에 적는다.
     footer = "" if kind == "globe" else f"""
-<footer>{more}<p>노트는 AI(Claude Code, Codex)가 공식 출처를 열어 작성하고 사용자가 검토하는 중입니다. {status_badge(False)}</p>
+<footer>{more}<p>노트는 AI(Claude Code, Codex)가 출처를 열어 작성하고 사용자가 검토하는 중입니다. {status_badge(False)}</p>
 <p>출처 인용은 원문의 짧은 일부이며 저작권은 각 원저작자에게 있습니다. 페이지 생성일 {TODAY}.</p></footer>"""
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

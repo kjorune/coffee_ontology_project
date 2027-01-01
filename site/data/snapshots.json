@@ -48,5 +48,15 @@
     "db_relations": 362,
     "candidate_concepts": 12,
     "candidate_relations": 4
+  },
+  {
+    "date": "2027-01-02",
+    "concept_notes": 438,
+    "source_notes": 378,
+    "concepts_in_db": 428,
+    "db_concepts": 428,
+    "db_relations": 955,
+    "candidate_concepts": 10,
+    "candidate_relations": 10
   }
 ]

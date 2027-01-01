@@ -196,7 +196,7 @@ EVIDENCE_LABELS = {
     "Region": "지역",
     "Report Highlights": "보고서 주요 내용",
     "Screen sizes": "스크린 규격",
-    "Second wave": "두 번째 물결",
+    "Second wave": "제2의 물결",
     "Sensory assessment: Coffee cupping": "감각 평가: 커피 커핑",
     "Settlement": "결제",
     "shaded coffee": "그늘에서 재배한 커피",
@@ -373,6 +373,7 @@ def topic_with_particle(name, open_form, closed_form):
 # 관계 이름마다 (나가는 관계의 제목, 들어오는 관계의 제목). {이}, {을}, {과}는 개념 이름에 조사를 붙인 말이다.
 RELATION_HEADINGS = {
     "포함한다": ("{이} 포함하는 개념", "{을} 포함하는 개념"),
+    "레시피가 있다": ("{name}의 레시피", "{을} 레시피로 둔 개념"),
     "종류가 있다": ("{name}의 종류", "{을} 종류로 두는 개념"),
     "품종이 있다": ("{name}에 드는 품종", "{이} 드는 종이나 품종 무리"),
     "나라별로 나눈다": ("{을} 나라별로 나눈 개념", "{을} 나라별 항목으로 두는 개념"),

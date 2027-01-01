@@ -1,18 +1,18 @@
 {
-  "checked_on": "2026-12-29",
+  "checked_on": "2027-01-02",
   "rows": {
     "domain": 9,
-    "concept": 366,
-    "concept_domain": 468,
+    "concept": 428,
+    "concept_domain": 547,
     "concept_alias": 5,
-    "predicate": 30,
-    "claim": 362,
-    "claim_revision": 366,
-    "source_edition": 200,
+    "predicate": 37,
+    "claim": 955,
+    "claim_revision": 959,
+    "source_edition": 288,
     "article": 2,
     "paragraph": 9,
     "paragraph_evidence": 5,
-    "current_edges": 358
+    "current_edges": 951
   },
   "predicates": [
     {
@@ -42,6 +42,10 @@
     {
       "id": "exports",
       "name": "수출한다"
+    },
+    {
+      "id": "grows-variety",
+      "name": "재배하는 품종이 있다"
     },
     {
       "id": "has-case",
@@ -100,6 +104,14 @@
       "name": "반응 생성물이 있다"
     },
     {
+      "id": "has-recipe",
+      "name": "레시피가 있다"
+    },
+    {
+      "id": "has-resistance-to",
+      "name": "저항성이 있다"
+    },
+    {
       "id": "has-step",
       "name": "단계나 작업이 있다"
     },
@@ -116,8 +128,16 @@
       "name": "위치한다"
     },
     {
+      "id": "made-with",
+      "name": "재료로 쓴다"
+    },
+    {
       "id": "produces",
       "name": "제조한다"
+    },
+    {
+      "id": "reduces",
+      "name": "줄인다"
     },
     {
       "id": "uses-cultivation-method",
@@ -134,6 +154,14 @@
     {
       "id": "uses-metric",
       "name": "측정 지표로 쓴다"
+    },
+    {
+      "id": "uses-processing-method",
+      "name": "가공법으로 쓴다"
+    },
+    {
+      "id": "uses-standard",
+      "name": "기준으로 쓴다"
     }
   ],
   "due": [
