@@ -99,7 +99,7 @@ line.v1,line.v2{stroke:var(--fg);stroke-width:2}line.v3{stroke:var(--control);st
 .halt{position:absolute;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:none;border:0;cursor:pointer}
 .tag{display:block;max-width:100%;padding:3px 10px;background:rgba(255,255,255,.95);border:1px solid var(--control);border-radius:7px;font-size:13px;line-height:1.35;text-align:center}
 .tag b{display:block;font-size:14px;font-weight:600;white-space:nowrap}.tag i{margin-right:4px;font-style:normal}.tag i::after{content:"."}.tag span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--muted)}
-.halt:hover .tag{border-color:var(--fg)}.halt.on .tag{background:var(--fg);border-color:var(--fg);color:#fff}.halt.on .tag span{color:#e5ddd2}
+.halt:hover{background:none}.halt:hover .tag{border-color:var(--fg)}.halt.on .tag{background:var(--fg);border-color:var(--fg);color:#fff}.halt.on .tag span{color:#e5ddd2}
 .dist{position:absolute;transform:translate(-50%,-50%);padding:0 6px;border-radius:6px;background:rgba(250,247,242,.9);font-size:12.5px;line-height:1.5;color:var(--muted);white-space:nowrap}
 .said{display:inline-flex;align-items:center;gap:7px}
 .cap{position:absolute;left:50%;top:12px;transform:translateX(-50%);display:flex;align-items:center;gap:7px;max-width:calc(100% - 20px);margin:0;padding:4px 14px 4px 9px;background:rgba(255,255,255,.95);border:1px solid var(--control);border-radius:20px;font-size:.95rem;white-space:nowrap}

@@ -1,6 +1,6 @@
 "use strict";
 // 커피가 거치는 곳을 풍경 그림 위에 차례로 놓고, 트럭과 배와 비행기가 커피를 싣고 지나간다.
-// 그림 조각은 art 폴더에 있다. 자료에서 확인한 곳만 그리고, 찾지 못한 단계는 오른쪽 글에만 적는다.
+// 그림 조각은 art 폴더에 있다. 거치는 곳은 사례마다 기록에 맞춰 따로 그린 그림을, 배경은 산지마다 다른 그림을 쓴다. 자료에서 확인한 곳만 그리고, 찾지 못한 단계는 오른쪽 글에만 적는다.
 // 항구와 공항도 확인하지 못해서 그리지 않는다. 길은 그림 밖으로 나가고, 배와 비행기는 바다 위에만 있다.
 // el, svg, icon, art, STATE, V, quiet, step, badge, sortOf는 globe.js에 있다.
 const Scene = (() => {
@@ -16,7 +16,7 @@ const Scene = (() => {
   function build(s) {
     const n = s.nodes.length, m = n - 1, xs = XS[m], w = WIDE[m], base = (i) => 300 + (i % 2) * 20, road = (i) => [xs[i], base(i) + 16];
     const S = svg("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" }), add = (...k) => S.append(...k);
-    add(svg("image", { href: art("ground"), x: -206, y: -130, width: 1413, height: 942 }));
+    add(svg("image", { href: art(s.bg), x: -206, y: -130, width: 1413, height: 942 }));
     // 길. 마지막 길은 그림 오른쪽 밖으로 나간다. 어디서 배나 비행기에 싣는지 모르기 때문이다
     const legs = [null]; for (let i = 1; i < m; i++) { const [a, b] = road(i - 1), [c, d] = road(i), q = (a + c) / 2; legs.push(`M${a} ${b}C${q} ${b} ${q} ${d} ${c} ${d}`); }
     const [ex, ey] = road(m - 1); legs.push(`M${ex} ${ey}C${ex + 110} ${ey} 1000 332 1230 322`);
@@ -24,7 +24,7 @@ const Scene = (() => {
     // 가는 쪽을 알려 주는 작은 꺾쇠
     const point = (d, fs, a) => { const p = line(d, {}), l = p.getTotalLength(); return fs.map((f) => { const [q, r] = [p.getPointAtLength(l * f), p.getPointAtLength(l * f + 2)]; return svg("path", { d: "M-6 -7L4 0L-6 7", fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round", transform: `translate(${q.x} ${q.y}) rotate(${(Math.atan2(r.y - q.y, r.x - q.x) * 180) / Math.PI})`, ...a }); }); };
     add(svg("filter", { id: "rough", x: "-5%", y: "-20%", width: "110%", height: "140%" }, svg("feTurbulence", { type: "fractalNoise", baseFrequency: 0.035, numOctaves: 2, seed: 4 }), svg("feDisplacementMap", { in: "SourceGraphic", scale: 6 })));
-    add(svg("g", { filter: "url(#rough)" }, ...trail.map((d) => line(d, { stroke: "#b8925f", "stroke-width": 23 })), ...trail.map((d) => line(d, { stroke: "#d6b081", "stroke-width": 19 }))));
+    add(svg("g", { filter: "url(#rough)" }, ...trail.map((d) => line(d, { stroke: "#9c7646", "stroke-width": 23 })), ...trail.map((d) => line(d, { stroke: "#dcba8c", "stroke-width": 18 }))));
     // 근거의 세기를 나타내는 선은 두 곳을 잇는 자료가 있을 때만 길 위에 겹친다
     s.nodes.slice(1, m).forEach((q, j) => { const v = q.leg.v; if (v) add(line(legs[j + 1], { class: "way", ...(V[v].dash ? { "stroke-dasharray": "15 11" } : {}) })); });
     trail.forEach((d, j) => add(...point(d, j === m - 1 ? [0.25, 0.5] : [0.5], { stroke: "#fff", "stroke-width": 4.5 })));

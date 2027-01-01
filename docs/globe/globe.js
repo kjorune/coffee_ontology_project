@@ -156,19 +156,20 @@ function regionView(c, r) {
 
 const NS = "http://www.w3.org/2000/svg";
 function svg(tag, a, ...k) { const n = document.createElementNS(NS, tag); for (const [x, v] of Object.entries(a)) n.setAttribute(x, v); n.append(...k); return n; }
-// 로트가 만들어지는 모양을 비교한다. 왼쪽 농장, 가운데 가공소, 오른쪽 자루의 수가 다르다
+// 로트가 만들어지는 모양을 비교한다. 왼쪽 농장, 가운데 가공소, 오른쪽 자루의 수가 다르다.
+// 가공소를 여럿이 쓰는 사례(many, shared)는 가운데에 그 사례의 가공소 그림을 넣는다
 const LOT = {
-  many: ["farms", 3, "작은 농가 여럿", "station", "워싱스테이션", 1, "로트 하나", "여러 농가의 체리가 워싱스테이션을 거쳐 로트 하나로 모이는 그림"],
+  many: ["farms", 3, "작은 농가 여럿", null, "워싱스테이션", 1, "로트 하나", "여러 농가의 체리가 워싱스테이션을 거쳐 로트 하나로 모이는 그림"],
   family: ["farm", 1, "한 농장의 구획", "micro", "가족 가공소", 4, "로트 여럿", "한 농장의 여러 구획이 같은 가족의 가공소를 거쳐 네 로트로 나뉘는 그림"],
-  shared: ["farm", 3, "농장 여럿", "micro", "함께 쓰는 가공소", 3, "로트는 따로", "농장 여러 곳이 가공소 하나를 함께 쓰고 로트는 농장마다 따로 나오는 그림"],
+  shared: ["farm", 3, "농장 여럿", null, "함께 쓰는 가공소", 3, "로트는 따로", "농장 여러 곳이 가공소 하나를 함께 쓰고 로트는 농장마다 따로 나오는 그림"],
   estate: ["shade", 3, "농장 여러 곳", "farm", "한 농장의 구역", 4, "로트 여럿", "한 회사의 농장 여러 곳 가운데 한 곳이 여러 구역과 로트로 나뉘는 그림"],
 };
-function lotFigure(shape) {
+function lotFigure({ shape, nodes }) {
   const [from, a, t1, mid, t2, b, t3, label] = LOT[shape], S = svg("svg", { viewBox: "0 0 400 216", role: "img", "aria-label": label }), H = 184;
   const row = (n) => Array.from({ length: n }, (_, i) => (H * (i + 0.5)) / n), put = (name, x, y, w, h) => svg("image", { href: art(name), x: x - w / 2, y: y - h / 2, width: w, height: h }), tx = (x, t) => svg("text", { x, y: 208, "text-anchor": "middle", "font-size": 14, fill: "#24211d" }, t);
   const ln = (x1, y1, x2, y2) => svg("path", { d: `M${x1} ${y1}C${(x1 + x2) / 2} ${y1} ${(x1 + x2) / 2} ${y2} ${x2} ${y2}`, fill: "none", stroke: "#c9a97f", "stroke-width": 3, "stroke-linecap": "round" });
   const w = a === 1 ? 130 : 82, x = a === 1 ? 68 : 58;
-  S.append(...row(a).map((y) => ln(x, y, 205, H / 2)), ...row(b).map((y) => ln(205, H / 2, 350, y)), ...row(a).map((y) => put(from, x, y, w, w * 0.7)), put(mid, 205, H / 2 - 6, 136, 95), ...row(b).map((y) => put("bag", 352, y, b === 1 ? 74 : 44, b === 1 ? 74 : 44)), tx(68, t1), tx(205, t2), tx(352, t3));
+  S.append(...row(a).map((y) => ln(x, y, 205, H / 2)), ...row(b).map((y) => ln(205, H / 2, 350, y)), ...row(a).map((y) => put(from, x, y, w, w * 0.7)), put(mid || nodes[1].art, 205, H / 2 - 6, 136, 95), ...row(b).map((y) => put("bag", 352, y, b === 1 ? 74 : 44, b === 1 ? 74 : 44)), tx(68, t1), tx(205, t2), tx(352, t3));
   return el("figure", {}, S, el("figcaption", {}, "이해를 돕는 그림입니다. 실제 농장의 모양이나 수가 아닙니다."));
 }
 // 항구와 뱃길에 관한 근거. 커피마다의 기록이 아니라 나라와 한국 전체의 자료다
@@ -210,7 +211,7 @@ const used = (s) => [...new Set([...s.nodes.flatMap((n) => (n.leg ? (n.leg.lines
 // 그 단계에서 커피가 어떤 모습인지 보여 주는 작은 그림
 const icon = (kind, size = 34) => el("img", { src: art(kind), width: size, height: size, alt: "" });
 // 거치는 곳의 그림을 순서대로 늘어놓고, 끝에는 한국까지 타고 오는 것을 둔다
-const strip = (s) => (s.still ? null : el("span", { class: "strip", "aria-hidden": "true" }, s.nodes.slice(0, -1).map((n, i) => [i ? el("i", {}) : null, el("img", { src: art(n.art), width: 60, height: 42, loading: "lazy", alt: "" })]), el("i", {}), ["ship", "plane"].filter((m) => s.by === "both" || (m === "ship") === (s.by === "sea")).map((m) => el("img", { src: art(m), width: 50, height: 30, loading: "lazy", alt: "" }))));
+const strip = (s) => (s.still ? null : el("span", { class: "strip", "aria-hidden": "true" }, s.nodes.slice(0, -1).map((n, i) => [i ? el("i", {}) : null, el("img", { src: art("small/" + n.art), width: 60, height: 42, loading: "lazy", alt: "" })]), el("i", {}), ["ship", "plane"].filter((m) => s.by === "both" || (m === "ship") === (s.by === "sea")).map((m) => el("img", { src: art(m), width: 50, height: 30, loading: "lazy", alt: "" }))));
 
 const MONTHS = [...new Set(D.items.map((i) => i.d.slice(0, 7)).filter((d) => d >= "2026"))].sort();
 const came = (m) => D.items.filter((i) => i.d && i.r && (!m || i.d.startsWith(m)));
@@ -286,7 +287,7 @@ function storyView(s) {
     el("ol", { class: "recs" }, s.rec.map(([d, t, x, u]) => el("li", {}, el("time", {}, d), el("a", { href: safe(u), target: "_blank", rel: "noopener" }, t), el("span", {}, x)))),
     s.open.length ? [el("h2", { class: "sec" }, "아직 찾지 못한 것"), el("dl", { class: "open" }, s.open.map(([k, d]) => [el("dt", {}, k), el("dd", {}, d)]))] : null,
     s.still ? null : fold("지구본의 선은 어떻게 그렸나", el("p", {}, "이 커피가 실제로 지난 길이 아닙니다. 방향을 보여 주려고 자료에 나온 항구 두 곳을 이었습니다."), el("ol", { class: "recs" }, el("li", {}, el("time", {}, "수출항"), cite(D.sea[c.id]) || el("b", {}, "확인 안 됨"), el("span", {}, D.sea[c.id].why)), el("li", {}, el("time", {}, "부산항"), cite(D.busan), el("span", {}, D.busan.why)))),
-    el("h2", { class: "sec" }, "로트는 어떻게 만들어지나"), el("p", {}, s.lot), s.shape ? lotFigure(s.shape) : null,
+    el("h2", { class: "sec" }, "로트는 어떻게 만들어지나"), el("p", {}, s.lot), s.shape ? lotFigure(s) : null,
     el("h2", { class: "sec" }, `국내에 들어온 상품 ${s.products.length}개`), s.products.map((n) => bean(D.items[n], false)),
     el("h2", { class: "sec" }, "다른 커피 따라가기"), near(s).map(storyCard), el("button", { type: "button", class: "story more", onclick: () => go({ w: true }) }, "커피가 들어온 길 모두 보기"),
     s.still ? null : el("div", { class: "follow", id: "follow" }),

@@ -238,8 +238,12 @@ def main():
     bad += [f'{s["id"]}: 확인하지 못한 단계가 그림에 남음' for s in drawn if any(n["s"] == "none" or n["k"] == "수출항" for n in s["nodes"])]
     bad += [f'{s["id"]}: 한국에서 끝나지 않거나 운송 방법 표시가 없음' for s in drawn if s["nodes"][-1]["art"] != "korea" or s["by"] not in ("sea", "air", "both")]
     bad += [f'{w["id"]}: 나라나 출처가 없음' for w in g["ways"] if w["country"] not in regions or not w["rec"]]
-    pictures = {n["art"] for s in drawn for n in s["nodes"]} | {n["s"] for s in drawn for n in s["nodes"]} | {n["leg"]["load"][0] for s in drawn for n in s["nodes"][1:]} | {"ground", "truck", "pickup", "ship", "plane"}
+    pictures = {n["art"] for s in drawn for n in s["nodes"]} | {n["s"] for s in drawn for n in s["nodes"]} | {n["leg"]["load"][0] for s in drawn for n in s["nodes"][1:]} | {s["bg"] for s in drawn} | {"truck", "pickup", "ship", "plane", "bag", "farm", "farms", "micro", "shade"}
     bad += [f"그림 {x}이 없음" for x in sorted(pictures) if not (docs / f"globe/art/{x}.webp").is_file()]
+    places = [n["art"] for s in drawn for n in s["nodes"][:-1]]
+    bad += [f"작은 그림 {x}이 없음" for x in places if not (docs / f"globe/art/small/{x}.webp").is_file()]
+    bad += [f"그림 {x}을 두 곳에서 함께 씀" for x in sorted({x for x in places if places.count(x) > 1})]
+    bad += [f"{f.name}: 쓰는 곳이 없는 그림" for f in (docs / "globe/art").rglob("*.webp") if f.stem not in pictures]
     bad += [f"{u[:80]} (https가 아님)" for u in outside if not u.startswith("https://")]
     check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 노트가 있는 지역 {len(noted)}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}')
     listed = json.loads((docs / "data/globe.json").read_text(encoding="utf-8"))["entries"]
