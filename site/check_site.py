@@ -244,8 +244,16 @@ def main():
     bad += [f"작은 그림 {x}이 없음" for x in places if not (docs / f"globe/art/small/{x}.webp").is_file()]
     bad += [f"그림 {x}을 두 곳에서 함께 씀" for x in sorted({x for x in places if places.count(x) > 1})]
     bad += [f"{f.name}: 쓰는 곳이 없는 그림" for f in (docs / "globe/art").rglob("*.webp") if f.stem not in pictures]
+    cards = [(f'{c["name"]} {p["name"]}', p["grown"], p) for c in g["countries"] for p in (c, *c["regions"]) if "grown" in p]
+    outside += [k["said"][3] for _, k, _ in cards]
+    wiki = json.loads((docs / "data/wiki.json").read_text(encoding="utf-8"))
+    called, home_of = {c["id"]: c["name"] for c in wiki["concepts"]}, {c["url"]: c["name"] for c in wiki["concepts"]}
+    grows = {(called[r["s"]], called[r["o"]]) for r in wiki["relations"] if r["p"] == "grows-variety" and r["status"] == "applied"}
+    bad += [f'{w}: 승인된 관계가 없는 품종 {k["t"]}' for w, card, p in cards for k in card["kinds"] if k["url"] and (home_of.get(p["url"]), k["t"]) not in grows]
+    bad += [f'{w}: 품종 {k["t"]}의 노트가 없거나 이름이 다름' for w, card, _ in cards for k in card["kinds"] if k["url"] and titles.get(k["t"]) != k["url"]]
+    bad += [f'{w}: 노트 없이 넣은 품종 {k["t"]}' for w, card, _ in cards for k in card["kinds"] if not k["url"] and k["t"] != "게이샤"]
     bad += [f"{u[:80]} (https가 아님)" for u in outside if not u.startswith("https://")]
-    check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 노트가 있는 지역 {len(noted)}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}')
+    check("지구본의 나라, 상품, 경로가 이어진다", bad, f'나라 {len(g["countries"])}, 상품 {len(g["items"])}, 노트가 있는 지역 {len(noted)}, 경로 {len(g["stories"])}, 나라별 방식 {len(g["ways"])}, 재배 품종 카드 {len(cards)}')
     listed = json.loads((docs / "data/globe.json").read_text(encoding="utf-8"))["entries"]
     routes = {s["id"] for s in g["stories"] + g["ways"]}
     bad = []

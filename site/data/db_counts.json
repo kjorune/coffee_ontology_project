@@ -2,17 +2,17 @@
   "checked_on": "2027-01-02",
   "rows": {
     "domain": 9,
-    "concept": 428,
-    "concept_domain": 547,
+    "concept": 476,
+    "concept_domain": 598,
     "concept_alias": 5,
     "predicate": 37,
-    "claim": 955,
-    "claim_revision": 959,
-    "source_edition": 288,
+    "claim": 1169,
+    "claim_revision": 1173,
+    "source_edition": 314,
     "article": 2,
     "paragraph": 9,
     "paragraph_evidence": 5,
-    "current_edges": 951
+    "current_edges": 1165
   },
   "predicates": [
     {

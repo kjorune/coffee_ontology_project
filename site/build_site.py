@@ -761,7 +761,7 @@ def build(vault: Path, log: Path | None, use_db: bool, *, site_only=False) -> No
 <ul>
 <li><strong>운영 DB</strong> · 표와 행 수, 관계 유형은 {db.get("checked_on", "")}에 운영 DB를 조회한 결과입니다.</li>
 <li><strong>SCA 시드 예시</strong> · 개념 8개와 관계 8개는 SCA 커핑 기준을 예로 처음 넣은 자료입니다.{due_text}</li>
-<li><strong>승인한 위키 관계</strong> · 나머지 개념 {rows.get("concept", 8) - 8}개와 관계 {rows.get("claim", 8) - 8}개는 위키의 제안을 사람이 검수해 승인한 뒤 넣었습니다. 관계마다 출처와 확인한 날짜가 붙어 있습니다.</li>
+<li><strong>승인한 위키 관계</strong> · 나머지 개념 {rows.get("concept", 8) - 8}개와 관계 {rows.get("claim", 8) - 8}개는 위키의 제안을 사람이 직접 검수하거나 사람이 정한 기준으로 승인한 뒤 넣었습니다. 관계마다 출처와 확인한 날짜가 붙어 있습니다.</li>
 <li><strong>로트 검수 설계</strong> · <code>schema.sql</code>에는 원두 로트의 관계 후보를 사람이 검수하는 표 3개(<code>lot_source</code>, <code>lot_candidate</code>, <code>lot_review</code>)가 있지만 운영 DB에는 아직 만들지 않았습니다. 아래 그림은 운영 DB에 있는 표만 그렸습니다.</li>
 </ul>
 <pre class="mermaid">{html.escape(erd)}</pre>

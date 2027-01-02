@@ -89,16 +89,28 @@ function worldView() {
     el("p", { class: "muted" }, "상품과 농장 기록은 AI(Claude Code)가 판매처와 COE 페이지를 열어 정리했고 사용자가 검토하는 중입니다."),
   ];
 }
+// 산지 자료에 적힌 재배 품종과 가공법. 위키에서 승인된 관계에서 왔다
+const how = (g) => (g && g.how ? [el("dt", {}, g.how[0]), el("dd", {}, g.how[1])] : []);
+const said = (g) => [g.said[0], el("a", { href: safe(g.said[3]), target: "_blank", rel: "noopener" }, g.said[2]), g.said[1]];
+function grownList(g, title) {
+  if (!g || !g.kinds.length) return null;
+  return [
+    el("h2", { class: "sec" }, title),
+    el("ul", { class: "grown" }, g.kinds.map((k) => el("li", {}, el(k.url ? "a" : "div", { href: k.url }, dot(k.f), el("span", {}, el("b", {}, k.t), k.say ? el("em", {}, k.say) : null, k.n ? el("span", { class: "sub" }, `국내 상품 ${k.n}개`) : null))))),
+    el("p", { class: "muted" }, said(g), g.kinds.some((k) => k.n) ? " 국내 상품은 확인한 판매처 4곳에서 그 품종을 적은 상품 수입니다." : null),
+  ];
+}
 function countryView(c) {
   const max = Math.max(1, ...c.mix.map((m) => m[1])), s = D.stories.filter((x) => x.country === c.id), way = wayOf(c.id);
   const lost = D.items.filter((i) => i.c === c.id && !i.r);
   return [
     crumb(["세계", {}], [c.name]), el("h1", {}, c.name), el("p", {}, c.about),
-    el("dl", { class: "facts" }, el("dt", {}, "생산량"), el("dd", {}, c.bags ? `60kg 자루 ${c.bags.toLocaleString("ko")}만 개 (2026/27년도 전망)` : "다른 나라와 같은 기준의 자료 없음"), el("dt", {}, "국내 상품"), el("dd", {}, c.n ? `${c.n}개 확인${c.n < 5 ? " (수가 적어 참고용)" : ""}` : "확인한 4곳에는 없음")),
+    el("dl", { class: "facts" }, el("dt", {}, "생산량"), el("dd", {}, c.bags ? `60kg 자루 ${c.bags.toLocaleString("ko")}만 개 (2026/27년도 전망)` : "다른 나라와 같은 기준의 자료 없음"), el("dt", {}, "국내 상품"), el("dd", {}, c.n ? `${c.n}개 확인${c.n < 5 ? " (수가 적어 참고용)" : ""}` : "확인한 4곳에는 없음"), how(c.grown)),
+    grownList(c.grown, "이 나라에서 기르는 품종"),
     c.mix.length ? [el("h2", { class: "sec" }, "국내에 들어온 품종"), el("ul", { class: "mix" }, c.mix.map(([f, k]) => { const bar = el("i", { c: fam[f].color }); bar.style.width = `${(100 * k) / max}%`; return el("li", {}, el("span", {}, fam[f].name), bar, el("em", {}, `${k}개`)); })), el("p", { class: "muted" }, "한 상품에 품종이 여럿이면 모두 셉니다.")] : null,
     way ? [el("h2", { class: "sec" }, "이 나라 커피가 움직이는 방식"), storyCard(way)] : null,
     el("h2", { class: "sec" }, "지역"),
-    el("ul", { class: "rows" }, c.regions.map((r) => el("li", {}, el("button", { type: "button", onclick: () => go({ c: c.id, r: r.id }) }, dot(topFam(c.id, r.id)), el("span", {}, el("b", {}, r.name), el("span", { class: "sub" }, r.about)), el("span", { class: "num" }, r.n ? `상품 ${r.n}개` : ""))))),
+    el("ul", { class: "rows" }, c.regions.map((r) => el("li", {}, el("button", { type: "button", onclick: () => go({ c: c.id, r: r.id }) }, dot(topFam(c.id, r.id)), el("span", {}, el("b", {}, r.name), el("span", { class: "sub" }, r.about), r.grown && r.grown.kinds.length ? el("span", { class: "sub" }, `기르는 품종 ${r.grown.kinds.length}가지`) : null), el("span", { class: "num" }, r.n ? `상품 ${r.n}개` : ""))))),
     s.length ? [el("h2", { class: "sec" }, "한 커피를 따라가기"), s.map(storyCard)] : null,
     D.started[c.id] ? started(c) : null,
     apart(c.id),
@@ -147,6 +159,9 @@ function regionView(c, r) {
   return [
     crumb(["세계", {}], [c.name, { c: c.id }], [r.name]), el("h1", {}, r.name), el("p", {}, r.about),
     r.url ? el("p", { class: "to-wiki" }, el("a", { href: r.url }, `위키에서 ${r.note} 자세히 읽기`)) : null,
+    r.grown && r.grown.how ? el("dl", { class: "facts" }, how(r.grown)) : null,
+    grownList(r.grown, "이 지역에서 기르는 품종"),
+    r.grown && !r.grown.kinds.length ? el("p", { class: "muted" }, said(r.grown)) : null,
     s.map(storyCard),
     el("h2", { class: "sec" }, list.length ? `국내에서 파는 커피 ${list.length}개${farms > 1 ? ` · 농장 ${farms}곳` : ""}` : "국내에서 파는 커피"),
     list.length ? list.map((i) => bean(i)) : el("p", {}, "확인한 판매처 4곳에는 이 지역을 적은 상품이 없습니다."),

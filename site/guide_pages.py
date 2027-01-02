@@ -157,7 +157,7 @@ def render_home(pages, doors, created, rounds, db, cand):
 <p class="lead">커피나무와 품종부터 한 잔의 음료, 무역과 문화까지 뜻과 관계를 출처와 함께 정리한 개인 위키입니다.</p>
 <form class="home-search" action="search.html" role="search" aria-label="위키와 지구본 검색">
 <label for="home-q">위키와 지구본 검색</label><div><input type="search" id="home-q" name="q" autocomplete="off" placeholder="예: 게이샤, 워시드, ㅇㄹㅂㅋ"><button type="submit">검색</button></div></form>
-<p class="review-notice">개념 노트 {len(concepts)}개는 모두 AI가 출처를 열어 쓴 글입니다. 그중 {applied}개는 사람이 관계를 검수해 승인한 뒤 DB에 넣었고, {len(concepts) - applied}개는 아직 제안입니다.</p>
+<p class="review-notice">개념 노트 {len(concepts)}개는 모두 AI가 출처를 열어 쓴 글입니다. 그중 {applied}개는 관계를 사람이 직접 검수하거나 사람이 정한 기준으로 승인한 뒤 DB에 넣었고, {len(concepts) - applied}개는 아직 제안입니다.</p>
 <h2>어디서 시작할까요?</h2>{doors}
 <p><a class="more-link" href="questions.html">질문 {len(pages.questions)}개 모두 보기</a></p>
 <h2>분야</h2>{pages.rows()}
@@ -166,6 +166,6 @@ def render_home(pages, doors, created, rounds, db, cand):
 <div class="stats"><div><b>{len(concepts)}</b><span>개념 노트</span></div><div><b>{len(wiki["sources"])}</b><span>출처 노트</span></div>
 <div><b>{len(wiki["relations"])}</b><span>개념 사이의 관계</span></div><div><b>{cand["concepts"] + cand["relations"]}</b><span>검수를 기다리는 제안 (개념 {cand["concepts"]}, 관계 {cand["relations"]})</span></div></div>
 <ol class="loop"><li><strong>위키 넓히기</strong> · AI가 출처를 열어 개념 노트를 차수별로 더합니다. 지금 {rounds[-1]["round"]}차까지 진행했습니다. <a href="progress.html">발전 기록</a></li>
-<li><strong>DB 검수</strong> · 원문과 대조한 제안 가운데 사람이 승인한 것만 DB에 넣습니다. {in_db}<a href="candidates.html">DB 반영 후보</a></li>
+<li><strong>DB 검수</strong> · 원문과 대조한 제안 가운데 사람이 직접 검수했거나 사람이 정한 기준에 맞는 것만 DB에 넣습니다. {in_db}<a href="candidates.html">DB 반영 후보</a></li>
 <li><strong>질문 확인</strong> · 위키와 DB로 답할 수 있는지 질문해 보고, 답하지 못한 원인을 다음 수집과 검수에 반영합니다.</li></ol>
 <h2>최근 기록</h2><ul>{log}</ul></div>"""
